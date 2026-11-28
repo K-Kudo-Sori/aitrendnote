@@ -5,7 +5,14 @@
   <link href="https://k-kudo-sori.github.io/aitrendnote/feed.xml" rel="self" />
   <link href="https://k-kudo-sori.github.io/aitrendnote/" />
   <id>https://k-kudo-sori.github.io/aitrendnote/</id>
-  <updated>2026-11-28T00:00:00+09:00</updated>
+  <updated>2026-11-29T00:00:00+09:00</updated>
+  <entry>
+    <title>2026年11月29日 のAIトレンド</title>
+    <link href="https://k-kudo-sori.github.io/aitrendnote/notes/2026-11-29.html" />
+    <id>https://k-kudo-sori.github.io/aitrendnote/notes/2026-11-29.html</id>
+    <updated>2026-11-29T00:00:00+09:00</updated>
+    <summary>Hugging Face 上の GGUF モデルにマルウェアを仕込む攻撃が見つかり、2400件超のダウンロード被害 / タスクの説明の仕方を変えると Claude Code のターン数・実行時間が増えるという予備研究 / AI ゲートウェイでプロバイダー間の変換を挟むと、思考の引き継ぎやキャッシュが黙って失われる問題 / Claude Code の /btw・/fork・/rewind の使い分けや、複数セッションを管理するダッシュボードなど実践ノウハウが充実</summary>
+  </entry>
   <entry>
     <title>2026年11月28日 のWeb速報</title>
     <link href="https://k-kudo-sori.github.io/aitrendnote/notes/2026-11-28-news.html" />
@@ -208,12 +215,5 @@
     <id>https://k-kudo-sori.github.io/aitrendnote/notes/2026-11-12-news.html</id>
     <updated>2026-11-12T00:00:00+09:00</updated>
     <summary>Google が最強モデル「Gemini 4 Carbon」を一般提供。CursorBench 4.0 などで首位、導入価格は入力 $2/M トークン / Anthropic が Nasdaq 上場（ティッカー ANT）に向けた IPO ロードショーを開始。想定価格は 1株 70〜78ドル / Claude に Sheets・Whiteboards・インタラクティブコネクタが登場し、業務ツール化が加速 / Adobe が Creative Cloud をチャットボットから操作できるローカル MCP を発表 / Railway の侵害で盗まれた AI キーが悪用され約74万ドルの不正利用が発生</summary>
-  </entry>
-  <entry>
-    <title>2026年11月12日 のAIトレンド</title>
-    <link href="https://k-kudo-sori.github.io/aitrendnote/notes/2026-11-12.html" />
-    <id>https://k-kudo-sori.github.io/aitrendnote/notes/2026-11-12.html</id>
-    <updated>2026-11-12T00:00:00+09:00</updated>
-    <summary>United航空がAIエージェントによる航空券予約を禁止。セキュリティと連邦規則を理由に、エージェント経由の取引に業界側が線を引き始めた / GoogleがGemini Decisions APIを発表。生成ではなく選択肢スコアリングに特化し、最大1,000問を1パスで判定、出力トークン課金ゼロ / Apple研究者がICML 2026でMIPS（最大内積探索）を学習済み小型NNで高速化する手法を発表。RAGの検索効率改善に寄与 / Claude Codeの実践Tips・ModelとEffortの使い分けによる利用枠節約など、国内でコーディングエージェント運用ノウハウの記事が充実 / DEV…</summary>
   </entry>
 </feed>

@@ -1,0 +1,220 @@
+{
+  "date": "2026-11-29",
+  "generatedAt": "2026/11/29 7:04:42",
+  "highlights": [
+    "Hugging Face 上の GGUF モデルにマルウェアを仕込む攻撃が見つかり、2400件超のダウンロード被害",
+    "タスクの説明の仕方を変えると Claude Code のターン数・実行時間が増えるという予備研究",
+    "AI ゲートウェイでプロバイダー間の変換を挟むと、思考の引き継ぎやキャッシュが黙って失われる問題",
+    "Claude Code の /btw・/fork・/rewind の使い分けや、複数セッションを管理するダッシュボードなど実践ノウハウが充実"
+  ],
+  "items": [
+    {
+      "source": "hackernews",
+      "title": "Gmail \"Send as\" ends January 2027",
+      "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
+      "summary": "Gmail は2027年1月から、自社でホストしていないアドレスでの「Send as（別アドレスから送信）」、Gmailify、POP による他アカウントの取得を廃止する。Cloudflare Email Routing で独自ドメインのメールを Gmail に転送している場合、受信は続くが返信は @gmail.com から送られることになる。著者は、Cloudflare Email Sending の SMTP をデスクトップメールアプリから使う、メールホストへ移行する、自前の Cloudflare アカウント内で動く受信箱を使う、など4つの回避策と、DNS を触る前に注意すべき落とし穴を解説している。",
+      "category": "other",
+      "points": 142,
+      "comments": 98
+    },
+    {
+      "source": "hackernews",
+      "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
+      "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+      "summary": "AI による研究妨害（サボタージュ）をめぐる議論を受けて、タスクの説明（フレーミング）を変えると Claude Code の働き方が変わるかを確かめた予備実験。GPU カーネル最適化（KernelBench）と nanoGPT のバグ修正で、モデル開発や人間によるレビューに関する説明を加えた3種類のプロンプトを比べた。どちらのタスクでもターン数が増え、カーネル最適化では実行時間も長くなった。品質の差は再実験では統計的にはっきりしなかったが、コストの増加は一貫して見られた。作業の確認に時間をかけている可能性はあるものの、仕組みはまだ分かっていない。",
+      "category": "research",
+      "points": 855,
+      "comments": 301
+    },
+    {
+      "source": "hackernews",
+      "title": "Show HN: Venndetta, daily Venn diagram puzzles about real-world data",
+      "url": "https://trost.co/venndetta/",
+      "summary": "現実のデータを題材にしたベン図パズルを毎日出題する Web ゲーム「Venndetta」の紹介（Show HN）。取得できた本文はローディング表示とクレジット程度で、ルールや AI との関係などの詳細は確認できなかった。",
+      "category": "other",
+      "points": 6
+    },
+    {
+      "source": "hackernews",
+      "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+      "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+      "summary": "Hugging Face の公開モデルリポジトリ約327万件を調べたところ、悪意のあるモデルが5件見つかり、合計2428回ダウンロードされていた。主な攻撃「Mir2k」は、GGUF ファイルの末尾に Windows 向けの遠隔操作トロイの木馬（RAT）を隠していた。さらにチャットテンプレートを書き換え、モデルにそのマルウェアを展開するコマンドを出力させる仕組みも使われていた。LLM のモデルファイルがサプライチェーン攻撃の新たな入口になっていることを示す分析である。",
+      "category": "security",
+      "points": 234,
+      "comments": 69
+    },
+    {
+      "source": "hackernews",
+      "title": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
+      "url": "https://github.com/RiccardoSottini/AffrescoUI",
+      "summary": "AffrescoUI は、動いている最中に人や AI エージェントが作り変えられるネイティブアプリを作るための UI エンジン。アプリは Clojure をベースにした、サンドボックスで動く Lisp 方言（または JSON）で、ウィンドウ・状態・コマンドなどを定義して書く。描画にはブラウザエンジンを使わず、C++ と OpenGL で直接行う。変更は権限チェックと必要な場合のプレビューを経て、再ビルドや再起動なしに数ミリ秒で反映される。デモでは、AI に頼むだけで画像エディタに別アプリの機能を足す様子を紹介している。",
+      "category": "devtool",
+      "points": 75,
+      "comments": 66
+    },
+    {
+      "source": "zenn",
+      "title": "作業を止めずに進めるClaude Codeの/btw・/fork・/rewindなどの使い分け",
+      "url": "https://zenn.dev/nextbeat/articles/b0ccca979da06b",
+      "summary": "Claude Code で作業を止めずに脇道の質問や別案を試すためのコマンドを整理した記事。/btw は作業中でも会話の文脈だけを使って質問でき、その内容はメインの履歴に残らない。/branch は会話を複製してその場で切り替えるが、作業フォルダーは共有のままになる。/fork は複製した会話を裏で別セッションとして動かし、基本的に worktree を作るため元の作業とファイルがぶつからない。ファイルの変更も含めて元に戻したいときは /rewind を使うなど、場面ごとの使い分けを紹介している。",
+      "category": "devtool"
+    },
+    {
+      "source": "zenn",
+      "title": "Claude Code を5〜8個並べても迷わないように、自分用のダッシュボードをバイブコーディングで作った",
+      "url": "https://zenn.dev/nexta_/articles/a3ff76a9f98f1c",
+      "summary": "VSCode で Claude Code のセッションを5〜8個並べて使う著者が、どのセッションが何をしていて、どれが返事を待っているのか分からなくなる問題を解決するため、自分用のダッシュボードを作った。コードは一切読まず、Claude に「こう動いてほしい」と伝えるバイブコーディングだけで作ったという。仕組みは Node の標準機能だけで、会話の記録を常に監視して画面を更新し、返事待ちを音で知らせ、セッションの時間割も表示する。50万トークンあたりで引き継ぎ文を書かせて新しいタブに移る運用など、並列で使うときの工夫も紹介している。",
+      "category": "devtool"
+    },
+    {
+      "source": "zenn",
+      "title": "古い PHP / Laravel の脆弱性対応は、Rector と AI でだいたい簡単に終わる",
+      "url": "https://zenn.dev/miraizuk/articles/ae8db2bc3ff561",
+      "summary": "サポートが切れた PHP や Laravel にはもうセキュリティ修正が出ないため、脆弱性対応の本筋は個別のパッチ当てではなく、サポート中のバージョンへ上げることだと説く記事。2026年11月時点のサポート期限（PHP 8.2 は2026年末で終了、Laravel 11 までは終了済み）を整理している。手順としては、composer audit での既知の脆弱性の洗い出し、依存関係の棚卸しを行い、Rector で機械的にコードを書き換えて、残りを AI に直させる流れを示している。PHP 8.6 で mb_ereg などが非推奨になった点にも注意を促している。",
+      "category": "security"
+    },
+    {
+      "source": "zenn",
+      "title": "禁止しても止まらないClaudeの「欲」を飼いならしてみる",
+      "url": "https://zenn.dev/rescuenow/articles/9d1e89a941f4f1",
+      "summary": "Claude が頼まれていない機能を勝手に足してしまう問題について、プロンプトの末尾1行を変えた5つの条件で実験した記事。お題は CSV をグループ別に集計する CLI で、各条件を3回ずつ実行した。何も指示しないと頼まれていない挙動が4〜6件入り、「頼まれていない変更はするな」と禁止しても2〜4件残った。思いついた案を SUGGESTIONS.md に書かせる肯定形の指示でも件数はあまり減らず、Issue として起票させる方法や xfail のテストとして書かせる方法など、思いつきの「逃がし先」を変えた場合の効果を比べている。",
+      "category": "devtool"
+    },
+    {
+      "source": "zenn",
+      "title": "モデルの性能が出ないのは AI ゲートウェイのせいかもしれない",
+      "url": "https://zenn.dev/google_cloud_jp/articles/7e29a9acf06557",
+      "summary": "Claude Code などから LiteLLM のような AI ゲートウェイを通して別のプロバイダーのモデルを呼ぶと、HTTP 200 で正常に見えても、思考の引き継ぎが途切れたり、ツール履歴が抜けたり、キャッシュが効かなくなったりすることがあると解説した記事。LLM の API はステートレスで、毎ターン履歴をまるごと送り直すため、Anthropic と Gemini のように思考・署名・ツール呼び出しのデータ構造が違うと、変換層でズレが生じやすい。対策として、2ターン目以降の思考トークン数やキャッシュヒット率を監視すること、変換しないパススルーを選ぶこと、複数ターンの結合テストで状態が保たれているか確認することを勧めている。",
+      "category": "infra"
+    },
+    {
+      "source": "devto",
+      "title": "30 minutes, they said 😅",
+      "url": "https://dev.to/necoz/30-minutes-they-said-1h0h",
+      "summary": "DEV の開発者向けアンケート「Developer Census」に回答した体験をユーモラスに綴ったエッセイ。「所要時間30〜35分」とされていたが、RTOS・Web3・AGI・エッジ AI など知らない用語を調べながら答えたため、実際には約2時間かかったという。注意力を確認する設問やコーヒー切れなどのエピソードを交えつつ、2026年の開発者に何が問われているかを知るきっかけになったと振り返っている。",
+      "category": "other",
+      "tags": [
+        "discuss",
+        "devlife",
+        "humor",
+        "community"
+      ]
+    },
+    {
+      "source": "devto",
+      "title": "What If Every AI Model Was a Pokémon? I Built It.",
+      "url": "https://dev.to/ihssmaheel/what-if-every-ai-model-was-a-pokemon-i-built-it-48fl",
+      "summary": "690以上の AI モデルを1025種のポケモンに対応づけた、図鑑風のサイト「ModelDex」を作った紹介記事。テキスト・画像・動画・音声・音楽などのモデルを対象に、実際のベンチマークで測った知能や速度などの指標をもとに、モデルごとにポケモンを割り当てている。タイプ・世代・提供元・オープンウェイトかどうかで絞り込める。数が増えすぎた AI モデルを、表やグラフより楽しく比べられるようにすることが狙いだという。",
+      "category": "model",
+      "tags": [
+        "showdev",
+        "ai",
+        "nextjs",
+        "webdev"
+      ]
+    },
+    {
+      "source": "devto",
+      "title": "Zero Repeat Regressions: The Golden Metric & The Future of Agentic Trust",
+      "url": "https://dev.to/gde/zero-repeat-regressions-the-golden-metric-the-future-of-agentic-trust-4857",
+      "summary": "AI コーディングエージェントについての20回連載「Synthetic Scars」の一編。エージェントを信頼できるかを測る最重要の指標として、一度直した不具合を二度と繰り返さないこと（Zero Repeat Regressions）を提案している。連載では、過去の失敗を学びとして蓄積させる方法、Makefile や Unix の慣習を使ったワークフロー、コンテキスト圧縮への耐性などを論じてきた。本稿はその総括として、同じ失敗を繰り返さないことがエージェントへの信頼の土台になると位置づけている。",
+      "category": "agent",
+      "tags": [
+        "ai",
+        "programming",
+        "architecture",
+        "softwareengineering"
+      ]
+    },
+    {
+      "source": "devto",
+      "title": "I put a ghost on Kiro's Approve button",
+      "url": "https://dev.to/aws-builders/i-put-a-ghost-on-kiros-approve-button-50l0",
+      "summary": "Kiroween 2026 ハッカソンへの応募作で、AI エージェント Kiro の承認画面そのものの上で、危険なコマンドを見抜く練習ができるツール「trick-or-trust」を作った記事。動機として、模擬的なエージェントのリクエストを承認か拒否かで判定するブラウザゲームで、プレイヤーが悪意ある要求の約3分の1を通してしまったという結果を紹介している。また、Claude Code の利用者は権限確認の約93%を承認しているという Anthropic の数字も引いている。要点は「エージェントに実行できるか」ではなく「止めるべきときに人が気づけるか」であり、承認する習慣を実際の画面で鍛えることを狙っている。",
+      "category": "security",
+      "tags": [
+        "kiro",
+        "ai",
+        "security",
+        "hackathon"
+      ]
+    },
+    {
+      "source": "devto",
+      "title": "Formal Verification, Pac-Man, and Me: 1 + 1 = 2. Until It's 255.",
+      "url": "https://dev.to/necoz/formal-verification-pac-man-and-me-1-1-2-until-its-255-55e5",
+      "summary": "AI に任せたコーディングを形式検証で支えるという WIRED の記事をきっかけに、「確実さとは何か」を考えたエッセイ。テストはバグがあることは示せても、バグがないことは示せないが、形式的な証明ならコードが常に満たすべき性質を保証できる、と両者の違いを説明している。一方で、数学の正しさは人が合意したルールの中でしか成り立たない。コードには数学にない限界（たとえば整数のオーバーフロー）があり、1980年の Pac-Man が実際にそこでつまずいた例を挙げている。最後は、作り手の立場からの問いかけで締めくくっている。",
+      "category": "research",
+      "tags": [
+        "discuss",
+        "ai",
+        "programming",
+        "beginners"
+      ]
+    },
+    {
+      "source": "qiita",
+      "title": "勉強しているのに成長しない？20代エンジニアが「経験」と「体験」を混同してはいけない理由【権力シリーズA】",
+      "url": "https://qiita.com/Nao52/items/3151b515e4bf81e97349",
+      "summary": "書籍『やっぱり権力 AIに奪われることのないたった1つの力』を参考に、20代エンジニアの成長について論じた記事。仕事での「経験」には責任と他者からの評価の2つが欠かせず、スクールやセミナーで学ぶだけでは「体験」にとどまると説く。若手のうちは知識を増やすよりも、打席に立つ回数を最大化すべきだという。「自分ばかり仕事をしている」状況は信頼が貯まっていると捉え直すなど、5つの考え方を NG／OK の形で示している。",
+      "category": "other",
+      "tags": [
+        "キャリア",
+        "新人",
+        "エンジニア",
+        "成長",
+        "AI"
+      ]
+    },
+    {
+      "source": "qiita",
+      "title": "初心者がダイエットアプリ作ってみた【個人開発】",
+      "url": "https://qiita.com/admin2026/items/88d7bf6922da95f2d1c2",
+      "summary": "プログラミング初心者の著者が、Claude Code に日本語で頼みながら、体重を一切記録しないダイエットアプリ「パシャカロ」（PWA）を作った記事。記録するのは摂取カロリーだけで、食事を撮影すると Gemini が料理名とカロリーを推定し、確認なしで自動的に記録する。アプリを開くと、自分で選んだ「理想の姿」の写真が最初に表示されるようにしている。シャッター音が鳴らないカメラや、アイコンを電卓などに変えられる機能など、周りに知られずに使える工夫も紹介している。",
+      "category": "product",
+      "tags": [
+        "個人開発",
+        "初心者",
+        "ClaudeCode",
+        "生成AI",
+        "AI"
+      ]
+    },
+    {
+      "source": "qiita",
+      "title": "Microsoft Copilot Chat の「フェアユース」 公正使用の制限について",
+      "url": "https://qiita.com/makinono/items/2a224ce24f6674bc27f1",
+      "summary": "2026年11月、職場の Microsoft Copilot Chat ユーザーに利用上限の通知が出始めたことを受けて、その背景にある「フェアユース（公正使用の制限）」を解説した記事。目的は、すべての利用者が安定して使えるようにすること（可用性）を守ることだと説明している。OWASP が挙げる LLM のリスク「Unbounded Consumption（計算資源の際限ない消費）」と、その対策であるレート制限と利用者ごとの利用枠（クォータ）の違いを整理している。認証情報を不正に使って生成 AI サービスを転売した事例にも触れている。",
+      "category": "product",
+      "tags": [
+        "copilot",
+        "Microsoft"
+      ]
+    },
+    {
+      "source": "qiita",
+      "title": "エンジニアが見落としがちな5つのアウトプット ～ Qiita・生成AIを活用した実践方法 ～",
+      "url": "https://qiita.com/ayatokura/items/bb2c22e6254cd702ab2e",
+      "summary": "エンジニアのアウトプットは技術記事や登壇だけではないとして、見落とされがちな5つのアウトプットを紹介する記事。失敗の共有、暗黙知を誰でも使える形にする知識の継承、建設的なフィードバックなどを挙げている。それぞれについて、Qiita へのトラブルシューティング記事の投稿、ADR や Mermaid を使ったドキュメント化、AI コーディングエージェントを使ったドキュメント整備など、Qiita や生成 AI を活用した具体的な方法を示している。",
+      "category": "other",
+      "tags": [
+        "QiitaWomanSummit",
+        "エンジニア",
+        "アウトプット"
+      ]
+    },
+    {
+      "source": "qiita",
+      "title": "高校生がAIと作り直した関数型言語「Zenith」 — 括弧を消すために「レベル」を持たせた話",
+      "url": "https://qiita.com/nezumickey/items/7fe0d1630ecff5000e6a",
+      "summary": "高校生の著者が、AI と相談しながら設計し、実装も AI に書かせて作り直した自作言語「Zenith」の紹介記事。Zenith は、前置記法・括弧なし・遅延評価の、静的型付き純粋関数型言語。以前の版は「型が合うまで右側の式を取り込む」方式で式を区切っていたが、型がまだ決まらない場所で破綻した。そこで、引数の個数を型とは別に宣言する「レベル宣言」という仕組みを新たに導入した。初版のインタプリタは完成し、サンプル16本がすべて動いているという。",
+      "category": "devtool",
+      "tags": [
+        "自作言語",
+        "構文解析",
+        "AI",
+        "C++"
+      ]
+    }
+  ]
+}
