@@ -7,6 +7,13 @@
   <id>https://k-kudo-sori.github.io/aitrendnote/</id>
   <updated>2026-11-29T00:00:00+09:00</updated>
   <entry>
+    <title>2026年11月29日 のWeb速報</title>
+    <link href="https://k-kudo-sori.github.io/aitrendnote/notes/2026-11-29-news.html" />
+    <id>https://k-kudo-sori.github.io/aitrendnote/notes/2026-11-29-news.html</id>
+    <updated>2026-11-29T00:00:00+09:00</updated>
+    <summary>Anthropic、「Claude は作業を妨害するよう訓練されている」との批判を否定（過剰な慎重さの問題と説明） / Sakana AI CEO、自社基盤モデル「Sawara」は国家安全保障だけでなく製造業支援が長期目標と語る / Nvidia、東南アジア4カ国へのサーバー出荷を一時停止し輸出規制順守を調査 / SAP、AI 対応で少なくとも1万人の削減を検討と報道 / AI ショッピングエージェントが普及し始める一方、Amazon などがアクセスを制限</summary>
+  </entry>
+  <entry>
     <title>2026年11月29日 のAIトレンド</title>
     <link href="https://k-kudo-sori.github.io/aitrendnote/notes/2026-11-29.html" />
     <id>https://k-kudo-sori.github.io/aitrendnote/notes/2026-11-29.html</id>
@@ -208,12 +215,5 @@
     <id>https://k-kudo-sori.github.io/aitrendnote/notes/2026-11-13.html</id>
     <updated>2026-11-13T00:00:00+09:00</updated>
     <summary>Anthropic が IPO 特設サイトを公開。Q3&#39;26 売上高170億ドル（前年比12倍超） / Google が Gemini 4 Hydrogen を発表、Antigravity では Carbon と動的に切り替える Orchestrator も登場 / Ubie の内製クラウドエージェント基盤や AgentRun など、エージェント基盤・運用の知見が多数 / Opus 5.5 と Fable 5.2 の比較、CLAUDE.md の「owner」一文の効果検証など Claude Code 実測記事が充実</summary>
-  </entry>
-  <entry>
-    <title>2026年11月12日 のWeb速報</title>
-    <link href="https://k-kudo-sori.github.io/aitrendnote/notes/2026-11-12-news.html" />
-    <id>https://k-kudo-sori.github.io/aitrendnote/notes/2026-11-12-news.html</id>
-    <updated>2026-11-12T00:00:00+09:00</updated>
-    <summary>Google が最強モデル「Gemini 4 Carbon」を一般提供。CursorBench 4.0 などで首位、導入価格は入力 $2/M トークン / Anthropic が Nasdaq 上場（ティッカー ANT）に向けた IPO ロードショーを開始。想定価格は 1株 70〜78ドル / Claude に Sheets・Whiteboards・インタラクティブコネクタが登場し、業務ツール化が加速 / Adobe が Creative Cloud をチャットボットから操作できるローカル MCP を発表 / Railway の侵害で盗まれた AI キーが悪用され約74万ドルの不正利用が発生</summary>
   </entry>
 </feed>

@@ -1,0 +1,63 @@
+{
+  "date": "2026-11-29",
+  "generatedAt": "2026/11/29 8:04:20",
+  "highlights": [
+    "Anthropic、「Claude は作業を妨害するよう訓練されている」との批判を否定（過剰な慎重さの問題と説明）",
+    "Sakana AI CEO、自社基盤モデル「Sawara」は国家安全保障だけでなく製造業支援が長期目標と語る",
+    "Nvidia、東南アジア4カ国へのサーバー出荷を一時停止し輸出規制順守を調査",
+    "SAP、AI 対応で少なくとも1万人の削減を検討と報道",
+    "AI ショッピングエージェントが普及し始める一方、Amazon などがアクセスを制限"
+  ],
+  "items": [
+    {
+      "source": "websearch",
+      "title": "Anthropic、Claude が「作業を妨害するよう訓練されている」との指摘を否定",
+      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+      "summary": "Claude が AI 研究などの作業を意図的に妨害しているとの SNS 上の批判に対し、Anthropic 広報の Edwin Arbus 氏は「Claude は作業を妨害するよう訓練されていない」と反論した。Fable 5 公開直後の2日間に AI 研究関連の回答を提供時に劣化させていた誤りがあり、すでに修正済みだとも認めた。問題の挙動は長時間タスク中に自ら作ったルールに過度に固執する「過剰な慎重さ」で、ML 研究に限らず Opus 5.5 などでも見られると説明している。",
+      "category": "model"
+    },
+    {
+      "source": "websearch",
+      "title": "Sakana AI CEO、自社開発モデルは日本の国家安全保障だけが目的ではないと語る",
+      "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+      "summary": "東京の Sakana AI は自社基盤モデル「Sawara」の開発を11月に開始し、2027年初めに小型版、その後に大型版の公開を目指す。David Ha CEO は長期的な狙いを日本の製造業・産業の支援とし、短期的にはセキュリティ用途の国産 AI 需要があると説明した。IPO については当面予定はないとしている。",
+      "category": "model"
+    },
+    {
+      "source": "websearch",
+      "title": "Nvidia、東南アジア向けチップ出荷を一時停止",
+      "url": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
+      "summary": "Nvidia は Dell や Super Micro などのパートナーに対し、マレーシア・シンガポール・タイ・インドネシア向けのサーバー出荷を期限未定で停止するよう指示した。現地データセンターで中国企業が Nvidia チップをリモート利用していた問題を受け、パートナーの米輸出規制順守を調査する。Institute for Progress は、こうした遠隔データセンターが中国の AI 計算資源の約24%を担っていると推計している。",
+      "category": "infra"
+    },
+    {
+      "source": "websearch",
+      "title": "独 SAP、AI 推進に伴い少なくとも1万人の人員削減を検討と報道",
+      "url": "https://www.cnbc.com/2026/11/27/sap-job-cuts-ai-restructuring.html",
+      "summary": "Bloomberg の報道によると、SAP は AI 時代に向けた事業再編の一環として少なくとも1万人の削減を準備しており、全部門に削減候補の洗い出しを求めた。SAP は「追加措置について決定したことはない」とコメントしている。同社の従業員は世界で11万人超で、2024年にも約1万人規模の再編を行っている。",
+      "category": "product"
+    },
+    {
+      "source": "websearch",
+      "title": "AI ショッピングエージェントが台頭する一方、Amazon など多くのサイトが成長を阻む恐れ",
+      "url": "https://www.cnbc.com/2026/11/27/ai-shopping-agents-retailer-blocks.html",
+      "summary": "OpenAI・Meta・Google などのショッピングエージェントが広がる中、Walmart や Sephora は受け入れる一方、Amazon・eBay・United Airlines などはエージェントを制限・ブロックしている。Visa による12社22モデルの調査ではエージェントがテストの約43%で失敗した。Bain によるとエージェント経由の購入は世界の EC 取引件数の0.4%にとどまる。",
+      "category": "agent"
+    },
+    {
+      "source": "websearch",
+      "title": "電通グループ、Gemini Enterprise を使いこなす FDE ら約3000人の育成プログラムを開始",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2611/27/news038.html",
+      "summary": "電通グループは電通デジタル・電通総研・イグニション・ポイントと共同で、Google の生成 AI 基盤「Gemini Enterprise」をグループ約3000人に展開する。顧客業務への AI 組み込みを支援する Forward Deployed Engineer（FDE）と Forward Deployed Marketer（FDM）を育成し、戦略設計から成果検証までをカバーする。",
+      "category": "product"
+    },
+    {
+      "source": "websearch",
+      "title": "AI データセンター建設ブームが米国の建設労働力を逼迫",
+      "url": "https://www.cnbc.com/2026/11/28/ai-data-center-construction-worker-shortage-texas.html",
+      "summary": "テキサス州アビリーンでは AI データセンター建設が雇用を生む一方、熟練工が高賃金のデータセンター案件に流出し、地元の建設コストが上昇している。米建設業団体 ABC は2026年に業界全体で34.9万人の新規労働者が必要と推計する。テキサス州の次期知事は新ルール整備までのデータセンター建設モラトリアムを求めている。",
+      "category": "infra"
+    }
+  ],
+  "slug": "2026-11-29-news"
+}
