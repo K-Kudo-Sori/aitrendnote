@@ -7,6 +7,13 @@
   <id>https://k-kudo-sori.github.io/aitrendnote/</id>
   <updated>2026-11-30T00:00:00+09:00</updated>
   <entry>
+    <title>2026年11月30日 のWeb速報</title>
+    <link href="https://k-kudo-sori.github.io/aitrendnote/notes/2026-11-30-news.html" />
+    <id>https://k-kudo-sori.github.io/aitrendnote/notes/2026-11-30-news.html</id>
+    <updated>2026-11-30T00:00:00+09:00</updated>
+    <summary>米感謝祭の連休明けで大型発表は少なめ。OpenAI と Apple の法廷闘争が反訴でさらに激化 / インドのバイブコーディング新興 Rocket が12月末でサービス終了へ / Gartner：企業のAI支出は2年で18倍に。「AIインフレ」でコスト増が続く / 英NHSで、勤務表作成や診療記録など医療現場の地味な業務にAI活用が広がる</summary>
+  </entry>
+  <entry>
     <title>2026年11月30日 のAIトレンド</title>
     <link href="https://k-kudo-sori.github.io/aitrendnote/notes/2026-11-30.html" />
     <id>https://k-kudo-sori.github.io/aitrendnote/notes/2026-11-30.html</id>
@@ -208,12 +215,5 @@
     <id>https://k-kudo-sori.github.io/aitrendnote/notes/2026-11-14.html</id>
     <updated>2026-11-14T00:00:00+09:00</updated>
     <summary>Perplexityが分類特化の「Decider v1.3 / Flash v1.3」をApacheライセンスで公開 / AIがゲーデルの速記ノート解読を支援し、未発表の定理群が明らかに / Claude Codeの実践Tips・トークン削減・クラウドエージェント基盤など国内事例が充実 / Claude Fable 5.2とOpus 5.5の単価・1タスク当たりコスト比較が話題</summary>
-  </entry>
-  <entry>
-    <title>2026年11月13日 のWeb速報</title>
-    <link href="https://k-kudo-sori.github.io/aitrendnote/notes/2026-11-13-news.html" />
-    <id>https://k-kudo-sori.github.io/aitrendnote/notes/2026-11-13-news.html</id>
-    <updated>2026-11-13T00:00:00+09:00</updated>
-    <summary>Google DeepMindがAlphaProof Codeを発表、AIエージェントでSignalプロトコル実装の形式検証を約4週間で実施 / Google DeepMindがAlphaGenome 2を発表、細胞種ごとのDNA変異の影響予測を大幅に改善 / GoogleがGemini Decisions APIを公開、入力100万トークンあたり0.10ドルの高速・確率付き判定API / AlibabaのQwenがQwen4-Max-Previewを期間限定で提供開始（11月25日まで） / CoreWeaveが顧客前払い・短期契約で資金調達へ、Databricksは常時稼働型エージェント…</summary>
   </entry>
 </feed>

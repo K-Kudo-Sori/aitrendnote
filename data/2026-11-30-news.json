@@ -1,0 +1,41 @@
+{
+  "date": "2026-11-30",
+  "generatedAt": "2026/11/30 8:04:02",
+  "highlights": [
+    "米感謝祭の連休明けで大型発表は少なめ。OpenAI と Apple の法廷闘争が反訴でさらに激化",
+    "インドのバイブコーディング新興 Rocket が12月末でサービス終了へ",
+    "Gartner：企業のAI支出は2年で18倍に。「AIインフレ」でコスト増が続く",
+    "英NHSで、勤務表作成や診療記録など医療現場の地味な業務にAI活用が広がる"
+  ],
+  "items": [
+    {
+      "source": "websearch",
+      "title": "OpenAI の新たな反訴、Apple が「ベンダーに不当な圧力をかけた」と主張",
+      "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+      "summary": "2026年夏に Apple から営業秘密の窃取で提訴された OpenAI が反訴したと Bloomberg が報じた。OpenAI は、自社のハードウェア参入準備に際し Apple がベンダーに「OpenAI と取引しないよう」不当な圧力をかけ、広範な雇用制限でエンジニア獲得を妨げたと主張している。Apple は反訴を本件から目をそらすものだとしており、2024年に ChatGPT を Siri に統合した提携関係から大きく悪化している。",
+      "category": "product"
+    },
+    {
+      "source": "websearch",
+      "title": "Lovable や Replit に対抗するインドの Rocket がサービス終了へ",
+      "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+      "summary": "インドの AI バイブコーディング新興企業 Rocket が12月31日でサービスを終了し、ユーザーにコードとデータのダウンロードを呼びかけている。同社は2025年に Salesforce Ventures 主導で1500万ドルのシードを調達し、40万人超のユーザーと年間経常収益450万ドルを公表していた。CEO の健康問題などを受けて投資家が4000万〜5000万ドル規模の調達を取りやめたことが終了の引き金になったという。",
+      "category": "devtool"
+    },
+    {
+      "source": "websearch",
+      "title": "AI投資が2年で18倍に急増　なぜコストは膨らみ続けるのか",
+      "url": "https://techtarget.itmedia.co.jp/tt/article/2611/30/2000003519/",
+      "summary": "Gartner のダリル・プラマー氏は Gartner IT Symposium の基調講演で、企業の AI 支出が2年前の18倍に達したと述べ、トークン単価が下がる一方で利用と総コストが膨らむ状況を「AIインフレ」と表現した。Gartner の調査では CIO の58%が AI によるコスト削減圧力の高まりを感じ、51%が AI で技術の総コストが増えると見込んでいる。サブスクリプション、トークン、インフラが主な支出増の要因とされる。",
+      "category": "infra"
+    },
+    {
+      "source": "websearch",
+      "title": "AI が医療の最も地味な課題の一つ、勤務表に取り組む",
+      "url": "https://www.cnbc.com/2026/11/29/ai-hospital-staff-scheduling-paperwork.html",
+      "summary": "英国のヘルステック企業が、病院スタッフの勤務表作成や診療記録といった業務に AI を活用している。Patchwork Health は NHS 組織の約60%が自社製品を利用し、診療科あたり年約25万ポンドの臨時人員コスト削減を見込むとしている。Beam の NHS での8週間のパイロットでは評価にかかる時間が55%短縮されたという。",
+      "category": "product"
+    }
+  ],
+  "slug": "2026-11-30-news"
+}
