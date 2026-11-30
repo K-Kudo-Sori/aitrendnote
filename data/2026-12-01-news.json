@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-01",
+  "generatedAt": "2026/12/1 8:03:49",
+  "highlights": [
+    "Anthropic のアモデイCEOが論考「We Must Pace the Frontier, Part 2」で次世代モデルの事前学習を少なくとも6週間延期（11月→1月）したと表明し、フロンティアAI規制の5原則を提案",
+    "Claude Mythos 5.2 が AWS GovCloud（米国）で検証済みの米公共機関サイバー防衛チーム向けに提供開始",
+    "中国電信が Ascend 910C 8,192基で学習した 285B MoE のオープンウェイトモデル「Xing4.1-Preview」を Apache-2.0 で公開",
+    "OpenAI の Agent Builder・Prompts API・Evals ダッシュボードが予告どおり 11月30日に提供終了",
+    "インドの AI コーディングスタートアップ Rocket が資金調達の中止を受けて年末で事業終了へ"
+  ],
+  "items": [
+    {
+      "source": "websearch",
+      "title": "我々はフロンティアの速度を抑えねばならない（パート2）— ダリオ・アモデイ",
+      "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+      "summary": "Anthropic のダリオ・アモデイCEOが、次期モデルの事前学習を少なくとも6週間（11月から1月へ）延期し、能力の最前線を進めたモデルを学習後14日間はAI研究の改善に使わない試験的措置を導入したと明らかにした。100人超の技術系社員をアライメント・セキュリティ・監視業務へ追加で再配置し、社内システムで1万8,000件超のセキュリティ問題を修正したという。あわせて、学習前のリスク評価、政府または認定第三者による試験と公開差し止め権限、再帰的自己改善への待機期間（60〜90日程度）などを柱とする立法の5原則を提案した。",
+      "category": "security"
+    },
+    {
+      "source": "websearch",
+      "title": "検証済みの米国公共部門のサイバー防衛担当者が AWS GovCloud で Claude Mythos を使い隠れた脆弱性を発見・修正可能に",
+      "url": "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud",
+      "summary": "Anthropic は11月30日、Claude Mythos 5.2 を Amazon Bedrock 経由で AWS GovCloud（米国）に提供開始し、Cyber Verification Program で検証された米公共機関のセキュリティチームがサイバー防衛に利用できるようにした。Mythos が GovCloud で使えるのは初めてで、ITAR 対象ワークロードでも利用可能な初のリージョンとなる。先行プログラムでは2026年4〜7月に少なくとも12万9,000件の検証済み脆弱性が見つかった一方、人による検証・優先順位付けがボトルネックになりつつあると同社は指摘している。",
+      "category": "security"
+    },
+    {
+      "source": "websearch",
+      "title": "中国電信、オープンウェイトモデル「Xing4.1-Preview」を Hugging Face で公開",
+      "url": "https://huggingface.co/XingChen-AGI/Xing4.1-Preview",
+      "summary": "中国電信傘下の XingChen-AGI が、総パラメータ 285B（アクティブ約17B）の疎な MoE モデル「Xing4.1-Preview」を Apache-2.0 ライセンスで公開した。MLA と DeepSeek Sparse Attention を組み合わせた構成で、Huawei Ascend 910C 8,192基と MindSpore で学習し、ネイティブで 100万トークンのコンテキストに対応する。自己評価では GPQA Diamond 89.34、Terminal-Bench 2.1 で 80.8 などを示す一方、SWE-Bench Pro では比較対象モデルに及ばない項目もある。",
+      "category": "model"
+    },
+    {
+      "source": "websearch",
+      "title": "OpenAI、Agent Builder・Prompts API・Evals ダッシュボードを11月30日に提供終了",
+      "url": "https://developers.openai.com/api/docs/deprecations",
+      "summary": "OpenAI の非推奨一覧によると、6月3日に予告されていた Agent Builder、Prompts API（/v1/prompts）、Evals ダッシュボード・API・グレーダーが2026年11月30日に終了した。Agent Builder は Agents SDK または ChatGPT Workspace Agents への移行が推奨され、ChatKit は引き続き利用できる。Prompts はアプリケーションコードへの移行、Evals は読み取り専用となり Promptfoo への移行が案内されている。",
+      "category": "devtool"
+    },
+    {
+      "source": "websearch",
+      "title": "Lovable や Replit のインド発ライバル Rocket が事業終了へ",
+      "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+      "summary": "Salesforce Ventures などが出資するインドの AI バイブコーディング企業 Rocket（旧 DhiWise）が、12月31日でサービスを終了すると発表した。CEO の重い病気を受けて投資家が予定していた資金調達ラウンドを取り消し、ランウェイが数カ月しか残っていなかったという。新規購入は停止済みで、ユーザーにはコードとデータのダウンロードを呼びかけている。",
+      "category": "product"
+    }
+  ],
+  "slug": "2026-12-01-news"
+}

@@ -7,6 +7,13 @@
   <id>https://k-kudo-sori.github.io/aitrendnote/</id>
   <updated>2026-12-01T00:00:00+09:00</updated>
   <entry>
+    <title>2026年12月1日 のWeb速報</title>
+    <link href="https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-01-news.html" />
+    <id>https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-01-news.html</id>
+    <updated>2026-12-01T00:00:00+09:00</updated>
+    <summary>Anthropic のアモデイCEOが論考「We Must Pace the Frontier, Part 2」で次世代モデルの事前学習を少なくとも6週間延期（11月→1月）したと表明し、フロンティアAI規制の5原則を提案 / Claude Mythos 5.2 が AWS GovCloud（米国）で検証済みの米公共機関サイバー防衛チーム向けに提供開始 / 中国電信が Ascend 910C 8,192基で学習した 285B MoE のオープンウェイトモデル「Xing4.1-Preview」を Apache-2.0 で公開 / OpenAI の Agent Builder・Prompts A…</summary>
+  </entry>
+  <entry>
     <title>2026年12月1日 のAIトレンド</title>
     <link href="https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-01.html" />
     <id>https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-01.html</id>
@@ -208,12 +215,5 @@
     <id>https://k-kudo-sori.github.io/aitrendnote/notes/2026-11-15.html</id>
     <updated>2026-11-15T00:00:00+09:00</updated>
     <summary>Lovable製アプリで個人情報20万件超の露出が判明、AI生成アプリのセキュリティ責任が改めて問われる / Claude Duetを日本のTeamプランで試した実地レポートや、Claude Code並列運用・Tips記事が多数 / Ubieのクラウドエージェント基盤やagweb・terminal-macなど、エージェント実行環境の整備が進む / AI脆弱性診断の指摘の多くがOWASP ASVS L1で防げたという分析も</summary>
-  </entry>
-  <entry>
-    <title>2026年11月14日 のWeb速報</title>
-    <link href="https://k-kudo-sori.github.io/aitrendnote/notes/2026-11-14-news.html" />
-    <id>https://k-kudo-sori.github.io/aitrendnote/notes/2026-11-14-news.html</id>
-    <updated>2026-11-14T00:00:00+09:00</updated>
-    <summary>Google が高速・低コストの主力モデル「Gemini 4 Hydrogen」を発表（入力$1.50/出力$7.50 per 1Mトークン） / NVIDIA の Jensen Huang 氏が CEO を辞任、CFO の Colette Kress 氏が暫定CEOに / OpenAI がセキュリティ製品「Daybreak Red Team / Defense Factory」を発表、同日に非営利団体が大手AI5社を提訴 / Fireworks AI への侵害で Notion AI 顧客のチャット記録が流出 / Anthropic が製造業向けプラグイン「Claude for Manufa…</summary>
   </entry>
 </feed>
