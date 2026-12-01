@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-02",
+  "generatedAt": "2026/12/2 8:03:51",
+  "highlights": [
+    "Anthropicが次期モデルの事前学習を少なくとも6週間延期し、Amodei CEOがフロンティアAIの開発速度を抑える法規制を提言",
+    "OpenAIも超知能の能力に段階的な上限を設ける業界共通の安全基準を提案し、安全性をめぐる議論が活発化",
+    "Anthropicが格子暗号に関する4論文とLean 4形式証明を公開。ML-KEM/ML-DSAへの実用的脅威はないと明記",
+    "Mistralが1.24BのオープンウェイトMultimodal Embed（Clipstral）、AWSがAIネイティブのQuick Docs/Sheets/Slidesを発表"
+  ],
+  "items": [
+    {
+      "source": "websearch",
+      "title": "Anthropic、次期AIモデルを延期　Amodei氏はフロンティアを減速させる法律を要請",
+      "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+      "summary": "Anthropicは次期モデルの事前学習を11月から1月へ、少なくとも6週間延期した。モデル重みのセキュリティとアラインメント品質の向上が目的で、100人超の技術者を安全・セキュリティ分野へ移したという。Amodei CEOは、安全対策が伴わない一定能力以上のモデルの学習・展開を政府が止められる仕組みや、新しいフロンティアモデルを後継開発に使う前の60〜90日の待機期間を提案した。同社自身は試験的に14日間の待機を導入する。",
+      "category": "product"
+    },
+    {
+      "source": "websearch",
+      "title": "人々が未来の主導権を握り続けなければならない（OpenAI）",
+      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future/",
+      "summary": "OpenAIのSam Altman氏らは、超知能の能力に人間の知能を基準とした上限を設け、安全性・セキュリティ・アラインメントへの確信が高まるにつれて段階的に引き上げるという業界共通の基準を提案した。各能力段階を超えるには十分な安全策の実証を必要とし、慎重な開発者が競争で不利にならないようにする狙いがある。",
+      "category": "security"
+    },
+    {
+      "source": "websearch",
+      "title": "Anthropic、格子問題と格子暗号に関する4本の論文とLean 4形式証明を公開",
+      "url": "https://github.com/anthropics/formal-math/tree/main/lattices",
+      "summary": "Anthropicは社内研究用Claudeモデルが発見したとする格子問題に関する4本の論文と、その主要結果のLean 4形式化をGitHubで公開した。中心となる結果はModule-LWEを準多項式時間で解く量子アルゴリズム。ただし結果は漸近的なもので、ML-KEMやML-DSAのパラメータでは実用的でないと明記されている。",
+      "category": "research"
+    },
+    {
+      "source": "websearch",
+      "title": "Google、検索サービス履歴に新しいモデル学習コントロールを導入",
+      "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+      "summary": "Googleは、検索サービス履歴をオンにしたまま、Google検索・マップ・ショッピングなどでの今後のアクティビティを生成AIモデルの学習に使わせない設定を追加する。数か月かけて全世界に展開し、検索サービス履歴ページから管理できる。",
+      "category": "security"
+    },
+    {
+      "source": "websearch",
+      "title": "Mistral Multimodal Embed（Clipstral）を発表",
+      "url": "https://mistral.ai/news/mistral-multimodal-embed",
+      "summary": "Mistralは、画像・動画・多言語テキストを共通のベクトル空間で表現する、総パラメータ1.24Bのオープンウェイト埋め込みモデルを公開した。Apache 2.0ライセンスで、重みと推論コードをHugging Faceで配布する。同社の評価では、4Bパラメータ以下のオープンウェイトモデルの中で画像・動画検索の性能が最も高いとしている。",
+      "category": "model"
+    },
+    {
+      "source": "websearch",
+      "title": "AWS QuickのAIネイティブな新生産性ツールが仕事のやり方を変える",
+      "url": "https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work",
+      "summary": "AWSは、人とAIエージェントが共同編集できるドキュメント・スプレッドシート・プレゼンテーションツール「Quick Docs/Sheets/Slides」を発表した。エージェントによるデータ更新や修正は出典付きの提案として表示され、従業員が承認する。Quick Docsは2026年12月から、SheetsとSlidesは2027年1月からプレビューを提供する。",
+      "category": "product"
+    },
+    {
+      "source": "websearch",
+      "title": "Nvidia、新たな人事と追跡要件でチップ管理を強化",
+      "url": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/",
+      "summary": "Nvidiaは最高コンプライアンス責任者と最高セキュリティ責任者を新設すると発表した。米国外のネオクラウド顧客には、導入後のGPU稼働を監視するオープンソースソフト「Fleet Intelligence」の利用を義務付ける。同ソフトはNvidiaへデータを直接送信しないが、GPUの所在確認に役立つデータを規制当局が検証しやすくすることを狙う。",
+      "category": "infra"
+    }
+  ],
+  "slug": "2026-12-02-news"
+}

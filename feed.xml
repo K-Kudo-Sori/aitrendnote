@@ -7,6 +7,13 @@
   <id>https://k-kudo-sori.github.io/aitrendnote/</id>
   <updated>2026-12-02T00:00:00+09:00</updated>
   <entry>
+    <title>2026年12月2日 のWeb速報</title>
+    <link href="https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-02-news.html" />
+    <id>https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-02-news.html</id>
+    <updated>2026-12-02T00:00:00+09:00</updated>
+    <summary>Anthropicが次期モデルの事前学習を少なくとも6週間延期し、Amodei CEOがフロンティアAIの開発速度を抑える法規制を提言 / OpenAIも超知能の能力に段階的な上限を設ける業界共通の安全基準を提案し、安全性をめぐる議論が活発化 / Anthropicが格子暗号に関する4論文とLean 4形式証明を公開。ML-KEM/ML-DSAへの実用的脅威はないと明記 / Mistralが1.24BのオープンウェイトMultimodal Embed（Clipstral）、AWSがAIネイティブのQuick Docs/Sheets/Slidesを発表</summary>
+  </entry>
+  <entry>
     <title>2026年12月2日 のAIトレンド</title>
     <link href="https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-02.html" />
     <id>https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-02.html</id>
@@ -208,12 +215,5 @@
     <id>https://k-kudo-sori.github.io/aitrendnote/notes/2026-11-16.html</id>
     <updated>2026-11-16T00:00:00+09:00</updated>
     <summary>Claude Duet が Team プランの管理画面に登場、組織利用時の権限・注意点を実地検証したレポート / MCP の本番運用課題（安全性・冪等性）と、agentgateway による MCP 通信の集中管理が話題に / Ubie が全社業務を AI-Native にするクラウドエージェント基盤 Remoco の構成（Sandbox-as-a-tool）を公開 / Sebastian Raschka が RoPE など LLM の位置埋め込み手法を2026年のオープンモデルと合わせて解説 / AI エージェントがハッカブルなデバイスを選ぶ時代、という消費者ハードウェアの展望</summary>
-  </entry>
-  <entry>
-    <title>2026年11月15日 のWeb速報</title>
-    <link href="https://k-kudo-sori.github.io/aitrendnote/notes/2026-11-15-news.html" />
-    <id>https://k-kudo-sori.github.io/aitrendnote/notes/2026-11-15-news.html</id>
-    <updated>2026-11-15T00:00:00+09:00</updated>
-    <summary>OpenAI が「ChatGPT Wallet」を提供開始。エージェント（dots）がトークン化カードで代理購入し、購入ごとに生体認証で承認 / Cloudflare が AI エージェント向けブラウザエンジン「Kitesurf」を Apache 2.0 でオープンソース化 / 非営利団体4者が OpenAI・Google・Anthropic・Meta・SpaceX の AI 部門を提訴、フロンティア AI 開発の差し止めを求める / LangChain が 3億ドルのシリーズCで評価額30億ドルに。Google は Gemini 搭載スマートグラスの予約受付を開始</summary>
   </entry>
 </feed>
