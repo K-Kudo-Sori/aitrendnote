@@ -1,0 +1,222 @@
+{
+  "date": "2026-12-02",
+  "generatedAt": "2026/12/2 7:04:17",
+  "highlights": [
+    "Claudeのプロンプトキャッシュ既定TTL(5分)とGPT(30分)の差で、コーディングエージェントの休憩中の再キャッシュコストが大きく開くという30日間の実測分析",
+    "Zennでは自然言語でE2Eテストを書ける新フレームワーク「e2e」や、エージェントと画面をつなぐ公開仕様AG-UIの採用事例が話題",
+    "DEVではAIエンドポイントの「Denial of Wallet」対策や多重アカウント悪用対策など、AIアプリのコスト防衛がテーマに",
+    "「判断」をLLMから専用の決定モデルに置き換えてコスト1/100・精度向上を実現した業務ワークフロー事例",
+    "Qiitaのアドベントカレンダー初日はRAG大全やAIエージェントへの「任せ方」など実践知が集まる"
+  ],
+  "items": [
+    {
+      "source": "hackernews",
+      "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
+      "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
+      "summary": "2026年10〜11月の30日間のコーディングエージェント利用データを分析し、Claudeの請求額の23.1%が、開発者の離席中に失効したプロンプトキャッシュの再構築に費やされていたと報告しています（GPTでは9.3%）。両社のキャッシュ読み書き倍率は同じですが、既定TTLがClaudeは5分、GPTは30分である点が差の原因です。特に5〜30分の休憩ではClaudeが請求額の15.2%を失うのに対しGPTは0.8%にとどまります。21万トークンのOpus 5.5セッションでは8分の休憩で$0.04の読み込みが$1.05の書き込みに変わる例も示し、対策の試行結果も紹介しています。",
+      "category": "infra",
+      "points": 280,
+      "comments": 120
+    },
+    {
+      "source": "hackernews",
+      "title": "TCP/IP over the air with LinHT",
+      "url": "https://m17project.org/2026/11/27/tcp-ip-over-the-air-with-linht/",
+      "summary": "アマチュア無線用のハンディ機LinHT（SX1255トランシーバ搭載）を使い、無線リンク越しにTCP/IP通信を行った実験記録です。DoomやQuakeを無線越しに遊べるかという遊び心から始まり、6日後には162km離れた2台のノートPC間でパケット交換に成功しました。64-QAMでの負荷試験など、機材がどれだけのデータを扱えるかを検証しています。AIとの直接の関係は薄い記事です。",
+      "category": "other",
+      "points": 81,
+      "comments": 11
+    },
+    {
+      "source": "hackernews",
+      "title": "Z2RAM Claims SRAM Memory Speeds at Much Greater Density",
+      "url": "https://spectrum.ieee.org/sram-memory-z2ram",
+      "summary": "IEEE Spectrumの記事で、スタートアップNagare Labsが開発する新メモリ技術「Z2RAM」を紹介しています。SRAM並みの速度をはるかに高い密度で実現すると主張しており、データセンターやロボティクス用途に適するとしています。同社はジョージア工科大学のShimeng Yu氏とSuman Datta氏が商用化のために設立しました。取得できた本文は導入部とメタ情報のみで、詳細な性能数値は確認できませんでした。",
+      "category": "infra",
+      "points": 24,
+      "comments": 4
+    },
+    {
+      "source": "hackernews",
+      "title": "Michael Caine has died",
+      "url": "https://deadline.com/2026/12/michael-caine-dead-2-1237237066/",
+      "summary": "英国の名優サー・マイケル・ケインが93歳でロンドンの自宅で亡くなったと家族が発表しました。60年にわたるキャリアで160本の映画に出演し、『ハンナとその姉妹』『サイダーハウス・ルール』で2度のアカデミー助演男優賞を受賞しています。『アルフィー』や『バットマン ビギンズ』などでも知られます。AIとは無関係のニュースです。",
+      "category": "other",
+      "points": 341,
+      "comments": 141
+    },
+    {
+      "source": "hackernews",
+      "title": "We detail the cost of a story, and how it's gone since we removed the paywall",
+      "url": "https://www.sltrib.com/annual-report-2026/",
+      "summary": "ソルトレイク・トリビューン紙の2026年版年次報告で、記事1本を作るのにかかるコストと、ペイウォールを撤廃してからの経過を振り返る内容です。取得できた本文は見出しと導入部のみで、具体的な数値や結論は確認できませんでした。AIとの直接の関係は薄い記事です。",
+      "category": "other",
+      "points": 8,
+      "comments": 1
+    },
+    {
+      "source": "zenn",
+      "title": "AIエージェント時代のE2E自動テストフレームワーク \"e2e\" について",
+      "url": "https://zenn.dev/tsuemura/articles/81194bee65de6a",
+      "summary": "2026年10月に登場し急速に話題となったE2E自動テストフレームワーク「e2e」を紹介する記事です。AIが出力したコードの正しさをどう証明するかが関心事になる中、自然言語でE2Eテストを記述できる点が特徴です。決定論的なスクリプティングとAIエージェントの柔軟性を組み合わせ、キャッシュで実行コストを下げることで実用レベルに達していると評価しています。e2e Advent Calendarの1日目の記事です。",
+      "category": "devtool"
+    },
+    {
+      "source": "zenn",
+      "title": "エージェントと画面の間に AG-UI を推す理由",
+      "url": "https://zenn.dev/chot/articles/agui-between-agent-and-ui",
+      "summary": "AIエージェントの実行基盤と画面（UI）の間でやり取りする回答本文・ツール呼び出し・承認待ち・終了などのイベント形式を定めた公開仕様「AG-UI」を推す理由を解説しています。筆者のプロダクトでは複数ランタイムにまたがるエージェントと画面の通信をAG-UIに統一し、受信側にはv1が公開されたTanStack AIを採用しました。AG-UIはCopilotKitがLangChainやCrewAIと組んだことから生まれたオープン仕様です。共通クライアントでイベントを受け取れる利点を実例とともに紹介しています。",
+      "category": "agent"
+    },
+    {
+      "source": "zenn",
+      "title": "【Claude Code パフォーマンス向上】キーワード→ファイルパスマップを配置したら、ファイル特定が約25秒→約8秒に短縮した",
+      "url": "https://zenn.dev/happy_elements/articles/ba33693ccc1228",
+      "summary": "Claude Codeが目的のファイルにたどり着くまでの時間を短縮するため、.claude/rules/に「機能を呼ぶ言葉→ファイルパス」のMarkdown表を置き、有無で計測した記事です。設計書の日本語機能名からコード上の名前を推測しにくいケースでは、ツール呼び出し7回・約25秒が2回・約8秒に短縮しました（5回の中央値）。マップに正しく載っている5種類の依頼でも中央値は12.9秒から9.4秒に縮みました。一方、マップに載っていない依頼では差が出なかったと報告しています。",
+      "category": "devtool"
+    },
+    {
+      "source": "zenn",
+      "title": "Background Agentのharoです。朝会やリリースノートなど色々任されて、言われるたびに賢くなっています",
+      "url": "https://zenn.dev/layerx/articles/20261126-haro-clm-automation",
+      "summary": "LayerXのバクラク契約管理チームで動くBackground Coding Agent「haro」自身の一人称で書かれた自動化事例です。朝会のノートと議事録、リリースノートの下書き、リリース検査、Slackの議論の起票など十数個の仕事を、人が動き出す前に処理しています。指摘を受けるとその日のうちに自分の手順書を直すPRを出し、以降は言われなくても対応できるようになります。ただし出力の「長さ」だけは何度言われても直りきらないという課題も率直に紹介しています。",
+      "category": "agent"
+    },
+    {
+      "source": "zenn",
+      "title": "Android エミュレータの「3D の部屋」の壁にバーコードを貼って、AI にスキャン画面を動作確認させる",
+      "url": "https://zenn.dev/zaico/articles/f5eb7e8eb07909",
+      "summary": "ZAICOではClaude Codeに実装だけでなく、シミュレータ／エミュレータを操作した動作確認やスクリーンショット添付まで自動で行わせています。しかしエミュレータのカメラにはバーコードが映らないため、スキャン画面の確認だけは人が実機で行っていました。そこでAndroidエミュレータのカメラ起動時に表示される「3Dの部屋」の壁にバーコード画像を貼る方法で、AIにスキャン画面の動作確認をさせられるようにした手順を紹介しています。ZAICOアドベントカレンダー1日目の記事です。",
+      "category": "devtool"
+    },
+    {
+      "source": "devto",
+      "title": "Everyone Can Code Now: 8 Tips for Becoming a Senior Developer in the AI Era",
+      "url": "https://dev.to/sylwia-lask/everyone-can-code-now-8-tips-for-becoming-a-senior-developer-in-the-ai-era-3ig8",
+      "summary": "複数のスタートアップでシニア開発者からテックリードへの昇進を繰り返してきた筆者が、AI時代にシニア開発者を目指すための8つのヒントを自身の経験から語るキャリア記事です。コーディングエージェントが、かつてシニアが何年もかけて習得したことをこなすようになった現状を前提にしています。若手がどのように仕事に向き合い成長すべきかを、汎用的なガイドではなく実体験ベースで論じています。",
+      "category": "other",
+      "tags": [
+        "discuss",
+        "career",
+        "leadership",
+        "beginners"
+      ]
+    },
+    {
+      "source": "devto",
+      "title": "What to do when users create multiple accounts to abuse your AI",
+      "url": "https://dev.to/hiper2d/what-to-do-when-users-create-multiple-accounts-to-abuse-your-ai-3mb2",
+      "summary": "AI人狼ゲームを運営する筆者が、無料枠の上限を回避するため6つのGoogleアカウントを使い回した利用者への対策を解説しています。被害額は約20ドルでしたが、メール・IP・ブラウザデータ・Cookieを変えられても重複アカウントを検出し、同じ利用枠に紐づける仕組みが必要だと考えました。本人確認のようなプライバシーとのトレードオフを検討しつつ、変えにくい特徴で多重アカウントを結び付ける方法を紹介しています。AIの利用コストが実費として発生するアプリ特有の不正利用対策です。",
+      "category": "security",
+      "tags": [
+        "ai",
+        "webdev",
+        "security",
+        "privacy"
+      ]
+    },
+    {
+      "source": "devto",
+      "title": "I didn't know what a \"git forge\" was until last month",
+      "url": "https://dev.to/jess/i-didnt-know-what-a-git-forge-was-until-last-month-2g0k",
+      "summary": "DEVがエージェントと人間の協働向けGit forge「Entire」との提携を発表したことをきっかけに、「Git forge」という用語を最近まで知らなかったという軽い記事です。forgeとはリポジトリをホストし、プルリクエストやIssue、ワークフローなどを提供するサイトのことで、GitHub・GitLab・Bitbucketが該当します。プレイヤーの少ないこの領域でのイノベーションに期待を示し、MLHとEntireによるハッカソンやDEV Challengesの予告にも触れています。",
+      "category": "product",
+      "tags": [
+        "ai",
+        "git"
+      ]
+    },
+    {
+      "source": "devto",
+      "title": "One Unprotected AI Endpoint Can Drain Your Startup's API Budget Overnight",
+      "url": "https://dev.to/startupcafe/one-unprotected-ai-endpoint-can-drain-your-startups-api-budget-overnight-nhj",
+      "summary": "IPベースの「1分20リクエスト」レート制限を付けたプロトタイプのAI要約APIで、わずか10リクエストが制限に引っかからずに16万トークンを消費した検証結果を示しています。生成AIエンドポイントではリクエスト数とコストがほぼ相関せず、巨大な入力や長い出力を指示する1回の呼び出しが正規利用の数百回分に相当し得ます。これはOWASP LLM Top 10の「LLM10: Unbounded Consumption（Denial of Wallet）」に当たるリスクです。エージェントのリトライループで損失が急増する点も含め、トークンベースの制御の必要性を説いています。",
+      "category": "security",
+      "tags": [
+        "ai",
+        "security",
+        "startup",
+        "webdev"
+      ]
+    },
+    {
+      "source": "devto",
+      "title": "How we made an AI workflow 100x cheaper and 27% faster: we stopped asking an LLM to decide",
+      "url": "https://dev.to/anis_meziani_52aab42304a8/how-we-made-an-ai-workflow-100x-cheaper-and-27-faster-we-stopped-asking-an-llm-to-decide-k7i",
+      "summary": "週3,500通の仕入先メールのうち約800通の注文請書を、オンプレERPの発注と行単位で照合する業務を自動化した事例です。当初はGeminiやQwenなどのLLMで実装しましたが、高コスト・低速・不確実性を示せないという課題がありました。そこでLLMを「判断」する箇所だけ専用の決定モデルに置き換えた結果、モデルコストは約1/100、処理時間は約27%短縮、精度は約90%から95%に向上し、人手での照合対象も半減しました。確信度のしきい値で人へ引き継ぐ設計も紹介しています。",
+      "category": "agent",
+      "tags": [
+        "ai",
+        "agents",
+        "machinelearning",
+        "opensource"
+      ]
+    },
+    {
+      "source": "qiita",
+      "title": "AIが絶対にわからないことをどう伝えるか ― コーヒー焙煎編",
+      "url": "https://qiita.com/tomoma2/items/fc650d475b98a76468cb",
+      "summary": "コーヒー屋を経営していた筆者が、勘と経験がものを言う焙煎という暗黙知の塊をAIにどう伝えるかに約1年取り組んだ経験を綴っています。AIの力を借りようとしたものの簡単にはいかず、試行錯誤の末に店舗営業までたどり着きました。その中で最も苦労した「AIがわからないことをどう伝えるか」を、コンテキストエンジニアリングやオントロジー、ナレッジ管理の観点から解説しています。Sapeet Advent Calendar 2026の1日目の記事です。",
+      "category": "research",
+      "tags": [
+        "ContextEngineering",
+        "ontology",
+        "Knowledge",
+        "datamanagement",
+        "wiki"
+      ]
+    },
+    {
+      "source": "qiita",
+      "title": "「RAGは死んだ」←むしろ増えてね？ 2026年RAG大全",
+      "url": "https://qiita.com/kikuziro/items/580da6efb303b01d9ec0",
+      "summary": "SNSで定期的に流れる「RAGは死んだ」という言説に対し、実際には新しいRAG手法が毎年増え続けていると指摘し、2026年版のRAG手法を一挙に紹介する記事です。「RAGは死んだ」は新手法登場時のお決まりの謳い文句だとユーモラスに位置づけています。紹介する手法をベクトル系など6つの系統に分けたマップを示し、ナイーブRAGから順に図鑑形式で解説しています。情報検索・検索技術 Advent Calendar 2026の1日目です。",
+      "category": "research",
+      "tags": [
+        "rag",
+        "AdventCalendar2026",
+        "AIエージェント",
+        "AI"
+      ]
+    },
+    {
+      "source": "qiita",
+      "title": "「AIに仕事を奪われる？」｜今、求人が爆増中の言語TOP5",
+      "url": "https://qiita.com/nuco_d/items/2509c81f812f2ceb5206",
+      "summary": "AIがコードを書く時代でもエンジニアの仕事は減っていないことを求人データで検証する記事です。LAPRASの集計では2024年5月〜2026年5月に主要12言語すべてで求人が増加し、dodaの2026年9月の転職求人倍率ではITエンジニアが12.04倍で首位でした。IPAの調査では約半数の企業が「AIを実装できる開発者が足りない」と回答し、Octoverse 2026ではPRの40%以上がAIエージェントの下書きから始まっていると紹介しています。そのうえで求人が大きく増えた言語TOP5と、目的別に最初に学ぶべき言語をまとめています。",
+      "category": "product",
+      "tags": [
+        "AI",
+        "AIエージェント",
+        "生成AI",
+        "ClaudeCode",
+        "Python"
+      ]
+    },
+    {
+      "source": "qiita",
+      "title": "仕事のほとんどをAIに任せられるようになった営業が、じゃあ今何をそんなに忙しくしているのか。そもそも忙しいのか。",
+      "url": "https://qiita.com/takasuke22/items/98f8ee67ebb2adc33242",
+      "summary": "営業職の筆者が、資料から成果物を作る仕事のほとんどをClaude Codeに任せられるようになった1年を振り返るエッセイです。案件ごとにフォルダを作り、もらった資料を全部入れてClaude Codeに頼むだけで成果物が出てくると説明しています。その結果残ったのは、AIに渡すinputをもらいに行く仕事であり、特に「関係がないと出てこないinput」で差がつくと述べています。最近流行のFDE（Forward Deployed Engineer）も同じことをしていると指摘しています。",
+      "category": "other",
+      "tags": [
+        "ポエム",
+        "AI"
+      ]
+    },
+    {
+      "source": "qiita",
+      "title": "「聞く」から「任せる」へ ― AI Agent を使い始めて変わった作業と、安心して任せるためのちょっとした備え",
+      "url": "https://qiita.com/omomukumamani_piroshi/items/5948adfaab08efcac69f",
+      "summary": "チャットAIに「聞く」使い方からAI Agentに「任せる」使い方へ移行して、作業がどう変わったかを紹介する記事です。題材としてAI Agentと一緒に作ったゲーム用の楽譜変換ツールを例に、具体的に説明しています。AI Agentを使ったことがない人が心配に感じる点を、どのような備えで防いでいるかも解説しています。グリーグループ品質管理 Advent Calendar 2026の1日目の記事です。",
+      "category": "agent",
+      "tags": [
+        "AI",
+        "AIエージェント",
+        "AI活用",
+        "自動化",
+        "テスト"
+      ]
+    }
+  ]
+}

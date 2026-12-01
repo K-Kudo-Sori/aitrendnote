@@ -5,7 +5,14 @@
   <link href="https://k-kudo-sori.github.io/aitrendnote/feed.xml" rel="self" />
   <link href="https://k-kudo-sori.github.io/aitrendnote/" />
   <id>https://k-kudo-sori.github.io/aitrendnote/</id>
-  <updated>2026-12-01T00:00:00+09:00</updated>
+  <updated>2026-12-02T00:00:00+09:00</updated>
+  <entry>
+    <title>2026年12月2日 のAIトレンド</title>
+    <link href="https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-02.html" />
+    <id>https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-02.html</id>
+    <updated>2026-12-02T00:00:00+09:00</updated>
+    <summary>Claudeのプロンプトキャッシュ既定TTL(5分)とGPT(30分)の差で、コーディングエージェントの休憩中の再キャッシュコストが大きく開くという30日間の実測分析 / Zennでは自然言語でE2Eテストを書ける新フレームワーク「e2e」や、エージェントと画面をつなぐ公開仕様AG-UIの採用事例が話題 / DEVではAIエンドポイントの「Denial of Wallet」対策や多重アカウント悪用対策など、AIアプリのコスト防衛がテーマに / 「判断」をLLMから専用の決定モデルに置き換えてコスト1/100・精度向上を実現した業務ワークフロー事例 / Qiitaのアドベントカレンダー初日はR…</summary>
+  </entry>
   <entry>
     <title>2026年12月1日 のWeb速報</title>
     <link href="https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-01-news.html" />
@@ -208,12 +215,5 @@
     <id>https://k-kudo-sori.github.io/aitrendnote/notes/2026-11-15-news.html</id>
     <updated>2026-11-15T00:00:00+09:00</updated>
     <summary>OpenAI が「ChatGPT Wallet」を提供開始。エージェント（dots）がトークン化カードで代理購入し、購入ごとに生体認証で承認 / Cloudflare が AI エージェント向けブラウザエンジン「Kitesurf」を Apache 2.0 でオープンソース化 / 非営利団体4者が OpenAI・Google・Anthropic・Meta・SpaceX の AI 部門を提訴、フロンティア AI 開発の差し止めを求める / LangChain が 3億ドルのシリーズCで評価額30億ドルに。Google は Gemini 搭載スマートグラスの予約受付を開始</summary>
-  </entry>
-  <entry>
-    <title>2026年11月15日 のAIトレンド</title>
-    <link href="https://k-kudo-sori.github.io/aitrendnote/notes/2026-11-15.html" />
-    <id>https://k-kudo-sori.github.io/aitrendnote/notes/2026-11-15.html</id>
-    <updated>2026-11-15T00:00:00+09:00</updated>
-    <summary>Lovable製アプリで個人情報20万件超の露出が判明、AI生成アプリのセキュリティ責任が改めて問われる / Claude Duetを日本のTeamプランで試した実地レポートや、Claude Code並列運用・Tips記事が多数 / Ubieのクラウドエージェント基盤やagweb・terminal-macなど、エージェント実行環境の整備が進む / AI脆弱性診断の指摘の多くがOWASP ASVS L1で防げたという分析も</summary>
   </entry>
 </feed>
