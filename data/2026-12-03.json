@@ -1,0 +1,222 @@
+{
+  "date": "2026-12-03",
+  "generatedAt": "2026/12/3 7:03:47",
+  "highlights": [
+    "AIによる暗号・数学的進展への対応、AI前提の言語/テスト/形式検証など開発基盤の変化",
+    "Claude Code・MCP・AG-UI・ハーネスなどエージェント運用ノウハウが多数",
+    "AI時代の働き方・思考力への省察記事も目立つ"
+  ],
+  "items": [
+    {
+      "source": "hackernews",
+      "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+      "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+      "summary": "Jason Donenfeld が WireGuard 開発 ML に投稿し、AI による数学的進展が暗号の安全性に影響しうるという最近の議論を受け、プロジェクトとして対応を進めていると表明した。現状でも 256 ビットの事前共有鍵オプションがあり、懸念があれば利用を検討できると案内している。ポスト量子対応の WireGuard v2 を含む今後の方向性を検討中である。",
+      "category": "security",
+      "points": 84,
+      "comments": 6
+    },
+    {
+      "source": "hackernews",
+      "title": "Anthropic and OpenAI should release their secret internal models",
+      "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
+      "summary": "Dwarkesh Patel が、Anthropic と OpenAI は社内の非公開モデルを公開すべきだと主張するエッセイ。Dario Amodei が再帰的自己改善の速度を抑える立法案を含むペース配分の論考を出したことを受けたものである。透明性とアライメントの観点から、内部モデルの公開を求めている。",
+      "category": "product",
+      "points": 249,
+      "comments": 92
+    },
+    {
+      "source": "hackernews",
+      "title": "AI adoption is an org design problem",
+      "url": "https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem",
+      "summary": "Proton の CEO が AI 懐疑的な従業員を強い言葉で批判して議論になった件を出発点に、AI 導入は技術よりも組織設計の問題だと論じる記事。従来の変革マネジメントの手法が、前例のない技術でも展開を円滑にすると述べている。",
+      "category": "product",
+      "points": 75,
+      "comments": 40
+    },
+    {
+      "source": "hackernews",
+      "title": "The Rights Monster Legal, Ethical, and Scientific Problems with AI Personhood",
+      "url": "https://therightsmonster.org/",
+      "summary": "フロンティア AI に人格権を与えることの法的・倫理的・科学的問題を、神経科学・哲学・法学から検討した論文。現在のニューラルネットワークは意識を宿す可能性が低く、仮に宿っても人格の根拠となる種類ではないと論じる。人格付与は正当化できず有害だと結論づけている。",
+      "category": "research",
+      "points": 15,
+      "comments": 8
+    },
+    {
+      "source": "hackernews",
+      "title": "Truss: A programming language optimized for agent-written software",
+      "url": "https://github.com/finiteloop/truss",
+      "summary": "Truss は AI エージェントが書くことを前提に、人間による検証のしやすさと正しさを最適化したプログラミング言語。人間の書きやすさではなく、執筆時にトークンを費やして永続的な正確性と性能を高める設計思想である。信頼性・安全性・性能の向上を狙う。",
+      "category": "devtool",
+      "points": 72,
+      "comments": 48
+    },
+    {
+      "source": "zenn",
+      "title": "AIエージェント時代のE2E自動テストフレームワーク \"e2e\" について",
+      "url": "https://zenn.dev/tsuemura/articles/81194bee65de6a",
+      "summary": "AI コーディングエージェント時代の E2E テストフレームワーク「e2e」の紹介。自然言語でテストを書け、決定論的スクリプトと AI エージェントの柔軟性、キャッシュによる実行コスト低減を組み合わせている。2026年10月の登場後に話題となり、Playwright コードとの対比で特徴を説明している。",
+      "category": "devtool"
+    },
+    {
+      "source": "zenn",
+      "title": "AIに直接バイナリを編集させたら、コンパイラの-O3よりも早くなり、その正しさもLean 4で証明できた話",
+      "url": "https://zenn.dev/koukyosyumei/articles/c12422d128b9c6",
+      "summary": "NoCompiler に 2 つの機械語プログラムの機能等価性を検証する機能を追加し、AI エージェントにコンパイラ出力のバイナリを直接最適化させた事例。-O3 より高速になり、その正しさを Lean 4 で形式的に証明できたという。コンパイラが生成した機械語の最適化を AI と形式検証で保証する試みである。",
+      "category": "research"
+    },
+    {
+      "source": "zenn",
+      "title": "【Claude Code パフォーマンス向上】キーワード→ファイルパスマップを配置したら、ファイル特定が約25秒→約8秒に短縮した",
+      "url": "https://zenn.dev/happy_elements/articles/ba33693ccc1228",
+      "summary": "Claude Code に .claude/rules/ へキーワード→ファイルパスのマップを置くと、ファイル特定が約 25 秒・ツール呼び出し 7 回から約 8 秒・2 回に短縮されたという計測記事。マップに載った 5 種類でも中央値が改善した。一方、対応を間違えたマップでは 5 回とも別機能のファイルを答えており、正確性が重要である。",
+      "category": "devtool"
+    },
+    {
+      "source": "zenn",
+      "title": "NotebookLM を Claude Code で使う：公式 MCP でメモを入れ、原本は Git に残す",
+      "url": "https://zenn.dev/motowo/articles/notebooklm-mcp-claude-code",
+      "summary": "Claude Code から公式 MCP で NotebookLM（現 Gemini Notebook）にメモの写しを入れ、原本は Git に残す運用の紹介。スクラップが 300 件を超え grep では言い換えに対応できない課題を解決する。Gemini アプリで複数ノートブックをまたいで質問できる。",
+      "category": "agent"
+    },
+    {
+      "source": "zenn",
+      "title": "エージェントと画面の間に AG-UI を推す理由",
+      "url": "https://zenn.dev/chot/articles/agui-between-agent-and-ui",
+      "summary": "AI エージェントと画面の通信形式を定めた公開仕様 AG-UI を推す理由を述べた記事。回答本文・ツール呼び出し・承認待ち・実行終了などをイベントで送る仕組みで、受信側に TanStack AI（2026年10月に v1）を使い共通クライアント化した。MCP や A2A と並ぶ、エージェントと利用者の画面間を担う仕様と位置づけている。",
+      "category": "agent"
+    },
+    {
+      "source": "devto",
+      "title": "Everyone Can Code Now: 8 Tips for Becoming a Senior Developer in the AI Era",
+      "url": "https://dev.to/sylwia-lask/everyone-can-code-now-8-tips-for-becoming-a-senior-developer-in-the-ai-era-3ig8",
+      "summary": "AI 時代にシニア開発者へ成長するための 8 つのヒントを、テックリードの経験から紹介する記事。コーディングエージェントが以前は経験を要した作業をこなせるようになった中での、若手の成長の仕方を論じる。",
+      "category": "other",
+      "tags": [
+        "discuss",
+        "career",
+        "leadership",
+        "beginners"
+      ]
+    },
+    {
+      "source": "devto",
+      "title": "One Unprotected AI Endpoint Can Drain Your Startup's API Budget Overnight",
+      "url": "https://dev.to/startupcafe/one-unprotected-ai-endpoint-can-drain-your-startups-api-budget-overnight-nhj",
+      "summary": "保護されていない AI エンドポイントが一晩でスタートアップの API 予算を使い果たしうると警告する記事。IP あたり毎分 20 リクエストの制限を置いても、30 秒の 10 リクエストで 16 万トークンを消費し制限が作動しなかった。エージェントのリトライループがトークン消費を急増させるため、トークン単位の対策が必要である。",
+      "category": "security",
+      "tags": [
+        "ai",
+        "security",
+        "startup",
+        "webdev"
+      ]
+    },
+    {
+      "source": "devto",
+      "title": "Gemma 4 as an Agent on an 8 GB GPU: E2B, E4B or 12B?",
+      "url": "https://dev.to/gde/gemma-4-as-an-agent-on-an-8-gb-gpu-e2b-e4b-or-12b-4l8",
+      "summary": "8GB GPU（RTX 3050）で Gemma 4 をエージェントとして動かす比較。ドラフターと思考オフの 12B はファイルツール呼び出しの 500 タスク中 485 件に回答し、E4B は 189、E2B は 83 だった。思考オンの E4B は 435 まで伸びたが、所要は 118.6 分で 12B の 54.1 分より遅かった。",
+      "category": "model",
+      "tags": [
+        "gemma",
+        "llm",
+        "agents",
+        "ai"
+      ]
+    },
+    {
+      "source": "devto",
+      "title": "Declarative WebMCP in React: Read the Form Before Updating State",
+      "url": "https://dev.to/gde/declarative-webmcp-in-react-read-the-form-before-updating-state-ogn",
+      "summary": "宣言型 WebMCP を React で使う際、エージェントがフォームを埋めた後に古い React の値を読んでしまう問題への設計案。DOM に編集可能フィールドを持たせ、送信時に FormData のスナップショットを取り、React 側は別の責務を持たせる。同期用の effect を増やすより単純だと述べている。",
+      "category": "agent",
+      "tags": [
+        "mcp",
+        "react",
+        "typescript",
+        "webdev"
+      ]
+    },
+    {
+      "source": "devto",
+      "title": "What Breaks After You Ship With AI?",
+      "url": "https://dev.to/codenewbie/what-breaks-after-you-ship-with-ai-1bb6",
+      "summary": "CodeNewbie Podcast の新シーズン第 1 話「I Built It With AI. Now What?」の告知記事。AI で初めてのアプリを作った開発者やバイブコーダーに、出荷後に何が起きるかを聞く内容である。",
+      "category": "other",
+      "tags": [
+        "codenewbie",
+        "podcast",
+        "ai",
+        "beginners"
+      ]
+    },
+    {
+      "source": "qiita",
+      "title": "「RAGは死んだ」←むしろ増えてね？ 2026年RAG大全",
+      "url": "https://qiita.com/kikuziro/items/580da6efb303b01d9ec0",
+      "summary": "「RAG は死んだ」という言説に対し、2026年は新しい RAG がむしろ増えていると、6 系統の RAG 手法を一挙に整理した記事。ナイーブ RAG は手軽だが型番などの固有名詞に弱く、ハイブリッド検索はキーワードとベクトルの結果を統合して補う。ユースケースと苦手なことも表で紹介している。",
+      "category": "research",
+      "tags": [
+        "rag",
+        "AdventCalendar2026",
+        "AIエージェント",
+        "AI"
+      ]
+    },
+    {
+      "source": "qiita",
+      "title": "Muse飲みやってみた【人間主権喪失】",
+      "url": "https://qiita.com/kusa_wall/items/10fb9a2b0a10fe2fa16e",
+      "summary": "個人向け AI エージェント「Muse」を使い、居酒屋の飲み会を全部おまかせで手配する「Muse飲み」を会社で試した体験記。Muse は専用コンピュータを持ち、Web 操作・メール／カレンダー連携・定期タスク・成果物作成・買い物と支払いなどを行う。Web・モバイル・Mac・Chrome 拡張・WhatsApp で使える。",
+      "category": "product",
+      "tags": [
+        "Muse",
+        "AI活用",
+        "AIエージェント"
+      ]
+    },
+    {
+      "source": "qiita",
+      "title": "AI使いすぎてアホになってないか心配だった私の振り返り",
+      "url": "https://qiita.com/WdknWdkn/items/abe1552f4b936299a1e8",
+      "summary": "AI を使いすぎて思考力が落ちていないか不安になった執行役員が、1 年分の Claude とのやり取りを振り返った記事。AI の物量とそれっぽさに流され、考えずに承認する判断者になる危険を指摘する。局所最適で負債が積み上がらないよう人が導く必要があると述べる。",
+      "category": "other",
+      "tags": [
+        "生成AI",
+        "マネジメント",
+        "ClaudeCode",
+        "教育",
+        "AI"
+      ]
+    },
+    {
+      "source": "qiita",
+      "title": "お前らが AI と書いた記事がクソつまらん理由。",
+      "url": "https://qiita.com/haihaikazuma/items/15622d5b1c64b9d8d689",
+      "summary": "AI と壁打ちしたり推敲させたりすると、意見が一般化され記事が平凡でつまらなくなると主張するエッセイ。知らない情報を書いてしまうことも原因に挙げる。AI の意見を優先せず、間違いを書く勇気も人の強みだと述べる。",
+      "category": "other",
+      "tags": [
+        "ポエム",
+        "執筆",
+        "AI",
+        "壁打ち",
+        "聖杯"
+      ]
+    },
+    {
+      "source": "qiita",
+      "title": "AI ハーネスエンジニアリングを実践してAI開発の品質を検証みました",
+      "url": "https://qiita.com/magic10r/items/0c0b6b1a68e4af6e0c5e",
+      "summary": "CLAUDE.md・Skills・Hooks・Subagents・MCP・Agent SOP でハーネスを構成し、AI ハーネスエンジニアリングで開発品質を検証した記事。毎回必要な情報は CLAUDE.md、必要時のみの手順は Skills、自動処理は Hooks と使い分ける。Web システム開発を想定し、AI エージェントを安定して働かせる環境を実践する。",
+      "category": "devtool",
+      "tags": [
+        "AI",
+        "AIエージェント",
+        "ハーネスエンジニアリング",
+        "AdventCalendar2026"
+      ]
+    }
+  ]
+}

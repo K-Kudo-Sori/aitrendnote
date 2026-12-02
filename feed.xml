@@ -5,7 +5,14 @@
   <link href="https://k-kudo-sori.github.io/aitrendnote/feed.xml" rel="self" />
   <link href="https://k-kudo-sori.github.io/aitrendnote/" />
   <id>https://k-kudo-sori.github.io/aitrendnote/</id>
-  <updated>2026-12-02T00:00:00+09:00</updated>
+  <updated>2026-12-03T00:00:00+09:00</updated>
+  <entry>
+    <title>2026年12月3日 のAIトレンド</title>
+    <link href="https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-03.html" />
+    <id>https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-03.html</id>
+    <updated>2026-12-03T00:00:00+09:00</updated>
+    <summary>AIによる暗号・数学的進展への対応、AI前提の言語/テスト/形式検証など開発基盤の変化 / Claude Code・MCP・AG-UI・ハーネスなどエージェント運用ノウハウが多数 / AI時代の働き方・思考力への省察記事も目立つ</summary>
+  </entry>
   <entry>
     <title>2026年12月2日 のWeb速報</title>
     <link href="https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-02-news.html" />
@@ -208,12 +215,5 @@
     <id>https://k-kudo-sori.github.io/aitrendnote/notes/2026-11-16-news.html</id>
     <updated>2026-11-16T00:00:00+09:00</updated>
     <summary>Cursor が侵害を公表：Fireworks AI の漏えいキー経由で偽の Claude Code 拡張が配布され、最大約5,000人の開発者に影響の可能性 / Google Research が Antigravity のマルチエージェント機能 /teamwork を紹介、数学予想の Lean 形式化などの成果を報告 / Lovable 製アプリの多数が認証なしで DB レコードを露出しているとの調査報告（15.9万プロジェクトを分析） / 米当局が北朝鮮の「FaceStealer」作戦を妨害、ビデオ会議を悪用し4億ドル超の暗号資産を窃取 / Nvidia 前CEO 辞任騒動の渦中で M…</summary>
-  </entry>
-  <entry>
-    <title>2026年11月16日 のAIトレンド</title>
-    <link href="https://k-kudo-sori.github.io/aitrendnote/notes/2026-11-16.html" />
-    <id>https://k-kudo-sori.github.io/aitrendnote/notes/2026-11-16.html</id>
-    <updated>2026-11-16T00:00:00+09:00</updated>
-    <summary>Claude Duet が Team プランの管理画面に登場、組織利用時の権限・注意点を実地検証したレポート / MCP の本番運用課題（安全性・冪等性）と、agentgateway による MCP 通信の集中管理が話題に / Ubie が全社業務を AI-Native にするクラウドエージェント基盤 Remoco の構成（Sandbox-as-a-tool）を公開 / Sebastian Raschka が RoPE など LLM の位置埋め込み手法を2026年のオープンモデルと合わせて解説 / AI エージェントがハッカブルなデバイスを選ぶ時代、という消費者ハードウェアの展望</summary>
   </entry>
 </feed>
