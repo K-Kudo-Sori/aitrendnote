@@ -7,6 +7,13 @@
   <id>https://k-kudo-sori.github.io/aitrendnote/</id>
   <updated>2026-12-03T00:00:00+09:00</updated>
   <entry>
+    <title>2026年12月3日 のWeb速報</title>
+    <link href="https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-03-news.html" />
+    <id>https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-03-news.html</id>
+    <updated>2026-12-03T00:00:00+09:00</updated>
+    <summary>Google が低遅延の音声モデル Gemini 4 Live / Live Translate を発表 / Ai2 がオープンなビジュアルWebエージェント MolmoWeb 2 を公開 / Mistral がオープンウェイトのマルチモーダル埋め込みモデルを公開</summary>
+  </entry>
+  <entry>
     <title>2026年12月3日 のAIトレンド</title>
     <link href="https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-03.html" />
     <id>https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-03.html</id>
@@ -208,12 +215,5 @@
     <id>https://k-kudo-sori.github.io/aitrendnote/notes/2026-11-17.html</id>
     <updated>2026-11-17T00:00:00+09:00</updated>
     <summary>Microsoft 365 の大規模メール障害は7月の修正に潜んでいた不具合が原因と公表（負荷試験の偏りが盲点に） / Ubie が全社 AI-Native 化のためのクラウドエージェント基盤 Remoco を紹介（Sandbox-as-a-tool 構成） / GitHub Issue に HTML/Markdown を Artifact 添付できる Issue Artifact が Public Preview に / Gemini 4 / Gemma 4 の thinking 設定比較：最高設定は約4倍のコストで精度向上はほぼなし / エージェントのツール呼び出しリトライによる二重実行…</summary>
-  </entry>
-  <entry>
-    <title>2026年11月16日 のWeb速報</title>
-    <link href="https://k-kudo-sori.github.io/aitrendnote/notes/2026-11-16-news.html" />
-    <id>https://k-kudo-sori.github.io/aitrendnote/notes/2026-11-16-news.html</id>
-    <updated>2026-11-16T00:00:00+09:00</updated>
-    <summary>Cursor が侵害を公表：Fireworks AI の漏えいキー経由で偽の Claude Code 拡張が配布され、最大約5,000人の開発者に影響の可能性 / Google Research が Antigravity のマルチエージェント機能 /teamwork を紹介、数学予想の Lean 形式化などの成果を報告 / Lovable 製アプリの多数が認証なしで DB レコードを露出しているとの調査報告（15.9万プロジェクトを分析） / 米当局が北朝鮮の「FaceStealer」作戦を妨害、ビデオ会議を悪用し4億ドル超の暗号資産を窃取 / Nvidia 前CEO 辞任騒動の渦中で M…</summary>
   </entry>
 </feed>

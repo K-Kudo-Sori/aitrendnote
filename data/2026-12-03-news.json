@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-03",
+  "generatedAt": "2026/12/3 8:03:43",
+  "highlights": [
+    "Google が低遅延の音声モデル Gemini 4 Live / Live Translate を発表",
+    "Ai2 がオープンなビジュアルWebエージェント MolmoWeb 2 を公開",
+    "Mistral がオープンウェイトのマルチモーダル埋め込みモデルを公開"
+  ],
+  "items": [
+    {
+      "source": "websearch",
+      "title": "Gemini 4 Live と Gemini 4 Live Translate を発表",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate",
+      "summary": "Googleがリアルタイム音声モデル Gemini 4 Live を発表しました。初回音声までの時間は Gemini 3.8 Live の3分の1以下の0.39秒で、Tau Voice v2 のスコアは65.1%から79.6%に向上しています。翻訳特化の Gemini 4 Live Translate は70以上の言語に対応し、開始時間を約半分に短縮しました。Gemini アプリ、Google AI Studio、Live API などで順次提供されます。",
+      "category": "model"
+    },
+    {
+      "source": "websearch",
+      "title": "MolmoWeb 2: 強化学習でオープンなビジュアルWebエージェントを前進させる",
+      "url": "https://allenai.org/blog/molmoweb2",
+      "summary": "Ai2が4B〜27Bの3サイズのオープンなビジュアルWebエージェント MolmoWeb 2 を公開しました。重み、学習データ、学習コード、評価ハーネスも併せて公開されています。ライブサイト上での強化学習により、27Bモデルの Online-Mind2Web の成功率は64.8%から75.3%に向上しました。比較値はAi2自身の報告です。",
+      "category": "agent"
+    },
+    {
+      "source": "websearch",
+      "title": "Mistral Multimodal Embed（Clipstral）を発表",
+      "url": "https://mistral.ai/news/mistral-multimodal-embed",
+      "summary": "Mistralが、画像・動画・多言語テキストを共通の埋め込み空間に写像する約12億パラメータのオープンウェイト埋め込みモデルを公開しました。Apache 2.0でHugging Faceから入手でき、単一のH100/H200 GPUで動作します。多言語検索ベンチマーク XM3600 で R@1 59.7 を報告していますが、これは同社の自己評価です。",
+      "category": "model"
+    }
+  ],
+  "slug": "2026-12-03-news"
+}
