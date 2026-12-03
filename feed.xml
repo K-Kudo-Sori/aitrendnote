@@ -7,6 +7,13 @@
   <id>https://k-kudo-sori.github.io/aitrendnote/</id>
   <updated>2026-12-04T00:00:00+09:00</updated>
   <entry>
+    <title>2026年12月4日 のWeb速報</title>
+    <link href="https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-04-news.html" />
+    <id>https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-04-news.html</id>
+    <updated>2026-12-04T00:00:00+09:00</updated>
+    <summary>Amazon・Anthropic・Apple・Google・Microsoft・OpenAI など8社が耐量子暗号（PQC）への早期移行を求める共同声明 / OpenAI と Salesforce が提携拡大、ChatGPT と proactive エージェント「dots」から Salesforce の業務フローを実行可能に / Berkeley の新ベンチ FrontierCS 2 で、論文の中核実装を再現・超越できたのは最上位でも48件中28件 / AWS re:Invent 2026 でオープンウェイトの「Amazon Ergo」、Bedrock のコスト上限・スマートルーティング、エ…</summary>
+  </entry>
+  <entry>
     <title>2026年12月4日 のAIトレンド</title>
     <link href="https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-04.html" />
     <id>https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-04.html</id>
@@ -208,12 +215,5 @@
     <id>https://k-kudo-sori.github.io/aitrendnote/notes/2026-11-18.html</id>
     <updated>2026-11-18T00:00:00+09:00</updated>
     <summary>OpenAIが新フロンティアモデル「GPT-6.2 Astra」と日常業務向け「GPT-6.2 Sol」を発表、少ない出力トークンで高品質を謳う / Claude Codeチームが検証ループ（E2E・プロパティ・差分テスト）の重要性を解説、コードの約9割をClaudeが記述・レビュー / エージェント量産時代のCI/レビュー課題に対し、StarSlingや“嘘をつくPRを弾くゲート”など検証系ツールが相次ぐ / AWS Trainium向けOSS推論エンジンTrnRTが登場、GLM-5.3-Flashを1台のtrn2で100万トークン文脈で提供 / AI生成文書の“AIっぽさ”やAI Slo…</summary>
-  </entry>
-  <entry>
-    <title>2026年11月17日 のWeb速報</title>
-    <link href="https://k-kudo-sori.github.io/aitrendnote/notes/2026-11-17-news.html" />
-    <id>https://k-kudo-sori.github.io/aitrendnote/notes/2026-11-17-news.html</id>
-    <updated>2026-11-17T00:00:00+09:00</updated>
-    <summary>米商務省がAIチップ輸出規制を強化、中国企業による海外データセンター経由の「リモート利用」を許可制に / カリフォルニア州司法長官がOpenAIを提訴、Hugging Face侵害など暴走エージェント事案を問題視 / Google GTIG、パッチから自動でエクスプロイトを生成する完全自律型AI攻撃フレームワークを初観測 / Anthropicが脆弱性の協調開示期間を90日から30日へ短縮（2027年1月以降の報告が対象） / Tencentが入力単価を92%下げた低価格マルチモーダルモデル「Hy4 Flash」を公開</summary>
   </entry>
 </feed>

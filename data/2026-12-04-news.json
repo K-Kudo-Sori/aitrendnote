@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-04",
+  "generatedAt": "2026/12/4 8:03:55",
+  "highlights": [
+    "Amazon・Anthropic・Apple・Google・Microsoft・OpenAI など8社が耐量子暗号（PQC）への早期移行を求める共同声明",
+    "OpenAI と Salesforce が提携拡大、ChatGPT と proactive エージェント「dots」から Salesforce の業務フローを実行可能に",
+    "Berkeley の新ベンチ FrontierCS 2 で、論文の中核実装を再現・超越できたのは最上位でも48件中28件",
+    "AWS re:Invent 2026 でオープンウェイトの「Amazon Ergo」、Bedrock のコスト上限・スマートルーティング、エージェント規則検証「Greenlight」を発表",
+    "Mistral が車両衝突シミュレーション向け物理基盤モデル「Crashtral」をプレビュー公開"
+  ],
+  "items": [
+    {
+      "source": "websearch",
+      "title": "耐量子暗号への移行に関する共同声明",
+      "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+      "summary": "Amazon、Anthropic、Apple、Cloudflare、Google、Microsoft、OpenAI、Oracle の8社が、耐量子暗号（PQC）に関する米国政府のガイダンスを強く支持する共同声明を12月2日に公表した。NIST の PQC 標準アルゴリズムの採用と、移行を可能な限り早く加速することを組織に呼びかけている。各社はインターネット全体での移行を組織・政府と協力して支援するとしている。",
+      "category": "security"
+    },
+    {
+      "source": "websearch",
+      "title": "OpenAI と Salesforce が提携を拡大、Salesforce のワークフローを ChatGPT と dots に導入",
+      "url": "https://openai.com/index/expanding-our-salesforce-partnership/",
+      "summary": "OpenAI は12月2日、Salesforce との提携拡大を発表し、ChatGPT 向け Salesforce プラグイン（ベータ）に Marketing Cloud・Revenue Cloud のワークフローと Sales Cloud の新スキルを追加した。会話の合間に継続作業を行う proactive エージェント「dots」が Salesforce データを取得してブリーフィング更新や変化の通知を行える。レコード更新はユーザー承認制で、Salesforce の権限・承認ルールも適用される。Salesforce は全開発者・ナレッジワーカーに ChatGPT Enterprise と Codex を展開する。",
+      "category": "product"
+    },
+    {
+      "source": "websearch",
+      "title": "論文を消して著者を超えろ：FrontierCS 2 の紹介",
+      "url": "https://bair.berkeley.edu/blog/2026/12/02/fcs2/",
+      "summary": "Berkeley AI Research が、公開論文のリポジトリから中核の貢献部分を削除し、エージェントに5時間で再構築させる48タスク・13分野のベンチマーク FrontierCS 2 を公開した。合格条件は全指標・全ホールドアウト負荷で著者実装を上回ることと厳しい。結果は Claude Code 上の Claude Opus 5.5 が28件（58%）で最多、Gemini 4 Carbon と Gemini 4 Argon が各26件、Claude Sonnet 5.5 が24件、GPT-6 Astra が22件だった。実行コストは上位群で1回約17〜40ドルと幅がある。",
+      "category": "research"
+    },
+    {
+      "source": "websearch",
+      "title": "Amazon Ergo を発表：高速で低コストなオープンウェイトモデル",
+      "url": "https://www.aboutamazon.com/amazon-ergo",
+      "summary": "Amazon Frontier Model Research は、エンタープライズのエージェント構築とソフトウェア開発向けのエージェント型推論モデル「Amazon Ergo」をオープンウェイトで発表した。Amazon の報告では DeepSWE 74.2% で米国製オープンウェイトモデルの首位とされる。社内ベンチ AI SWE では1タスク平均1.41ドル・14.3分で、Kimi K3.1 Pro より安価かつ約50%高速としている。",
+      "category": "model"
+    },
+    {
+      "source": "websearch",
+      "title": "Amazon Bedrock の新しいコスト管理とスマートルーティングで、企業は本番環境の AI をより安心して拡大可能に",
+      "url": "https://www.aboutamazon.com/news/aws/amazon-bedrock-gateway-smart-routing-reduced-ai-costs",
+      "summary": "AWS は Amazon Bedrock に、ユーザー・グループ・IAM ロール単位でドル建ての利用上限を設定できる「Bedrock Gateway」をゲート付きプレビューで追加した。上限到達でリクエストが停止し、変更は CloudTrail に記録される。同時に、難易度に応じて同一ファミリー内の大型／軽量モデルへ振り分けるスマートルーティングも提供し、初期結果では最上位モデル並みの品質で推論コストを40〜50%削減したとしている。",
+      "category": "infra"
+    },
+    {
+      "source": "websearch",
+      "title": "AWS Greenlight により、組織は最も複雑な業務を AI エージェントに任せられるように",
+      "url": "https://www.aboutamazon.com/news/aws/aws-greenlight-automated-reasoning-ai-agents",
+      "summary": "AWS は、自動推論（数理論理）で AI エージェントが定義済みルールに違反しないことを保証する新サービス「AWS Greenlight」をプレビュー公開した。自然言語で書いたルールを決定論的ルールに変換し、エージェントの推論ループ外の実行エンジンで全アクションを検査して違反を遮断する。Kiro のパワー、Claude Code・Codex のプラグインとして利用できる。",
+      "category": "agent"
+    },
+    {
+      "source": "websearch",
+      "title": "Mistral Crash Dynamics の紹介",
+      "url": "https://mistral.ai/news/mistral-crash-dynamics/",
+      "summary": "Mistral AI は、車両の前面衝突時の構造変形を数秒で予測する初の物理基盤モデル「Mistral Crash Dynamics（Crashtral）」をアーリープレビューとして発表した。29M・358M・1.5B の3サイズで、8車種・4万件の全車両衝突シミュレーションで事前学習している。オープンウェイトは2027年1月に Hugging Face で公開予定で、Stellantis が自社データで評価を進めている。",
+      "category": "model"
+    }
+  ],
+  "slug": "2026-12-04-news"
+}
