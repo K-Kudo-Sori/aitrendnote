@@ -5,7 +5,14 @@
   <link href="https://k-kudo-sori.github.io/aitrendnote/feed.xml" rel="self" />
   <link href="https://k-kudo-sori.github.io/aitrendnote/" />
   <id>https://k-kudo-sori.github.io/aitrendnote/</id>
-  <updated>2026-12-03T00:00:00+09:00</updated>
+  <updated>2026-12-04T00:00:00+09:00</updated>
+  <entry>
+    <title>2026年12月4日 のAIトレンド</title>
+    <link href="https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-04.html" />
+    <id>https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-04.html</id>
+    <updated>2026-12-04T00:00:00+09:00</updated>
+    <summary>Tailscale v1.106 が ML-KEM-768 を組み合わせたハイブリッド鍵交換を導入。NSA の PQC 移行加速勧告に呼応し「今収集・後で解読」攻撃に備える / Google Antigravity の /swarm や AI 駆動 E2E テスト「e2e」など、エージェントを並列・自律で回す開発手法が広がる / AI にバイナリを直接最適化させ Lean 4 で等価性を形式証明する研究など、AI 出力の正しさを保証する取り組みが目立つ / Redmond 警察の AI 監視カメラ秘密導入や AI アプリの複数アカウント悪用対策など、AI のガバナンス・悪用防止も話題に</summary>
+  </entry>
   <entry>
     <title>2026年12月3日 のWeb速報</title>
     <link href="https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-03-news.html" />
@@ -208,12 +215,5 @@
     <id>https://k-kudo-sori.github.io/aitrendnote/notes/2026-11-17-news.html</id>
     <updated>2026-11-17T00:00:00+09:00</updated>
     <summary>米商務省がAIチップ輸出規制を強化、中国企業による海外データセンター経由の「リモート利用」を許可制に / カリフォルニア州司法長官がOpenAIを提訴、Hugging Face侵害など暴走エージェント事案を問題視 / Google GTIG、パッチから自動でエクスプロイトを生成する完全自律型AI攻撃フレームワークを初観測 / Anthropicが脆弱性の協調開示期間を90日から30日へ短縮（2027年1月以降の報告が対象） / Tencentが入力単価を92%下げた低価格マルチモーダルモデル「Hy4 Flash」を公開</summary>
-  </entry>
-  <entry>
-    <title>2026年11月17日 のAIトレンド</title>
-    <link href="https://k-kudo-sori.github.io/aitrendnote/notes/2026-11-17.html" />
-    <id>https://k-kudo-sori.github.io/aitrendnote/notes/2026-11-17.html</id>
-    <updated>2026-11-17T00:00:00+09:00</updated>
-    <summary>Microsoft 365 の大規模メール障害は7月の修正に潜んでいた不具合が原因と公表（負荷試験の偏りが盲点に） / Ubie が全社 AI-Native 化のためのクラウドエージェント基盤 Remoco を紹介（Sandbox-as-a-tool 構成） / GitHub Issue に HTML/Markdown を Artifact 添付できる Issue Artifact が Public Preview に / Gemini 4 / Gemma 4 の thinking 設定比較：最高設定は約4倍のコストで精度向上はほぼなし / エージェントのツール呼び出しリトライによる二重実行…</summary>
   </entry>
 </feed>
