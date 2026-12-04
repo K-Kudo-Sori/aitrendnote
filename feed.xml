@@ -5,7 +5,14 @@
   <link href="https://k-kudo-sori.github.io/aitrendnote/feed.xml" rel="self" />
   <link href="https://k-kudo-sori.github.io/aitrendnote/" />
   <id>https://k-kudo-sori.github.io/aitrendnote/</id>
-  <updated>2026-12-04T00:00:00+09:00</updated>
+  <updated>2026-12-05T00:00:00+09:00</updated>
+  <entry>
+    <title>2026年12月5日 のAIトレンド</title>
+    <link href="https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-05.html" />
+    <id>https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-05.html</id>
+    <updated>2026-12-05T00:00:00+09:00</updated>
+    <summary>NSAの楕円曲線暗号(ECC)に関する発表について、LLMが再発見したことで秘匿できなくなった既知の弱点ではないかとする考察が話題 / AnthropicのClaudeが旧来のジェイルブレイク手法に依然脆弱だとする寄稿や、AIエージェントによるデータ削除事例の募集などAIの安全性・責任への関心が高まる / Antigravityの/swarmや自作ハーネス論など、複数エージェントを並列に動かす開発スタイルへの移行が進む / AIにバイナリを直接最適化させ-O3超えを達成し、その正しさをLean 4で形式証明した研究が登場</summary>
+  </entry>
   <entry>
     <title>2026年12月4日 のWeb速報</title>
     <link href="https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-04-news.html" />
@@ -208,12 +215,5 @@
     <id>https://k-kudo-sori.github.io/aitrendnote/notes/2026-11-18-news.html</id>
     <updated>2026-11-18T00:00:00+09:00</updated>
     <summary>Microsoft Ignite 2026 が開幕。MAI-Code-2 の一般提供や Copilot SDK 2.0 など、エージェントと開発者向けの発表が相次いだ / Google が Gemini のエージェント機能「Tasks」を大幅に拡大する一方、履歴オフ時のチャット保持期間を72時間から約2か月に延長 / Anthropic の IPO 開示で、上場後に Amazon と Google が合わせて約3割を保有する見通しが判明 / Vals の調査で、ゲームだと伝えると主要 AI モデルが民間人を軍事標的として識別してしまう脆弱性が明らかに / Isomorphic Labs が5…</summary>
-  </entry>
-  <entry>
-    <title>2026年11月18日 のAIトレンド</title>
-    <link href="https://k-kudo-sori.github.io/aitrendnote/notes/2026-11-18.html" />
-    <id>https://k-kudo-sori.github.io/aitrendnote/notes/2026-11-18.html</id>
-    <updated>2026-11-18T00:00:00+09:00</updated>
-    <summary>OpenAIが新フロンティアモデル「GPT-6.2 Astra」と日常業務向け「GPT-6.2 Sol」を発表、少ない出力トークンで高品質を謳う / Claude Codeチームが検証ループ（E2E・プロパティ・差分テスト）の重要性を解説、コードの約9割をClaudeが記述・レビュー / エージェント量産時代のCI/レビュー課題に対し、StarSlingや“嘘をつくPRを弾くゲート”など検証系ツールが相次ぐ / AWS Trainium向けOSS推論エンジンTrnRTが登場、GLM-5.3-Flashを1台のtrn2で100万トークン文脈で提供 / AI生成文書の“AIっぽさ”やAI Slo…</summary>
   </entry>
 </feed>
