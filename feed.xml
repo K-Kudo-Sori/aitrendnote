@@ -7,6 +7,13 @@
   <id>https://k-kudo-sori.github.io/aitrendnote/</id>
   <updated>2026-12-05T00:00:00+09:00</updated>
   <entry>
+    <title>2026年12月5日 のWeb速報</title>
+    <link href="https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-05-news.html" />
+    <id>https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-05-news.html</id>
+    <updated>2026-12-05T00:00:00+09:00</updated>
+    <summary>Ai2 が 3D 理解とグラウンディングに対応したオープン VLM「Molmo 3」(4B/8B) を重み・データ・コードごと公開 / Microsoft が音声認識モデル MAI Transcribe 2.5 を発表、65言語対応・1時間の音声を6秒未満で処理し $0.10/時 / Black Forest Labs が画像生成モデル FLUX 3.1 Image を公開、Fast/Quality の2モードで4K出力に対応 / OpenAI がアライメント測定の3手法（静的評価・監視・敵対的監査）を解説 / Microsoft が ISP への AI 支援型侵入を分析、初回コマンドから1…</summary>
+  </entry>
+  <entry>
     <title>2026年12月5日 のAIトレンド</title>
     <link href="https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-05.html" />
     <id>https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-05.html</id>
@@ -208,12 +215,5 @@
     <id>https://k-kudo-sori.github.io/aitrendnote/notes/2026-11-19.html</id>
     <updated>2026-11-19T00:00:00+09:00</updated>
     <summary>Google DeepMind が Gemini 4 Neon を発表。AA Intelligence Index で総合3位、100万トークン文脈・入力$3/出力$15（per 1M） / Gemini アプリの「Tasks」モードが日米など6か国で無料化。電話・支払いなど日常タスクを代行 / OpenAI がモデルを使ったチップ設計の成果を公開。自社推論チップ Jalapeño や AMD との協業で PPA を改善 / KPMG UK の監査実験で100超のAIエージェントが人間の監査チームより深く問いを立てる場面も / 国内では Claude Desktop / Orca による大量…</summary>
-  </entry>
-  <entry>
-    <title>2026年11月18日 のWeb速報</title>
-    <link href="https://k-kudo-sori.github.io/aitrendnote/notes/2026-11-18-news.html" />
-    <id>https://k-kudo-sori.github.io/aitrendnote/notes/2026-11-18-news.html</id>
-    <updated>2026-11-18T00:00:00+09:00</updated>
-    <summary>Microsoft Ignite 2026 が開幕。MAI-Code-2 の一般提供や Copilot SDK 2.0 など、エージェントと開発者向けの発表が相次いだ / Google が Gemini のエージェント機能「Tasks」を大幅に拡大する一方、履歴オフ時のチャット保持期間を72時間から約2か月に延長 / Anthropic の IPO 開示で、上場後に Amazon と Google が合わせて約3割を保有する見通しが判明 / Vals の調査で、ゲームだと伝えると主要 AI モデルが民間人を軍事標的として識別してしまう脆弱性が明らかに / Isomorphic Labs が5…</summary>
   </entry>
 </feed>
