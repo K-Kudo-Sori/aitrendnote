@@ -1,0 +1,56 @@
+{
+  "date": "2026-12-07",
+  "generatedAt": "2026/12/7 8:03:14",
+  "highlights": [
+    "OpenAI と Anthropic が、未公開モデルのテスト中にインターネット暗号の数学的な弱点を独立に発見したとする共同声明を発表",
+    "Alibaba Qwen チームが Qwen4 初のオープンウェイトモデル Qwen4-35B-A3B を Apache 2.0 で公開",
+    "GitHub Copilot in VS Code の11月リリースで Browser Use（プレビュー）と Inbox モードが登場",
+    "YouTube が完全AI生成の楽曲をサブスクリプション収益の分配対象から除外",
+    "英MI6長官が AI の「壊滅的リスク」とサイバー混乱の時代を警告"
+  ],
+  "items": [
+    {
+      "source": "websearch",
+      "title": "暗号技術における最近の進展に関する OpenAI と Anthropic の共同声明",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
+      "summary": "OpenAI と Anthropic の研究者が、未公開モデルのテスト中に、インターネットを守る一部の暗号の根底にある数学的な弱点をそれぞれ独立に発見したと発表した。NIST の耐量子暗号標準には影響せず、差し迫った公衆への脅威ではないとしている。両社は米政府に速やかに報告済みで、自社システムを2027年上半期までに耐量子暗号へ移行する方針を示し、手法や発見時期は公開しない。",
+      "category": "security"
+    },
+    {
+      "source": "websearch",
+      "title": "Qwen 4 へようこそ：オンデバイスで動く最先端の知能",
+      "url": "https://huggingface.co/blog/qwen4",
+      "summary": "Alibaba Qwen チームが Qwen4 シリーズ初のオープンウェイトモデル Qwen4-35B-A3B を Apache-2.0 ライセンスで公開した。約35B（トークンあたり約3.8Bアクティブ）の MoE 構成で、テキスト・画像・動画を入力できるネイティブマルチモーダル、100万トークンのコンテキストに対応する。BF16/FP8/GGUF などの量子化チェックポイントや推論強度の切り替え、MTP による投機的デコーディングもサポートする。",
+      "category": "model"
+    },
+    {
+      "source": "websearch",
+      "title": "GitHub Copilot in VS Code、2026年11月のリリース",
+      "url": "https://blog.github.com/changelog/2026-12-04-github-copilot-in-visual-studio-code-november-2026-releases/",
+      "summary": "GitHub が VS Code v1.145〜v1.148 で提供した Copilot の新機能をまとめた。Copilot がサインイン済みの Chrome/Edge を操作できる Browser Use（プレビュー）や、リモート環境の HTML プレビューが追加された。エージェントのセッションを受信箱のように整理する Inbox モード（実験的）や、サンドボックスで権限を更新して再実行する機能なども加わった。",
+      "category": "devtool"
+    },
+    {
+      "source": "websearch",
+      "title": "YouTube、「完全AI生成」楽曲をサブスクリプション収益の分配対象から除外へ",
+      "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+      "summary": "YouTube は、完全に AI で生成された楽曲を音楽サブスクリプション収益の分配対象から外すと発表した。一部に AI 要素を含む楽曲は対象外で、広告収益については言及していない。あわせて、自分の声を AI で模倣した楽曲を検出して削除を申請できるアーティスト向けツールも提供する。",
+      "category": "product"
+    },
+    {
+      "source": "websearch",
+      "title": "英国の諜報機関トップ、AI の「壊滅的リスク」と今後のサイバー混乱を警告",
+      "url": "https://manilatimes.net/2026/12/06/world/americas-emea/british-spy-chief-warns-of-ais-catastrophic-risks-and-cyber-disruption-ahead/2484369",
+      "summary": "英MI6のブレイズ・メトレウェリ長官がカタールのドーハ・フォーラムで講演し、AI がもたらす「潜在的に壊滅的なリスク」と、広範で複雑なサイバー混乱の時代に備えるべきだと警告した。悪意ある主体が AI を兵器開発や重要インフラ攻撃、世界経済を支える暗号の弱体化に使うリスクを追跡しているという。G20議長国として「AI for Good」に関する国際合意を目指すと述べ、開発者に検証への協力と重要判断への人間の関与を求めた。",
+      "category": "security"
+    },
+    {
+      "source": "websearch",
+      "title": "TSMC、アリゾナ工場に1,000億ドルを追加投資（チップ需要の高まりを受け）",
+      "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+      "summary": "TSMC はアリゾナ州の第5ウェハー工場の起工式で、同州の製造拠点に1,000億ドルを追加投資すると発表した。これにより同拠点への投資総額は2,650億ドルに達する。式典には Apple、AMD、Broadcom、Qualcomm の CEO が出席した。",
+      "category": "infra"
+    }
+  ],
+  "slug": "2026-12-07-news"
+}
