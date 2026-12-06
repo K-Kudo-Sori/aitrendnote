@@ -5,7 +5,14 @@
   <link href="https://k-kudo-sori.github.io/aitrendnote/feed.xml" rel="self" />
   <link href="https://k-kudo-sori.github.io/aitrendnote/" />
   <id>https://k-kudo-sori.github.io/aitrendnote/</id>
-  <updated>2026-12-05T00:00:00+09:00</updated>
+  <updated>2026-12-07T00:00:00+09:00</updated>
+  <entry>
+    <title>2026年12月7日 のAIトレンド</title>
+    <link href="https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-07.html" />
+    <id>https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-07.html</id>
+    <updated>2026-12-07T00:00:00+09:00</updated>
+    <summary>コーディングエージェントの「ハーネス」を自作・設計する動きが国内テックブログで相次ぐ（Finatext、Sapeetのデザインハーネスなど） / LLMハニーポット網が4週間で約43万リクエストを観測、公開LLMサーバーへの不正利用・プロンプトインジェクションの実態が明らかに / OpenSSHが耐量子計算機署名ML-DSA-87とECDSA P-384の複合署名に対応 / GitHub Actionsのpull_request_target既定ブロックなど、年末年始に期限を迎えるGitHubの変更に注意 / EmbeddingGemma 2をRyzenノートの内蔵GPUで動かし、CPU比2…</summary>
+  </entry>
   <entry>
     <title>2026年12月5日 のWeb速報</title>
     <link href="https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-05-news.html" />
@@ -208,12 +215,5 @@
     <id>https://k-kudo-sori.github.io/aitrendnote/notes/2026-11-19-news.html</id>
     <updated>2026-11-19T00:00:00+09:00</updated>
     <summary>OpenAIがGPT-6.2 Astra/Solを公開。システムカードでは両モデルがサイバーセキュリティでCritical評価 / Microsoftが Ignite 2026 で低コストのコーディングモデル MAI Code 2 / Code 2 Flash を発表、GitHub Copilotで利用可能に / Googleが Gemini の自律タスク実行機能「Tasks」を日本を含む6カ国で無料提供 / NVIDIAの第3四半期売上高は1,158億ドル（前年比103%増）。中国向けデータセンター売上は見通しに含めず / Anthropicが1株83ドルでIPO価格を決定と報道、11月1…</summary>
-  </entry>
-  <entry>
-    <title>2026年11月19日 のAIトレンド</title>
-    <link href="https://k-kudo-sori.github.io/aitrendnote/notes/2026-11-19.html" />
-    <id>https://k-kudo-sori.github.io/aitrendnote/notes/2026-11-19.html</id>
-    <updated>2026-11-19T00:00:00+09:00</updated>
-    <summary>Google DeepMind が Gemini 4 Neon を発表。AA Intelligence Index で総合3位、100万トークン文脈・入力$3/出力$15（per 1M） / Gemini アプリの「Tasks」モードが日米など6か国で無料化。電話・支払いなど日常タスクを代行 / OpenAI がモデルを使ったチップ設計の成果を公開。自社推論チップ Jalapeño や AMD との協業で PPA を改善 / KPMG UK の監査実験で100超のAIエージェントが人間の監査チームより深く問いを立てる場面も / 国内では Claude Desktop / Orca による大量…</summary>
   </entry>
 </feed>
