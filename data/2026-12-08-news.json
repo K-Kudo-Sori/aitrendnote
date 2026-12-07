@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-08",
+  "generatedAt": "2026/12/8 8:04:49",
+  "highlights": [
+    "OpenAI・Microsoft・NVIDIA・Notionが、AIエージェント間でコンテキストを持ち運べるようにする「Interoperable Context」誓約を公表",
+    "Cohereがオープンウェイト音声認識モデル「Transcribe 2」と「Transcribe 2 Nano」をApache 2.0で公開",
+    "GitHubがモデルを自動で切り替える「Copilot Fusion」を一般提供。コーディングエージェント指標で首位と発表",
+    "AMDがロボティクスシミュレーションのRobotec.aiを買収し、フィジカルAIを強化",
+    "MetaのパーソナルAIエージェント「Muse」がEU全域で提供開始"
+  ],
+  "items": [
+    {
+      "source": "websearch",
+      "title": "OpenAI・Microsoft・NVIDIA・Notion、AIエージェント間の「相互運用可能なコンテキスト」を誓約",
+      "url": "https://interoperable-context.org",
+      "summary": "OpenAI、Microsoft、NVIDIA、Notionの4社が、ナレッジベースやスキル、プラグイン、ドキュメントといったユーザーのコンテキストを複数のAIエージェント間で持ち運べるようにする共同誓約を公表した。MCPやAGENTS.md、Agent Skillsなど既存の標準は採用・拡張し、標準がない領域は共同で策定するとしている。会話履歴やメモリ、パーソナライズ情報の共有は任意とされた。技術仕様やスケジュールはまだ示されていない。",
+      "category": "agent"
+    },
+    {
+      "source": "websearch",
+      "title": "Cohere、オープンウェイト音声認識モデル「Transcribe 2」と「Transcribe 2 Nano」を発表",
+      "url": "https://cohere.com/blog/transcribe-2",
+      "summary": "Cohereが音声認識モデル「Transcribe 2」（20億パラメータ）と軽量版「Transcribe 2 Nano」（4.5億パラメータ）を、Apache 2.0ライセンスのオープンウェイトで公開した。日本語を含む14言語に対応し、単語単位のタイムスタンプ、言語の自動判定、逐語/整形の2種類の書き起こしモードを備える。Cohereによると、Open ASR Leaderboardでの英語平均WERは4.39%（Nanoは5.22%）。",
+      "category": "model"
+    },
+    {
+      "source": "websearch",
+      "title": "Copilot Fusion：コーディングエージェントで1位、コストは3分の1",
+      "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+      "summary": "GitHubが、ターンごとに使うモデル・ワークフロー・推論量を自動で選ぶ「Copilot Fusion」を全Copilotプランで一般提供した。Standard/High/Maxの3段階があり、GitHubによればFusion MaxはArtificial AnalysisのCoding Agent Indexで1位（スコア60）となり、タスクあたりのコストはClaude Code（Opus 5.5 max）の約3分の1だった。料金は使用モデルごとの標準単価で課金され、有料プランでは2026年12月31日までモデル費用が30%割引となる。",
+      "category": "devtool"
+    },
+    {
+      "source": "websearch",
+      "title": "Reflection AI、8390億パラメータの「Beam 2」の事前学習を完了",
+      "url": "https://www.unite.ai/reflection-ai-completes-pretraining-for-839b-parameter-beam-2/",
+      "summary": "Reflection AIが、総パラメータ8390億（アクティブ390億）のMoEモデル「Beam 2 Base」の事前学習を完了したと発表した。32Kコンテキストで30.7兆トークンを学習し、同社の測定では前世代のBeam Baseに比べて計算効率が2.03倍になったという。中間学習と事後学習は現在も進行中で、評価結果は同社独自の検証データにもとづくものだと報じられている。",
+      "category": "model"
+    },
+    {
+      "source": "websearch",
+      "title": "AMD、フィジカルAIとロボティクスシミュレーション強化のためRobotec.aiを買収",
+      "url": "https://newsroom.amd.com/news/amd-deal-advances-physical-ai-robotics-simulation/",
+      "summary": "AMDが、ポーランド・ワルシャワのロボティクスシミュレーション企業Robotec.aiを買収したと発表した。Robotec.aiは、デジタルツイン、物理ベースのシミュレーション、ハードウェア・イン・ザ・ループのテストを一つのスタックにまとめる技術を持つ。AMDは、顧客が設計を確定する前に、異なるAMDハードウェア上でソフトウェアの動作をシミュレーションで検証できるようにするとしている。買収条件は開示されていない。",
+      "category": "product"
+    },
+    {
+      "source": "websearch",
+      "title": "MetaのAIエージェント「Muse」、英国から2週間遅れでEU全域で提供開始",
+      "url": "https://thenextweb.com/news/meta-muse-ai-agent-eu-launch",
+      "summary": "MetaのパーソナルAIエージェント「Muse」が、EU域内の18歳以上を対象にiOS、Android、Web、WhatsAppで提供を開始した。メール送信、旅行予約、フォーム入力、返金手続きなどを代行し、購入などの重要な操作の前にはユーザーの承認を求める。基本は無料で、利用量の多いユーザー向けに有料プランがある。EUでの現地パートナーはまだ公表されていない。",
+      "category": "product"
+    },
+    {
+      "source": "websearch",
+      "title": "Meta FAIR、AIエージェントのLLM開発能力を測るベンチマーク「Mini-Frontier-Lab」を公開",
+      "url": "https://github.com/facebookresearch/Mini-Frontier-Lab",
+      "summary": "Meta FAIRが、AIエージェントがLLMの学習業務をどこまで自律的にこなせるかを測るベンチマーク「Mini-Frontier-Lab」をMITライセンスで公開した。事前学習からサービングまでの29タスクで構成され、主に8×H100/H200ノード上で3〜14時間の制限時間内に実行する。参照解の水準にどれだけ近づけたかで評価する。",
+      "category": "research"
+    }
+  ],
+  "slug": "2026-12-08-news"
+}
