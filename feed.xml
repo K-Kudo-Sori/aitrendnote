@@ -5,7 +5,14 @@
   <link href="https://k-kudo-sori.github.io/aitrendnote/feed.xml" rel="self" />
   <link href="https://k-kudo-sori.github.io/aitrendnote/" />
   <id>https://k-kudo-sori.github.io/aitrendnote/</id>
-  <updated>2026-12-07T00:00:00+09:00</updated>
+  <updated>2026-12-08T00:00:00+09:00</updated>
+  <entry>
+    <title>2026年12月8日 のAIトレンド</title>
+    <link href="https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-08.html" />
+    <id>https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-08.html</id>
+    <updated>2026-12-08T00:00:00+09:00</updated>
+    <summary>TeamViewerクライアントに遠隔コード実行の重大脆弱性チェーン、即時アップデート推奨 / OpenRouterのGPT-4/3.5エンドポイントが実は別モデルへ転送、旧モデル研究の再現性に課題 / AI生成バグ報告の急増を受け、Claudeがドキュメントだけで実バグを発見できるか検証 / Skill/MCP構成の効果を計測する記事やコーディングエージェントのハーネス自作論などエージェント運用知見が充実</summary>
+  </entry>
   <entry>
     <title>2026年12月7日 のWeb速報</title>
     <link href="https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-07-news.html" />
@@ -208,12 +215,5 @@
     <id>https://k-kudo-sori.github.io/aitrendnote/notes/2026-11-20-news.html</id>
     <updated>2026-11-20T00:00:00+09:00</updated>
     <summary>Anthropic が Nasdaq に上場（ティッカー ANT）。公開価格83ドル・調達額約813億ドルで史上最大のIPO、初値111.50ドル・終値97.17ドル / Google が Gemini 4 Neon を発表。入力100万トークンあたり3ドル、1Mトークンのコンテキストでコーディングエージェント指標1位 / Google DeepMind の世界モデル Genie 4 が AI Ultra 加入者向けに提供開始。リアルタイム音声生成に初対応 / Citi など米銀が「AIエージェントに口座アクセスさせた結果の損失は顧客責任」と規約を改定 / DMM が60以上の生成AIを1つ…</summary>
-  </entry>
-  <entry>
-    <title>2026年11月20日 のAIトレンド</title>
-    <link href="https://k-kudo-sori.github.io/aitrendnote/notes/2026-11-20.html" />
-    <id>https://k-kudo-sori.github.io/aitrendnote/notes/2026-11-20.html</id>
-    <updated>2026-11-20T00:00:00+09:00</updated>
-    <summary>Anthropic の研究ブログで、Claude がブラックホール物理（Hawking-Page 転移・モジュラーブートストラップ）の未解決問題2件を解いたと発表 / Claude Code / Codex を数十〜数千セッション並列で回す運用（Orca・Claude Desktop・自律改善ハーネス）の実践記事が相次ぐ / 人間がボトルネックになった時代のエージェント設計や、AIコーディングのコスト・成果を測る「AIトークノミクス」が話題に / Gemini 4 Neon を含む Gemini/Gemma 8モデルのコスト・速度比較、GitHub Issue Artifact のパブリック…</summary>
   </entry>
 </feed>
