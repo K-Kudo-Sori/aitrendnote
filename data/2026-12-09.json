@@ -1,0 +1,228 @@
+{
+  "date": "2026-12-09",
+  "generatedAt": "2026/12/9 7:03:16",
+  "highlights": [
+    "Alpöge氏がClaudeを活用してABC予想など数論の主要予想の証明を主張（検証待ち）",
+    "OpenRouter「State of AI 2026」: エージェントがトークンの79%、オープンウェイトが7割超を処理",
+    "GitHubがターンごとにモデルを選ぶ「Copilot Fusion」を発表、Coding Agent Indexで1位・低コスト",
+    "AWSがオープンウェイトのコーディング向けモデル「Amazon Ergo」を公開、常時推論のコストに注意",
+    "ローカルLLM（Qwen4など）の実用性検証やClaude Codeとのハイブリッド運用の記事が相次ぐ"
+  ],
+  "items": [
+    {
+      "source": "hackernews",
+      "title": "Alpöge claims proofs for ABC, Vojta, and other major number theory conjectures",
+      "url": "https://twitter.com/__alpoge__/status/2130080183470411888",
+      "summary": "数学者のLevent Alpöge氏が、匿名の共同研究者とともにClaudeを大いに活用し、数体上のABC予想、有効版Roth・Mordell、Vojta予想、混合志村多様体に対するZilber-Pinkなど数論の主要予想の証明を得たとSNSで主張しました。鍵は「正しい定義」の発見で、それが見つかるとすべてが一気に揃ったと述べています。ERH・Artin・Dedekindの新証明や多数の系も挙げられていますが、現時点では本人の主張段階であり、専門家による検証が待たれます。",
+      "category": "research",
+      "points": 704,
+      "comments": 669,
+      "author": "magoghm"
+    },
+    {
+      "source": "hackernews",
+      "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+      "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+      "summary": "Donald Knuth氏の恒例クリスマス講義「Claude and The Art of Computer Programming」を観た筆者によるレポートです。講義はKnuth氏とLLMとの関わりの年表で、2022年にWolfram氏へGPT生成のMMIXプログラムを批判した懐疑的な時期から始まりました。GeminiやAIの幻覚例を披露しつつも、2025年12月を境に世界の変化を感じ、自著へのバグ報告が急増した様子を手書きの記録で示したと紹介しています。高齢の巨匠がAIと向き合う姿を温かく描いたエッセイです。",
+      "category": "other",
+      "points": 531,
+      "comments": 393,
+      "author": "encyclopedism"
+    },
+    {
+      "source": "hackernews",
+      "title": "State of AI, 2026",
+      "url": "https://openrouter.ai/state-of-ai/2026",
+      "summary": "OpenRouterが2026年の利用動向をまとめたレポートで、年間3.1京トークンのデータを分析しています。週あたりの処理量は2025年12月の5.4兆から2026年11月末には250兆トークンへ急増し、11月にはエージェント経由のAPIキーがトークンの79%を占めました。エージェントのリクエストは平均8.6万トークンと人間の約24倍で、キャッシュ活用がコスト最適化の焦点になっています。オープンウェイトモデルがトークンの7割超を処理する一方、支出の約4分の3は依然クローズドモデルが占めていると報告しています。",
+      "category": "product",
+      "points": 206,
+      "comments": 78,
+      "author": "vinhnx"
+    },
+    {
+      "source": "hackernews",
+      "title": "Local LLM development is here?",
+      "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
+      "summary": "2026年12月4日公開のローカルモデルQwen4 35B A3B（総35Bパラメータ・活性3B）を、普段使うCopilotの「auto」（GPT Terra 6.1）と実務タスクで比較したブログです。筆者はプライバシーやコスト面からローカルLLMに期待しており、計画立案ではQwen4がやや速く品質もほぼ同等でしたが、一部セキュリティ観点が抜けていました。実装段階では所要時間と修正回数に明確な差が出たと報告しています。ローカルLLM開発の実用性を現実的に検証した内容です。",
+      "category": "model",
+      "points": 163,
+      "comments": 195,
+      "author": "mpweiher"
+    },
+    {
+      "source": "hackernews",
+      "title": "Copilot Fusion",
+      "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+      "summary": "GitHubが、エージェント型コーディングの各ターンごとにモデル・ワークフロー・推論量を自動選択する「Copilot Fusion」を発表しました。定型的な呼び出しは効率的なモデルに、成否を分ける難所は高性能モデルに振り分けることでコストを抑えます。Artificial Analysis Coding Agent IndexでCopilot Fusion Maxが1位となり、Claude Code（Opus 5.5 max）の約3分の1のタスク単価を実現したとしています。Terminal-Bench 4.1では解決率71.2%で、主要フロンティアモデルを5.4ポイント上回ったと報告しています。",
+      "category": "devtool",
+      "points": 117,
+      "comments": 76,
+      "author": "gmays"
+    },
+    {
+      "source": "zenn",
+      "title": "個人開発したOSSが、知らないうちにOpenAIの研究論文で使われていた話",
+      "url": "https://zenn.dev/harumikun/articles/9b0af8c027cc2d",
+      "summary": "個人開発のOSS「ExStruct」（Excelファイルを LLM 向け構造化データに変換するPythonライブラリ）が、OpenAIの論文「Surprise Masking」で実験に使われていたことをエゴサーチで発見した体験記です。論文はLLMの学習データからAPIキーやパスワードなどのプライベート情報を、モデルの尤度を用いてフィルタリングする手法を提案しています。筆者は製造業の社内SEで、業務課題から生まれたライブラリが研究に使われた経緯や感想を紹介しています。",
+      "category": "security",
+      "points": 91,
+      "author": "ハルミ"
+    },
+    {
+      "source": "zenn",
+      "title": "コーディングエージェントのハーネスは自作せよ（このように）",
+      "url": "https://zenn.dev/finatext/articles/5f8e8dc8a4bc41",
+      "summary": "ナウキャストCTOが、コーディングエージェントのハーネスは既製品を入れるだけでなく自作すべきだと主張する記事です。理由として、ハーネスエンジニアリングが今後のエンジニアの中核スキルになり、日々のドッグフーディングで高速にPDCAを回せる題材であることを挙げています。また、データエンジニアリングなど組織ごとに最適解が異なり、既存の有名ハーネスでは考慮されていない領域があるため、自前の構築が質の高い開発につながると述べています。",
+      "category": "agent",
+      "points": 302,
+      "author": "隅田 敦"
+    },
+    {
+      "source": "zenn",
+      "title": "ミドルレンジGPUで動くローカルLLMは、1年でどこまで賢くなったか",
+      "url": "https://zenn.dev/dalab/articles/574b7fd4c42313",
+      "summary": "RTX 3060（12GB）とRAM 32GBの自宅PCで、2025年と2026年に公開されたローカルLLM計14モデルを比較した検証記事です。日本語の指示追従ベンチマークneoAI-InstructBenchの自動判定可能な67課題で精度を測り、GPUのみ・CPUオフロード・SSDストリーミングの3方式で速度との関係も調べました。MoEモデルではRAMを超える大きさでもSSDから重みを読み込みながら動かせるかを検証し、1年間での精度向上と推論エンジン更新による高速化を定量的に示しています。",
+      "category": "model",
+      "points": 46,
+      "author": "akagawa"
+    },
+    {
+      "source": "zenn",
+      "title": "AI開発時代に「モバイルエンジニア」という職種は本当に不要なのか？",
+      "url": "https://zenn.dev/trustdock/articles/625fb31b1cf4df",
+      "summary": "TRUSTDOCKのモバイルチームリーダーが、AI時代の「専業エンジニア不要論」に対し、モバイル領域ではむしろ重要性が増すと論じた記事です。OSバージョンのライフサイクル、メモリ制約、バックグラウンド復帰、画面回転、通信瞬断など、モバイル特有の複雑さに対する「バグの匂い」を嗅ぎ取る嗅覚は経験に裏打ちされたものだと説明しています。AIは仕様通りのコードを素早く書くのは得意でも、こうしたエッジケースへの先回りはまだ難しく、スピードはAI・品質はモバイルエンジニアという役割分担を提案しています。",
+      "category": "other",
+      "points": 22,
+      "author": "furusin"
+    },
+    {
+      "source": "zenn",
+      "title": "僕の考える最強の競馬AI",
+      "url": "https://zenn.dev/ageonsen/articles/15417dfc88eaa5",
+      "summary": "競馬AIの設計案を紹介する記事で、特徴量を入れてLightGBMで予測する素朴な手法は予測確率があてにならないと指摘しています。まずオッズから各馬の勝率を推定し、本命・大穴バイアスなどを補正するアプローチを提案しています。勝ち馬を当てるより「来ない馬」を除外するほうが再現性が高く、除外馬と除外確率を見積もることで期待値が正の馬券を見つけられる可能性があると論じ、ケリー基準によるベットサイズにも触れています。",
+      "category": "other",
+      "points": 33,
+      "author": "pegion_HOLE"
+    },
+    {
+      "source": "devto",
+      "title": "Be Honest: How Much of Your Code Did AI Write in 2026? (I Asked a Room Full of Developers First)",
+      "url": "https://dev.to/maame-codes/be-honest-how-much-of-your-code-did-ai-write-in-2026-i-asked-a-room-full-of-developers-first-58n1",
+      "summary": "ロンドンの技術ミートアップで「今年コードの何割をAIが書いたか」を開発者に尋ねた体験をまとめたDEVの記事です。公式には1割と言いつつテストは手書きしていないベテラン、8割と即答するフロントエンド開発者、「全部」と答えた受講生など、回答はさまざまでした。データエンジニアの「割合は重要ではなく、全行を説明できるかが重要」という言葉が印象的に紹介され、AI生成コードの所有と理解について問いかけています。",
+      "category": "other",
+      "points": 94,
+      "comments": 52,
+      "author": "Maame Afua A. P. Fordjour ",
+      "tags": [
+        "discuss",
+        "ai",
+        "career",
+        "watercooler"
+      ]
+    },
+    {
+      "source": "devto",
+      "title": "The Third Cup: 30 Seconds to Write, 3 Hours to Debug",
+      "url": "https://dev.to/thethirdcup/the-third-cup-30-seconds-to-write-3-hours-to-debug-32om",
+      "summary": "カフェでの注文ミスになぞらえて、AIが30秒で書いたコードが3時間のデバッグを生んだ経験を語る記事です。AIが生成した送信処理はハッピーパスでは動いたものの、二重クリックやリロードで状態が静かに食い違い、自分で書いていないためどこに状態があるのか分からず原因究明に苦労しました。コードを書く速さは安くなったが、何が起きているかを理解することの価値は下がっていないと主張しています。",
+      "category": "devtool",
+      "points": 61,
+      "comments": 41,
+      "author": "CatNight A",
+      "tags": [
+        "discuss",
+        "ai",
+        "productivity",
+        "beginners"
+      ]
+    },
+    {
+      "source": "devto",
+      "title": "What's the One Thing You Never Let AI Touch in Your Codebase?",
+      "url": "https://dev.to/harsh2644/whats-the-one-thing-you-never-let-ai-touch-in-your-codebase-ken",
+      "summary": "AIアシスタントに触らせてはいけないコードは何かを問いかけるDEVの記事で、定番は認証・決済・DBマイグレーションだと紹介しています。特に認証では、AIが「動いてしまう」コードを書く点が危険だとし、ログイン済みなら誰でも他人のプロジェクトを削除できてしまう認可漏れの例を示しています。ハッピーパスのテストは通るため気づきにくく、所有者チェックなど人間による設計判断が欠かせないと述べています。",
+      "category": "security",
+      "points": 35,
+      "comments": 34,
+      "author": "Harsh ",
+      "tags": [
+        "discuss",
+        "ai",
+        "programming",
+        "career"
+      ]
+    },
+    {
+      "source": "devto",
+      "title": "Let Local Models Do the Heavy Lifting, Keep Claude for the Thinking: 70 Measured Sessions",
+      "url": "https://dev.to/jeethendra_kumar_d59245b5/let-local-models-do-the-heavy-lifting-keep-claude-for-the-thinking-70-measured-sessions-578h",
+      "summary": "Claude Codeの大量入力作業（巨大ログの読み込みや長いテストファイルの生成など）をローカルGPUや無料ホスティングモデルに任せるOSSプラグイン「Hybrid Assist」の開発記です。70回の実セッションで計測したところ、初版はClaude単体より使用量が19〜43%増えてしまいましたが、3つの改善後は大きな入力のタスクで47〜73%削減し、正確性チェックもすべて通過しました。小さなタスクでは効果がないため、プラグインがそれらを辞退する設計にしたと説明しています。",
+      "category": "devtool",
+      "points": 10,
+      "comments": 6,
+      "author": "Jeethendra Kumar",
+      "tags": [
+        "ai",
+        "claude",
+        "ollama",
+        "opensource"
+      ]
+    },
+    {
+      "source": "devto",
+      "title": "Amazon Ergo Review: Fast, Open and Cheap for Coding Agents",
+      "url": "https://dev.to/aws-builders/amazon-ergo-review-fast-open-and-cheap-for-coding-agents-462p",
+      "summary": "AWSがre:Invent（2026年12月1日）で発表したコーディングエージェント向けオープンウェイトモデル「Amazon Ergo」のレビューです。総1.1兆パラメータ（トークンあたり55B活性）のMoEで、100万トークンのコンテキストを持ち、Bedrockではデータ保持ゼロで利用できます。入力100万トークンあたり1ドル、キャッシュ読み出しは0.03ドルと安価で、他モデルより3〜8倍速いとのテスト結果もあります。一方で常に推論（thinking）を行うため、小さなタスクではコストが倍増し得る点に注意が必要だとしています。",
+      "category": "model",
+      "points": 26,
+      "comments": 8,
+      "author": "Sarvar Nadaf",
+      "tags": [
+        "aws",
+        "bedrock",
+        "ai",
+        "discuss"
+      ]
+    },
+    {
+      "source": "qiita",
+      "title": "Microsoft Copilot が作るHTMLに、ちょっとした工夫を加えてみることにハマっている件",
+      "url": "https://qiita.com/yuyanz/items/8072ab2500b0eef8d3d9",
+      "summary": "Microsoft 365 Copilotに調べものの結果をHTML化させ、さらにちょっとした機能を加えて活用する工夫を紹介するQiita記事です。提案項目に「採用・見送り・保留」ボタンを付けて結果をまとめてコピーできるようにする、人数や期間を変えると料金を自動再計算する、HTML上で直接文章を編集・コメントできるようにする、といったプロンプト例を示しています。他のAIサービスでも同じ考え方で応用できると述べています。",
+      "category": "product",
+      "author": "yuyanz"
+    },
+    {
+      "source": "qiita",
+      "title": "AIはなぜ「さっき言ったこと」を忘れるのか",
+      "url": "https://qiita.com/soriegedon/items/349848e16e13e03b92f9",
+      "summary": "AIが以前の指示を忘れてしまう理由を、コーディングエージェントを例に噛み砕いて解説する記事です。会話してもモデルの重みは書き換わらないこと、そして毎回これまでの会話履歴をまとめて受け取ってコンテキストとして処理していることの2点が人間の記憶と異なると説明しています。そのためプロジェクト固有のルールはCLAUDE.mdやAGENTS.mdなどモデルの外側に書き出す必要があり、AIを使いこなすコツの半分はドキュメント整理だと結論づけています。",
+      "category": "devtool",
+      "author": "soriegedon"
+    },
+    {
+      "source": "qiita",
+      "title": "なぜ社内データを全部入れてもAIは使えないのか？ ― PMのための「価値から逆算する」データ整理4ステップ",
+      "url": "https://qiita.com/HironoK/items/7fa11f5f3460798a96e8",
+      "summary": "生成AIに社内データを全部入れても成果が出ない理由と、PM向けに「価値から逆算する」データ整理の4ステップを解説する記事です。どのデータから手を付けるか分からない、全部入れたのに回答が的外れ、という一見正反対の悩みは、どちらも「AIで何を実現したいか」が決まっていないことが根本原因だと指摘しています。DWH/BIやナレッジマネジメントなど過去のデータ活用ブームの失敗とも重ね、営業提案の効率化を例に目的起点の整理を提案しています。",
+      "category": "product",
+      "author": "HironoK"
+    },
+    {
+      "source": "qiita",
+      "title": "「QA前品質」を高めて不具合削減へ～データ可視化とAI活用で築いたプロダクト×QAの協力体制",
+      "url": "https://qiita.com/Hokori/items/871ad5afa199865fae98",
+      "summary": "スマホゲームの運用QAで、テスト前の「QA前品質」を高めるためにデータ可視化とAIチェックを導入した事例です。不具合の45%がスキル系の設定ミスに集中していることを分析し、デイリーMTGで開発チームと共有したうえで、入稿直後にスキル値や報酬設定をAIで自動検証する仕組みを導入しました。導入直後のリビジョンでQAチケット数が約43%減少し、月約8人日の工数削減とAI利用料を上回る費用対効果を得たと報告しています。",
+      "category": "devtool",
+      "author": "Hokori"
+    },
+    {
+      "source": "qiita",
+      "title": "【本気で学ぶOCI】動画や音楽をOCIのObject Storageだけで配信してみた",
+      "url": "https://qiita.com/na-tamura/items/b9d4e961efec5692ca22",
+      "summary": "OCIのObject Storageだけで生成AIで作った画像・動画・音楽を配信する検証記事です。公開バケットではContent-Typeを指定しないとapplication/octet-streamになりブラウザで表示されない点や、ObjectReadだとファイル一覧まで見えてしまうためObjectReadWithoutListが推奨される点を紹介しています。認証付き配信の代替として期限付きの事前認証リクエスト（PAR）を試し、ライフサイクルによるArchive層への移行や保持ルールも検証しています。",
+      "category": "infra",
+      "author": "na-tamura"
+    }
+  ]
+}
