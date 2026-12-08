@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-09",
+  "generatedAt": "2026/12/9 8:04:26",
+  "highlights": [
+    "Google が画像生成モデル「Nano Banana 3」を発表。レイヤー分割・透過背景・SVG 出力でプロ向け編集に対応",
+    "Anthropic が利用ポリシーを改定し、広く使われる暗号を破る手法の研究に Claude を使うことを禁止",
+    "Canva が自社モデルで動く新AIアシスタント「Cora」を発表。AIコストを90%削減すると説明",
+    "Cohere がオープンソース音声認識モデル「Transcribe 2」と軽量版「Nano」を公開",
+    "NYT が Grok の学習に記事を無断利用したとして SpaceXAI を提訴"
+  ],
+  "items": [
+    {
+      "source": "websearch",
+      "title": "Google の Nano Banana 3、レイヤー機能を追加してプロ向け画像編集に挑む",
+      "url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
+      "summary": "Google は画像生成・編集モデル「Nano Banana 3」を発表した。画像を複数レイヤーに分解でき、タップやスケッチ、プロンプトで個別オブジェクトを選択・編集できるほか、透過背景の生成や SVG 書き出しにも対応する。Gemini アプリ、Google 検索、Flow、Gemini API（AI Studio）で提供され、Adobe や Figma などのサードパーティツールも対応する。生成画像には SynthID の透かしが入る。",
+      "category": "model"
+    },
+    {
+      "source": "websearch",
+      "title": "Anthropic、広く使われる暗号の脆弱性研究への Claude の利用を禁止",
+      "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
+      "summary": "Anthropic は12月8日付で利用ポリシーを改定し、広く使われている暗号（耐量子暗号の後継方式を含む）を破る新手法の開発や、その安全性が依拠する数学的問題の解決に Claude を使うことを禁止した。アプリへの暗号導入、暗号コードのバグ修正、古い暗号スイートの更新などは引き続き許可される。対象は Opus 5.5・Fable 5.2・Mythos 5.2 で、Cyber Verification Program 参加者を含む全顧客に適用され、影響は Opus セッションの0.006%未満と見込まれている。",
+      "category": "security"
+    },
+    {
+      "source": "websearch",
+      "title": "Canva、レイオフと成長鈍化を受けて新AIアシスタント「Cora」を発表",
+      "url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
+      "summary": "Canva は、ポスター・Webサイト・スプレッドシート・プレゼン・グラフなどを横断して作成できる新AIアシスタント「Cora」を発表した。Canva 独自の画像生成・デザイン編集モデルで動作し、同社はこれによりAIコストを90%削減できると説明している。無料・有料ユーザー向けに順次展開される。発表は従業員22%のレイオフと成長見通しの引き下げの後に行われた。",
+      "category": "product"
+    },
+    {
+      "source": "websearch",
+      "title": "Cohere、オープンソース文字起こしモデルを更新し Nano 版を公開",
+      "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
+      "summary": "Cohere は20億パラメータの音声認識モデル「Transcribe 2」と、コンシューマ端末で動作する4.5億パラメータの「Nano」版を公開した。前世代より単語誤り率が低く、Hugging Face の OpenASR リーダーボードでオープンモデル最上位と同社は主張している。単語単位のタイムスタンプ、自動言語判定、逐語／整形モードに対応する。",
+      "category": "model"
+    },
+    {
+      "source": "websearch",
+      "title": "ニューヨーク・タイムズ、Grok の学習に著作物を使用したとして SpaceXAI を提訴",
+      "url": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/",
+      "summary": "The New York Times は、Elon Musk 氏の SpaceXAI がチャットボット Grok の学習に同紙の著作物を無断で使用したとして提訴した。訴状は、ニュース的サービスを提供するチャットボットが独自報道の複製に依存していると主張している。同紙は既に OpenAI、Microsoft、Perplexity に対しても同様の訴訟を起こしている。SpaceXAI はまだコメントしていない。",
+      "category": "product"
+    },
+    {
+      "source": "websearch",
+      "title": "米司法当局、Nvidia GPU を Megaspeed に横流ししたとして3人を起訴",
+      "url": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
+      "summary": "ニューヨークの連邦検察は、Nvidia B200・H200 GPU を搭載した約25億ドル相当のサーバー機器を購入し、輸出規制に違反して Megaspeed に転売しようとしたとして、3人に対する追加起訴状を公開した。罪状は輸出管理改革法違反、密輸共謀、米国詐欺共謀。Nvidia や Megaspeed の関係者は起訴されておらず、Nvidia は政府に協力しているとしている。",
+      "category": "infra"
+    },
+    {
+      "source": "websearch",
+      "title": "Roblox、AIゲーム作成ツール「Build」を米国で提供開始",
+      "url": "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/",
+      "summary": "Roblox は、テキストプロンプトからプログラミングなしで簡単なゲームを作れるモバイル向けAIツール「Build」を米国で提供開始した。これまでカナダやニュージーランドなど5か国で提供され、130万人以上が30万本超のゲームを作成したという。来年にはグローバル展開を予定している。",
+      "category": "devtool"
+    }
+  ],
+  "slug": "2026-12-09-news"
+}

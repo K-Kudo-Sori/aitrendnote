@@ -7,6 +7,13 @@
   <id>https://k-kudo-sori.github.io/aitrendnote/</id>
   <updated>2026-12-09T00:00:00+09:00</updated>
   <entry>
+    <title>2026年12月9日 のWeb速報</title>
+    <link href="https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-09-news.html" />
+    <id>https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-09-news.html</id>
+    <updated>2026-12-09T00:00:00+09:00</updated>
+    <summary>Google が画像生成モデル「Nano Banana 3」を発表。レイヤー分割・透過背景・SVG 出力でプロ向け編集に対応 / Anthropic が利用ポリシーを改定し、広く使われる暗号を破る手法の研究に Claude を使うことを禁止 / Canva が自社モデルで動く新AIアシスタント「Cora」を発表。AIコストを90%削減すると説明 / Cohere がオープンソース音声認識モデル「Transcribe 2」と軽量版「Nano」を公開 / NYT が Grok の学習に記事を無断利用したとして SpaceXAI を提訴</summary>
+  </entry>
+  <entry>
     <title>2026年12月9日 のAIトレンド</title>
     <link href="https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-09.html" />
     <id>https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-09.html</id>
@@ -208,12 +215,5 @@
     <id>https://k-kudo-sori.github.io/aitrendnote/notes/2026-11-24.html</id>
     <updated>2026-11-24T00:00:00+09:00</updated>
     <summary>Z.ai が Loop Transformer 採用の GLM-5.4 を発表。共有層の反復で 2T〜3T 級に匹敵する性能を主張 / コンピュータ操作エージェントは「スクリーンショットのみ」か「アクセシビリティツリー併用」か、7モデルで比較検証 / AI が書きAI がレビューしたコードでも mutation テストで 3 回に 1 回はバグが残存したという実測報告 / Docker Sandboxes・MCP ゲートウェイ・Agent Substrate など、エージェントを安全かつ大規模に動かす基盤の話題が充実</summary>
-  </entry>
-  <entry>
-    <title>2026年11月23日 のWeb速報</title>
-    <link href="https://k-kudo-sori.github.io/aitrendnote/notes/2026-11-23-news.html" />
-    <id>https://k-kudo-sori.github.io/aitrendnote/notes/2026-11-23-news.html</id>
-    <updated>2026-11-23T00:00:00+09:00</updated>
-    <summary>OpenAI が社内のパープレキシティ（事前学習損失）を初公開し、業界共通の「越えない上限」を提案 / Lean/Mathlib コミュニティが Claude 支援のリーマン予想証明を「正しい」と公式確認 / Dragos の調査で AI 推論プロバイダ3社の侵害が判明し、OpenRouter が ZDR 対象から除外 / Signal が OS 組み込み AI エージェントへの対抗策としてモバイルのスクリーンショットを制限 / Perplexity が定期ウェブ監視の Monitor API を公開、Sarvam は 105B オープンウェイトを更新</summary>
   </entry>
 </feed>
