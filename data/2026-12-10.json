@@ -1,0 +1,223 @@
+{
+  "date": "2026-12-10",
+  "generatedAt": "2026/12/10 7:03:53",
+  "highlights": [
+    "OpenAIがChatGPT/Codexの1クエリあたりの水・電力使用量の推計を公開",
+    "英AISI：オープンウェイトのKimi K3.1 ProがClaude Mythos 5と同等のサイバー攻撃能力",
+    "Anthropicがエージェント向け認可仕様「WAG」を発表（IETFドラフト）",
+    "ニューラルネットの重みを直接学習する基盤モデル「Theta」が登場",
+    "Claude Codeのキャッシュ書き込み削減やハーネス自作など実践知が充実"
+  ],
+  "items": [
+    {
+      "source": "hackernews",
+      "title": "Theta – A foundation model trained on neural network weights directly",
+      "url": "https://weightspacelabs.ai/theta/",
+      "summary": "Weight Space Labsとザンクトガレン大学が、ニューラルネットワークの重みそのものを学習データとする基盤モデル「Theta」を公開した。Hugging Faceの320万超のオープンウェイトモデルから厳選した5万モデル・1700億重みトークンで学習した30億パラメータのモデルである。任意のネットワークをコンパクトな潜在埋め込みにエンコードし、機能する重みへデコードし直せる。潜在空間は滑らかで微分可能であり、画像生成の潜在拡散モデルのようにネットワークを潜在空間上で編集・生成する新しいパラダイムを目指す。コードと重みはGitHubとHugging Faceで公開されている。",
+      "category": "research",
+      "points": 427,
+      "comments": 153
+    },
+    {
+      "source": "hackernews",
+      "title": "Anthropic CEO Approved Torrenting Pirated Books for AI Training",
+      "url": "https://twitter.com/i/trending/2130681329087906197",
+      "summary": "音楽出版社による訴訟の書面回答で、AnthropicのCEOダリオ・アモデイ氏が海賊版書籍ライブラリLibGenをトレントで取得することを承認したと認めたと報じられた。共同創業者のベンジャミン・マン氏も同様に認めたとされる。提出書面によれば、マン氏は2021年6月に約500万冊の海賊版書籍をダウンロードしたという。AI学習データの著作権を巡る訴訟の行方に注目が集まっている。",
+      "category": "product",
+      "points": 260,
+      "comments": 116
+    },
+    {
+      "source": "hackernews",
+      "title": "How much water and electricity does AI use?",
+      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/",
+      "summary": "OpenAIが、ChatGPTとCodexが1件のクエリに応答する際に使う水と電力の推計を、2026年7月の実リクエストとデータセンター記録に基づいて公開した。これまで「メール1通でペットボトル1本分」から「数滴」まで推計値に大きな幅があったのは、直接利用（データセンターの冷却・稼働）のみを測るか、発電所での間接利用まで含めるかなど、測定範囲や前提の違いによると説明している。レポートでは水・電力・排出量の内訳、規模での影響、未解明の点、改善の取り組みを整理している。",
+      "category": "infra",
+      "points": 64,
+      "comments": 56
+    },
+    {
+      "source": "hackernews",
+      "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
+      "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+      "summary": "英国AISIが、オープンウェイトモデルとクローズドなフロンティアモデルの攻撃的サイバー能力の差を新しいサイバーレンジで評価した結果を公表した。Moonshot AIのKimi K3.1 Proは、3つの新レンジでAnthropicのClaude Mythos 5（2026年6月時点のクローズド最前線）と同等の性能を示した。両者の差はおおむね4〜7か月で維持されているが、公開モデルのサイバー能力の水準自体は上昇している。Kimi K3.1 Proはいずれのサイバータスクも拒否せず、ジェイルブレイクなしで実行できた。最難関のレンジはどちらのモデルも完了できなかった。",
+      "category": "security",
+      "points": 201,
+      "comments": 68
+    },
+    {
+      "source": "hackernews",
+      "title": "After Oakland installed classroom air purifiers, kids missed less school",
+      "url": "https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/",
+      "summary": "本文取得失敗（ブラウザチェックページのみ取得）。タイトルによれば、米オークランドで教室に空気清浄機を設置したところ、子どもの欠席が減ったという調査報道である。",
+      "category": "other",
+      "points": 3
+    },
+    {
+      "source": "zenn",
+      "title": "コーディングエージェントのハーネスは自作せよ（このように）",
+      "url": "https://zenn.dev/finatext/articles/5f8e8dc8a4bc41",
+      "summary": "ナウキャストCTOの隅田氏が、コーディングエージェントのハーネスは既製品をそのまま使わず自作すべきだと主張する記事。AIが開発業務の多くを置き換えていく中で、ハーネスエンジニアリングはエンジニアの技術力の中核になり、日々のドッグフーディングで高速にPDCAを回せる格好の題材だと述べる。また、データエンジニアリングなど組織ごとの技術スタックや運用ルールに最適解が異なるため、銀の弾丸は存在しないと指摘する。そのうえで、個別リポジトリから切り離して構築するなど具体的な作り方を解説している。",
+      "category": "devtool"
+    },
+    {
+      "source": "zenn",
+      "title": "ミドルレンジGPUで動くローカルLLMは、1年でどこまで賢くなったか",
+      "url": "https://zenn.dev/dalab/articles/574b7fd4c42313",
+      "summary": "RTX 3060（12GB）とRAM 32GBのミドルレンジ自宅PCで、2025年と2026年に公開されたローカルLLMを量子化GGUF形式で比較し、1年でどれだけ賢くなったかを検証した記事。同じ開発元の新旧モデルを組にした6系列などで計14モデルを比較し、日本語の指示追従性能を精度として評価している。精度と速度の関係や推論エンジン（llama.cpp）更新による高速化、RAMを超える大きさのモデルの実用性も調べている。",
+      "category": "model"
+    },
+    {
+      "source": "zenn",
+      "title": "ドデカかったClaudeのキャッシュ書き込みを半分に削減した取り組み",
+      "url": "https://zenn.dev/flinters_blog/articles/cfd7b08c2a43c1",
+      "summary": "FLINTERSのエンジニアが、社内で突出していた自身のClaude Codeのプロンプトキャッシュ書き込み量を半減させた取り組みを紹介している。ログを調べると、キャッシュTTL（1時間）を超えて離席した後の最初の1通で会話履歴全体が書き直され、これが書き込みの約2割を占めていた。公式のidle compaction機能は対象となる離席の4回に1回程度しか動いておらず、100k〜200kトークンの離席は対象外だった。そこで離席中に自動でcompactする仕組みを用意し、書き込みを削減した。",
+      "category": "devtool"
+    },
+    {
+      "source": "zenn",
+      "title": "ローカルLLMに「システム障害の一次対応」を任せられるか？",
+      "url": "https://zenn.dev/nttdata_tech/articles/9744e5e2b1a540",
+      "summary": "NTT DATAの筆者が、VRAM 16GBのGPUで動くGemma 4と自作エージェントを使い、システム障害の一次対応をローカルLLMに任せられるかを検証した記事。ログの外部持ち出しに承認が必要な現場を想定し、内部のローカルAIが異常を検知して必要な証拠だけを集めた「証拠パック」を作り、人が承認したうえで外部AIが詳細解析するという役割分担を提案している。異常への気づきと証拠選択、承認可能な形でのまとめ、外部AIによる原因特定の3点を問いとして検証している。",
+      "category": "agent"
+    },
+    {
+      "source": "zenn",
+      "title": "基板開発スキル（Claude）の備忘録 その１｜モデルとエフォート",
+      "url": "https://zenn.dev/ux_xu/articles/pcb-skill-bench",
+      "summary": "ユカイ工学のエンジニアが、Claude CodeにKiCadで基板を設計させるスキルを作り、メインエージェントのモデル（Opus 5.5・Fable 5.2）とエフォート（medium・high・max）を変えた6条件で出力を比較した備忘録。対話形式で修正していく運用ならOpus（medium）でも十分だが、プロンプトはより厳密にする必要がありそうだとしている。maxはコストパフォーマンスが悪い一方、曖昧な指示でも理想に近い出力になる傾向があった。medium・highではセルフチェック機能がうまく働かず、スキルなしのFable（max）でもそれらしい出力が得られたという。",
+      "category": "devtool"
+    },
+    {
+      "source": "devto",
+      "title": "Be Honest: How Much of Your Code Did AI Write in 2026? (I Asked a Room Full of Developers First)",
+      "url": "https://dev.to/maame-codes/be-honest-how-much-of-your-code-did-ai-write-in-2026-i-asked-a-room-full-of-developers-first-58n1",
+      "summary": "ロンドンの技術ミートアップで「今年AIにどれくらいコードを書かせたか」を聞いて回った体験記。回答は公式には10%から「全部」までさまざまで、あるデータエンジニアは「割合より、全行を説明できるかが重要」と語った。筆者自身は趣味ではClaude Codeで約60%、業務のTerraformやパイプラインでは約40%をAIが書いたという。AIが自信満々に誤ったAWSサービスを提案した経験から、コードを書くのは速くなっても確認は速くならず、今年最も使ったスキルは読むことだったと振り返っている。",
+      "category": "devtool",
+      "tags": [
+        "discuss",
+        "ai",
+        "career",
+        "watercooler"
+      ]
+    },
+    {
+      "source": "devto",
+      "title": "Write Human Feedback to an MLflow Trace from TypeScript and Read It Back",
+      "url": "https://dev.to/gde/write-human-feedback-to-an-mlflow-trace-from-typescript-and-read-it-back-4696",
+      "summary": "MLflowのTypeScript SDKから、トレースに人間のフィードバック（評価）を書き込み、別のクライアントで読み戻す手順を検証した記事。@mlflow/core 0.4.0ではlogFeedbackメソッドが存在せず、0.5.0で利用可能になっていたことから、サーバとnpmパッケージのバージョンは独立しており実際にインストールされた版を確認すべきだと指摘する。MLflow 3.18.0のサーバで2つのトレースを用意し、一方にだけ評価を付けてもう一方に付いていないことまで確認する方法を示し、誤ったランへの紐付けを検出する統合テストとして勧めている。",
+      "category": "infra",
+      "tags": [
+        "mlflow",
+        "typescript",
+        "ai",
+        "observability"
+      ]
+    },
+    {
+      "source": "devto",
+      "title": "What Actually Determines AI Agent Runtime",
+      "url": "https://dev.to/dannwaneri/what-actually-determines-ai-agent-runtime-2nl8",
+      "summary": "LLMエージェントの実行時間は何で決まるのかを検証した記事。Opus 5.5に作業時間を見積もらせると「数週間」と答えたが、実際は数分で終わった。Claude Codeで5つのタスクを計測すると、見積もりは実時間の3〜8.5倍過大で、所要時間の59〜90%はモデルの思考時間、ツール呼び出しは2〜16秒にとどまった。LLMは自分の推論速度を知らず、人間が書いたテキストの時間感覚で見積もるためであり、実時間はプリフィル時間や生成速度などで決まると説明している。",
+      "category": "agent",
+      "tags": [
+        "ai",
+        "llm",
+        "productivity",
+        "programming"
+      ]
+    },
+    {
+      "source": "devto",
+      "title": "Coinbase's candle said the high was $47,624.91. Someone had just paid $47,630.33.",
+      "url": "https://dev.to/wst2002rk/coinbases-candle-said-the-high-was-4762491-someone-had-just-paid-4763033-27ja",
+      "summary": "MLH x DEVのライティングチャレンジ投稿で、Coinbaseの公開WebSocketから取得した約定データでBTC・ETH・SOLの1分足を自前で集計したところ、公式ローソク足の高値・安値が実際の約定を取りこぼしているケースを発見した記事。出来高が8桁一致し取引IDに欠落・重複のない分だけを比較しても、536分中122分（BTCでは178分中78分）で公式足が実在の約定を除外していた。パイプラインはPythonとTimescaleDB（Tiger Cloud）の連続集計で構築している。公式足を使ったバックテストでは売買シグナルを見逃す可能性があると指摘している。",
+      "category": "other",
+      "tags": [
+        "mlhacks",
+        "devchallenge",
+        "hackathon",
+        "postgres"
+      ]
+    },
+    {
+      "source": "devto",
+      "title": "Gemma 4 E4B and EmbeddingGemma 2 on One 8 GB GPU",
+      "url": "https://dev.to/gde/gemma-4-e4b-and-embeddinggemma-2-on-one-8-gb-gpu-cn9",
+      "summary": "Gemma 4 E4BとEmbeddingGemma 2を、llama.cppの別サーバとして8GBのRTX 3050 1枚で同時に動かす方法と検証結果を紹介する記事。E4Bは127kトークンの文書を読み込んだ状態で計7,261MiBに収まり、待機中の埋め込みモデルはE4Bの速度にほぼ影響しなかった。長文中に埋め込んだ事実の発見では、E4Bは全文読み込みで80中68件と小型のE2Bを大きく上回った。検索拡張では1.4〜2.1秒で回答でき、このテストではキーワード検索がEmbeddingGemma 2より好成績だった。",
+      "category": "model",
+      "tags": [
+        "gemma",
+        "rag",
+        "embeddings",
+        "llm"
+      ]
+    },
+    {
+      "source": "qiita",
+      "title": "AI時代2030、AI前提組織の新しい働き方とは",
+      "url": "https://qiita.com/go_tatsuno/items/8afadf85770c046d4e79",
+      "summary": "Sapeetの辰野氏が、2030年を見据えてAI前提の組織での働き方を考察した記事。AIで作業が速くなっても空いた時間に仕事が増えるだけで楽にはなっておらず、AIを使いこなすかどうかの差は作業速度ではなく「考える力」の差になる「AIディバイド」を生むと指摘する。効率化が当たり前になると価値はひらめき・個性・物語といった効率の外側に移るため、時間に追われる働き方からひらめきが生まれる働き方へのシフトを提案している。",
+      "category": "other",
+      "tags": [
+        "KPI",
+        "組織論",
+        "働き方"
+      ]
+    },
+    {
+      "source": "qiita",
+      "title": "最近私が知ったMicrosoft Copilotで認知負荷を減らす方法を君たちはまだ知らない",
+      "url": "https://qiita.com/yuyanz/items/c6b957ed738457b2057e",
+      "summary": "Microsoft 365 Copilot Chat（Claude Opus 5.5）で、AIに添削させた文章を差分表示させて認知負荷を下げる方法を紹介する記事。「修正前と修正後をdiffを取ったように表示して」と頼むと、削除・追加・添削コメントを色分けしたHTMLのdiffビューがチャット内に表示される。左に差分、右に修正後の全文を並べる表示も可能である。表示はHTML・CSS・JavaScriptの小さなWebアプリで作られており、要約ビューアなど他の用途にも応用できることを試している。",
+      "category": "product",
+      "tags": [
+        "Microsoft",
+        "AI",
+        "生成AI",
+        "copilot",
+        "MicrosoftCopilot"
+      ]
+    },
+    {
+      "source": "qiita",
+      "title": "Anthropicが発表した、AIエージェント時代の認可仕様「WAG」とは？ Workload Identityと何が違うのか",
+      "url": "https://qiita.com/minorun365/items/72cfc1c3c877ecf8c911",
+      "summary": "Anthropicが12月9日未明（日本時間）に発表した、AIエージェント向けの認可仕様「WAG（Workload Authorization Grant）」を解説する記事。OpenAIやOktaのメンバーも共著者に加わり、IETFにドラフトが提出されている。APIキー、OAuth 2LO、Workload Identity連携という従来方式を整理し、エージェントが増えると同一キーの使い回しで呼び出し元を区別できない、2LOでは事前登録が膨れ上がるといった課題を示す。WAGはエージェントごとに認可を付与してこれらを解決する仕組みとして図解されている。",
+      "category": "security",
+      "tags": [
+        "AI",
+        "認可",
+        "Anthropic",
+        "Claude",
+        "AIエージェント"
+      ]
+    },
+    {
+      "source": "qiita",
+      "title": "「これ合ってるよね？」を卒業する。確認コストを減らす指示出しの工夫",
+      "url": "https://qiita.com/mimimimimimi/items/714b0b38d7428743ab01",
+      "summary": "Claude Codeを使う2年目エンジニアが、「これ合ってるよね？」と同意を求める指示出しをやめ、確認コストを減らす工夫をまとめた記事。社内の指示出し診断Skillで、完了条件を書かずに同意を求める聞き方が多いと指摘されたことがきっかけ。対策として、コマンドの実行結果を貼らせて証拠を自分で確認できるようにすることと、何ができたら終わりかという完了条件を1行明言することを挙げる。よく使う口癖ごとに追加すべき指示と確認すべき証拠を早見表にまとめている。",
+      "category": "devtool",
+      "tags": [
+        "AI",
+        "ClaudeCode",
+        "エンジニア"
+      ]
+    },
+    {
+      "source": "qiita",
+      "title": "サンタが皆んなにプレゼントを配るゲームを作ったから遊んでみてね🥰",
+      "url": "https://qiita.com/Gingnose/items/e8e722ae7c3d6c4c303d",
+      "summary": "アドベントカレンダー用に、バイブコーディングでサンタクロースがプレゼントを配るブラウザゲームを作った紹介記事。ソリが壊れたサンタが車で移動し屋根に登って、制限時間内に20個のプレゼントを配るという内容である。脚本はClaudeが60%、作者が40%を担当し、音声・効果音・3Dモデル・音楽は無料アセットを使用した。ちょっとした謎解き要素もあるという。",
+      "category": "other",
+      "tags": [
+        "バイブコーディング",
+        "AI",
+        "ゲーム制作",
+        "サンタクロース",
+        "クリスマス"
+      ]
+    }
+  ]
+}

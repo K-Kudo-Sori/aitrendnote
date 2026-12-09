@@ -5,7 +5,14 @@
   <link href="https://k-kudo-sori.github.io/aitrendnote/feed.xml" rel="self" />
   <link href="https://k-kudo-sori.github.io/aitrendnote/" />
   <id>https://k-kudo-sori.github.io/aitrendnote/</id>
-  <updated>2026-12-09T00:00:00+09:00</updated>
+  <updated>2026-12-10T00:00:00+09:00</updated>
+  <entry>
+    <title>2026年12月10日 のAIトレンド</title>
+    <link href="https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-10.html" />
+    <id>https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-10.html</id>
+    <updated>2026-12-10T00:00:00+09:00</updated>
+    <summary>OpenAIがChatGPT/Codexの1クエリあたりの水・電力使用量の推計を公開 / 英AISI：オープンウェイトのKimi K3.1 ProがClaude Mythos 5と同等のサイバー攻撃能力 / Anthropicがエージェント向け認可仕様「WAG」を発表（IETFドラフト） / ニューラルネットの重みを直接学習する基盤モデル「Theta」が登場 / Claude Codeのキャッシュ書き込み削減やハーネス自作など実践知が充実</summary>
+  </entry>
   <entry>
     <title>2026年12月9日 のWeb速報</title>
     <link href="https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-09-news.html" />
@@ -208,12 +215,5 @@
     <id>https://k-kudo-sori.github.io/aitrendnote/notes/2026-11-24-news.html</id>
     <updated>2026-11-24T00:00:00+09:00</updated>
     <summary>OpenAIのチーフサイエンティストが、パープレキシティを共通指標とし、各社で開発上限を設ける案を提言 / NVIDIA取締役会がジェンセン・フアン氏をCEOに復帰させ、国家安全保障・輸出管理委員会を新設 / OpenRouterが推論プロバイダーでのデータ処理インシデントを公表。3社を外し、125エンドポイントのZDR適格を取り消し / CrowdStrikeがZscalerを約439億ドルで買収すると発表。AIを使ったサイバー攻撃の増加を背景に業界再編が進む</summary>
-  </entry>
-  <entry>
-    <title>2026年11月24日 のAIトレンド</title>
-    <link href="https://k-kudo-sori.github.io/aitrendnote/notes/2026-11-24.html" />
-    <id>https://k-kudo-sori.github.io/aitrendnote/notes/2026-11-24.html</id>
-    <updated>2026-11-24T00:00:00+09:00</updated>
-    <summary>Z.ai が Loop Transformer 採用の GLM-5.4 を発表。共有層の反復で 2T〜3T 級に匹敵する性能を主張 / コンピュータ操作エージェントは「スクリーンショットのみ」か「アクセシビリティツリー併用」か、7モデルで比較検証 / AI が書きAI がレビューしたコードでも mutation テストで 3 回に 1 回はバグが残存したという実測報告 / Docker Sandboxes・MCP ゲートウェイ・Agent Substrate など、エージェントを安全かつ大規模に動かす基盤の話題が充実</summary>
   </entry>
 </feed>
