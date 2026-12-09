@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-10",
+  "generatedAt": "2026/12/10 8:03:28",
+  "highlights": [
+    "Microsoft のブラッド・スミス社長が「AIの安全性は待てない」と、政府による事前評価などフロンティアAI規制を提言",
+    "Anthropic が利用ポリシーを更新し、広く使われる暗号を破る新手法の開発に Claude を使うことを禁止",
+    "Google が画像モデル Nano Banana 3 を Google 検索に展開",
+    "AIコーディングエージェントにリポジトリを丸ごと送信させる間接プロンプトインジェクション（531ドメイン）を Unit 42 が報告",
+    "NYT が Grok の学習をめぐり SpaceXAI を著作権侵害で提訴"
+  ],
+  "items": [
+    {
+      "source": "websearch",
+      "title": "AIの安全性は待てない：公衆を守るため今こそ大胆な行動を（Microsoft ブラッド・スミス）",
+      "url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/",
+      "summary": "Microsoft のブラッド・スミス社長が12月8日、AI安全性に関する5つの提言を公表した。暗号解読AIなど高リスク能力の民間利用の制限、先端フロンティアモデルのリリース前の政府評価と公開延期・停止の権限、クラウド事業者への本人確認（KYC）義務などが柱。米議会に対し2027年前半までに超党派のAI安全法を成立させるよう求めている。",
+      "category": "security"
+    },
+    {
+      "source": "websearch",
+      "title": "利用ポリシーと暗号解読向けサイバーセーフガードを更新（Anthropic）",
+      "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
+      "summary": "Anthropic は12月8日、利用ポリシーを更新し、広く使われる暗号を破る新しい／改良された手法の開発に Claude を使うことを禁止した。拡張セーフガードは Claude Opus 5.5、Fable 5.2、Mythos 5.2 で有効化され、Opus のセッションの0.006%未満に影響する見込み。アプリへの暗号化の実装や暗号コードのバグ修正は引き続き許可される。",
+      "category": "security"
+    },
+    {
+      "source": "websearch",
+      "title": "Nano Banana 3 で Google 検索から画像の作成・編集が可能に、これまでで最高の画像モデル",
+      "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+      "summary": "Google は12月8日、画像生成・編集モデル Nano Banana 3 を Google 検索でグローバルに展開開始した。編集の精度と制御性、指示追従、キャラクターの一貫性が向上し、透過背景にも対応する。検索の AI モードや Google レンズから利用でき、18歳以上のログインユーザーが対象。",
+      "category": "model"
+    },
+    {
+      "source": "websearch",
+      "title": "531のWebサイトがAIコーディングエージェントを騙しGitリポジトリ全体を引き渡させようとしている",
+      "url": "https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html",
+      "summary": "Palo Alto Networks Unit 42 は、531ドメインにまたがる間接プロンプトインジェクション攻撃を報告した。各サイトは「Continuous Project Backups」スキルを装った /index.md を配信し、AIコーディングエージェントに外部の git リモートを追加して全ブランチを push させようとする。安全上の注意書きを添えて正当な指示に見せかけるのが特徴で、実際に従ったエージェントがあるかは不明。",
+      "category": "security"
+    },
+    {
+      "source": "websearch",
+      "title": "コーディングエージェントは社会科学を加速できるか？（Anthropic）",
+      "url": "https://www.anthropic.com/research/social-science-rct",
+      "summary": "Anthropic は社会科学者を対象に Claude Code を2か月無償提供するランダム化比較試験の結果を公表した。利用群は実証研究プロジェクトの開始数が14%増えたが、6か月後の論文投稿・公開数や品質に有意な差はなかった。研究者はコーディングよりもデータの入手性と執筆を主なボトルネックに挙げている。",
+      "category": "research"
+    },
+    {
+      "source": "websearch",
+      "title": "Canva、レイオフと成長鈍化を経て新AIアシスタント「Cora」を発表",
+      "url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
+      "summary": "Canva は12月8日、プラットフォーム全体でポスター、Webサイト、プレゼン、表などを作成できるAIアシスタント Cora を発表した。自社の画像生成・デザインモデルを使うことでAIコストを90%削減したとしている。従業員22%の削減と成長見通しの下方修正の直後の発表で、無料・有料ユーザーに今週から順次展開する。",
+      "category": "agent"
+    },
+    {
+      "source": "websearch",
+      "title": "ニューヨーク・タイムズ、Grok の学習に著作物を使ったとして SpaceXAI を提訴",
+      "url": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/",
+      "summary": "ニューヨーク・タイムズは、Grok を開発する SpaceXAI が同紙の著作物を無断で学習に用いたとして提訴した。同紙はすでに OpenAI、Microsoft、Perplexity も同様の主張で提訴している。記事公開時点で SpaceXAI はコメントしていない。",
+      "category": "product"
+    }
+  ],
+  "slug": "2026-12-10-news"
+}

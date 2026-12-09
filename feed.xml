@@ -7,6 +7,13 @@
   <id>https://k-kudo-sori.github.io/aitrendnote/</id>
   <updated>2026-12-10T00:00:00+09:00</updated>
   <entry>
+    <title>2026年12月10日 のWeb速報</title>
+    <link href="https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-10-news.html" />
+    <id>https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-10-news.html</id>
+    <updated>2026-12-10T00:00:00+09:00</updated>
+    <summary>Microsoft のブラッド・スミス社長が「AIの安全性は待てない」と、政府による事前評価などフロンティアAI規制を提言 / Anthropic が利用ポリシーを更新し、広く使われる暗号を破る新手法の開発に Claude を使うことを禁止 / Google が画像モデル Nano Banana 3 を Google 検索に展開 / AIコーディングエージェントにリポジトリを丸ごと送信させる間接プロンプトインジェクション（531ドメイン）を Unit 42 が報告 / NYT が Grok の学習をめぐり SpaceXAI を著作権侵害で提訴</summary>
+  </entry>
+  <entry>
     <title>2026年12月10日 のAIトレンド</title>
     <link href="https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-10.html" />
     <id>https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-10.html</id>
@@ -208,12 +215,5 @@
     <id>https://k-kudo-sori.github.io/aitrendnote/notes/2026-11-25.html</id>
     <updated>2026-11-25T00:00:00+09:00</updated>
     <summary>PrismMLが5.9GBの3値量子化モデル「Ternary Bonsai 2.5 27B」を公開し、SWE-bench Verifiedで75.6を記録 / GreyNoiseがCheck Point管理サーバーを狙う侵入キャンペーン（22組織が被害）を報告 / Claude Codeの /ship スキルやpstackなど、PR作成から監視まで任せる自律開発の実践記事が続出 / Google Workspace CLI（gwscli）とWorkspace MCPが一般提供、AWSもエージェントによるアカウント作成に対応 / Gemini 4 Neon・Claude Opus 5.5・GP…</summary>
-  </entry>
-  <entry>
-    <title>2026年11月24日 のWeb速報</title>
-    <link href="https://k-kudo-sori.github.io/aitrendnote/notes/2026-11-24-news.html" />
-    <id>https://k-kudo-sori.github.io/aitrendnote/notes/2026-11-24-news.html</id>
-    <updated>2026-11-24T00:00:00+09:00</updated>
-    <summary>OpenAIのチーフサイエンティストが、パープレキシティを共通指標とし、各社で開発上限を設ける案を提言 / NVIDIA取締役会がジェンセン・フアン氏をCEOに復帰させ、国家安全保障・輸出管理委員会を新設 / OpenRouterが推論プロバイダーでのデータ処理インシデントを公表。3社を外し、125エンドポイントのZDR適格を取り消し / CrowdStrikeがZscalerを約439億ドルで買収すると発表。AIを使ったサイバー攻撃の増加を背景に業界再編が進む</summary>
   </entry>
 </feed>
