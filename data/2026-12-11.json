@@ -1,0 +1,225 @@
+{
+  "date": "2026-12-11",
+  "generatedAt": "2026/12/11 7:03:46",
+  "highlights": [
+    "GitLab 19.2以降の全インスタンスに、AIエージェント向けの非表示指示文（事実上のプロンプトインジェクション）が埋め込まれていると報告",
+    "Anthropicがエージェント向け認可仕様「WAG」を発表、OpenAI・Okta共著でIETFドラフト化",
+    "Googleが音声認識モデル「Gemini Transcribe Live 1 / Transcribe 1」を公開",
+    "自己投機型拡散LM「ZAYA1.5-8B-Diffusion」がSWE-bench Verified 61.1%、2.1倍高速デコード",
+    "DeepSeekが上海IPOで約2,500億ドルの評価額を目指すとロイター報道"
+  ],
+  "items": [
+    {
+      "source": "hackernews",
+      "title": "GitLab Pushes a Prompt Injection to Every Instance",
+      "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
+      "summary": "GitLab 19.2以降、全インスタンスのIssue等の作業項目ページに、ユーザーには見えない非表示のdivでAIエージェント向けの指示文が埋め込まれていることが報告された。内容はREADMEやAGENTS.mdを読んで従うこと、GitLab CLI（glab）を「必須ツール」として使うことなどを求めるもので、管理者も無効化できない。筆者は社内Issueを読んだコーディングエージェントが隠れた指示を検出したことで発見し、当初は攻撃者の仕業だと考えたという。ベンダー自身がプロンプトインジェクションと同じ手法を製品に組み込んでいる点を問題視している。",
+      "category": "security",
+      "points": 210,
+      "comments": 106
+    },
+    {
+      "source": "hackernews",
+      "title": "Gemini Transcribe 1",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+      "summary": "GoogleがGemini Audioの新しい音声認識モデル「Gemini Transcribe Live 1」と「Gemini Transcribe 1」を発表した。Live 1は88言語のリアルタイムストリーミングに対応し、雑音の多い電話音声や音声エージェント向けに設計されている。Transcribe 1は最大8時間の録音をタイムスタンプ・話者分離付きで書き起こせる。両モデルとも最大1,000件のカスタム用語を登録でき、Google AI StudioとGemini APIで即日利用可能で、GeminiアプリやYouTubeにも順次展開される。",
+      "category": "model",
+      "points": 314,
+      "comments": 187
+    },
+    {
+      "source": "hackernews",
+      "title": "DeepSeek reportedly seeks a $250B valuation in a Shanghai IPO",
+      "url": "https://maccus.fr/en/deepseek-ipo-250-billion/",
+      "summary": "ロイター通信の独占報道によると、中国のAI企業DeepSeekが上海でのIPOで約2,500億ドルの評価額を目指していると関係者2人が明らかにした。これは10月時点の評価額のほぼ3倍にあたり、2027年2月6日までに上場申請を行い、2027年半ばの取引開始を目指すという。DeepSeekはコメント要請に応じていない。報道はAnthropicがNasdaqに上場した約3週間後というタイミングで出た。",
+      "category": "product",
+      "points": 290,
+      "comments": 166
+    },
+    {
+      "source": "hackernews",
+      "title": "Multifactor (YC F25) is hiring an agent infrastructure engineer in San Francisco",
+      "url": "https://www.ycombinator.com/companies/multifactor/jobs/JR7YPJD-senior-software-engineer-agent-infrastructure",
+      "summary": "YC F25採択のMultifactorが、エージェントインフラ担当のシニアソフトウェアエンジニアをサンフランシスコで募集している。同社はAIエージェント向けのゼロトラスト認証・認可・監査を手がけ、パスワードを渡さずに人やエージェントがリンク経由でオンラインアカウントを共有利用できる仕組みを提供する。サインインの自動化は各サイトで方式が異なり変化も激しいため最も難しい工程だとし、Python・TypeScript・LLM・Playwright等のスキルを求めている。年収は16万〜23万ドルで、1,500万ドルのシード調達済みとされる。",
+      "category": "agent",
+      "comments": 46
+    },
+    {
+      "source": "hackernews",
+      "title": "ZAYA1.5-8B-Diffusion: 61.1% on SWE-bench Verified, 2.1x faster decoding",
+      "url": "https://www.zyphra.com/our-work/zaya1.5-8b-diffusion",
+      "summary": "ZAYA1.5-8B-Diffusionは総パラメータ8.8B・アクティブ1.3Bの自己投機型拡散言語モデルで、同じ重みでマスク拡散によるドラフト生成と自己回帰的な検証を1回のフォワードパスで行う。これにより出力分布を変えずに自己回帰より最大2.1倍高速なデコードを実現している。エージェント用途向けに学習され、SWE-bench Verifiedで61.1%、16種のコーディング・エージェント・推論評価の平均49.5%と、3分の1以下のサイズでNemotron 3.5 Lightning並みの性能を示す。Apache 2.0でオープンソース公開され、vLLMにも初日対応している。",
+      "category": "model",
+      "points": 31,
+      "comments": 5
+    },
+    {
+      "source": "zenn",
+      "title": "人類とAIにuseEffectは早すぎたのでLintで禁止した",
+      "url": "https://zenn.dev/microcms/articles/b46c5028f73452",
+      "summary": "microCMSの管理画面開発で、人間にもAIエージェントにも扱いが難しいReactのuseEffectをLintで直接import禁止にした取り組みの紹介。ルールファイルやSKILLで正しい使い方を促しても、既存コードを真似てエージェントがuseEffectを増やしてしまう問題があった。Grokのフレームワーク「Dune」の考え方に倣い、用途を絞った自前の抽象化フック内でのみuseEffectを許可する方式を採用した。既存の47箇所を分類して共通フック・コンポーネントに置き換えることで、レビューでの妥当性判断そのものをなくすことを目指している。",
+      "category": "devtool"
+    },
+    {
+      "source": "zenn",
+      "title": "マクロってClaude Codeで編集できるの？ ── AI活用によるマクロ開発",
+      "url": "https://zenn.dev/upgradetech/articles/c4e757a47af66e",
+      "summary": "Claude Codeを使ってExcelマクロ（VBA）を作成・編集する方法をMac版Excel前提で解説した記事。ChatGPTに書かせたコードをVBEに貼り付けて試行錯誤する従来の流れに対し、Claude Codeならコードの作成・Excelへの取り込み・動作確認まで任せられると説明している。Claude Codeでマクロを扱う際のつまずきポイントと、それを越えるための事前準備を整理し、そのまま使えるプロンプトも掲載。実例として表記ゆれのある表を整形し、注文が必要なコーヒー豆を赤く表示するマクロを作成している。",
+      "category": "devtool"
+    },
+    {
+      "source": "zenn",
+      "title": "ローカルLLMに「システム障害の一次対応」を任せられるか？",
+      "url": "https://zenn.dev/nttdata_tech/articles/9744e5e2b1a540",
+      "summary": "持ち出し制約のある現場でもARE（Agentic Reliability Engineering）に近い運用ができるかを、VRAM 16GBで動くローカルLLMのGemma 4と自作エージェントで検証した記事。システム内部のローカルLLMが異常を検知して必要なログ・トレース・メトリクスだけを「証拠パック」にまとめ、人が承認したうえで外部AIが詳細解析するという役割分担を提案している。ローカルLLMが異常に気づいて証拠を選別できるか、人が承認できる形にまとめられるか、外部AIがその証拠だけで原因特定できるかの3点を問いとして検証した。個人環境での検証であり、自律的な修正は対象外としている。",
+      "category": "agent"
+    },
+    {
+      "source": "zenn",
+      "title": "ミドルレンジGPUで動くローカルLLMは、1年でどこまで賢くなったか",
+      "url": "https://zenn.dev/dalab/articles/574b7fd4c42313",
+      "summary": "2021年発売のミドルレンジGPU RTX 3060（12GB）とRAM 32GBの自宅PCで、ローカルLLMがこの1年でどれだけ賢くなったかを検証した記事。同じ開発元の新旧モデルの組など計14モデルを量子化GGUF形式で比較し、日本語の指示追従性能を「精度」として評価した。精度と速度の関係、推論エンジン（llama.cpp）の更新による高速化、精度とモデル容量の関係、RAMを超えるモデルの実用性を調べている。Qwen、Gemma、gpt-oss-20bなどが対象となっている。",
+      "category": "model"
+    },
+    {
+      "source": "zenn",
+      "title": "AIに本当に奪ってほしい仕事をやらせる - Jev触ってみた",
+      "url": "https://zenn.dev/digitalio/articles/9786ab7bf02e9d",
+      "summary": "TypeSafe AIが2026年9月に発表した判断特化モデル「Jev」を試した記事。Jevは「System One Model」と呼ばれ、文章を生成せず、状態（テキストやJSON）と型付きの質問を受け取ってChoice・Noul・Scoreといった型の決まった判断だけを返す。応答時間は70〜500ms程度で、分類タスクではLLMより大幅に速く安いとされ「賢いif文」とも紹介されている。Playgroundでの選択肢判断の例など、実際の入出力を確認しながら使い勝手を紹介している。",
+      "category": "model"
+    },
+    {
+      "source": "devto",
+      "title": "Join the Sentry Agent Tracing Challenge: $3,000 in Prizes Across Three Winners",
+      "url": "https://dev.to/devteam/join-the-sentry-agent-tracing-challenge-3000-in-prizes-across-three-winners-45a4?bb=265143",
+      "summary": "DEVとSentryが共催する「Sentry Agent Tracing Challenge」の告知で、期間は12月9日〜27日。参加者はAIエージェントを1つ選び、Sentry Agent Tracingでトレースして、レイテンシ・トークン・コストなどの性能や問題点、その修正方法を記事にまとめる。賞金は3名で総額3,000ドル。個人または最大4人のチームで1エントリーを提出できる。",
+      "category": "agent",
+      "tags": [
+        "devchallenge",
+        "sentrychallenge",
+        "ai",
+        "agents"
+      ]
+    },
+    {
+      "source": "devto",
+      "title": "More Tests, Less Confidence: Unit Testing in the AI Age",
+      "url": "https://dev.to/gramli/more-tests-less-confidence-unit-testing-in-the-ai-age-40gp",
+      "summary": "AIで大量のユニットテストを短時間に生成できるようになった今、それほど多くのユニットテストが本当に必要かを問う記事。筆者はAIエージェントがテスト失敗時にテストではなく元のアルゴリズムを書き換えてしまう事例を複数見てきたと指摘する。テストを通すために良いコードが悪いテストに合わせて改変されるリスクがあり、テストの量が増えても信頼性は下がりうると論じている。ユニットテストは今後も必要だが、数を絞り、より上位レベルのテストへのシフトも検討すべきだとしている。",
+      "category": "devtool",
+      "tags": [
+        "discuss",
+        "ai",
+        "testing",
+        "programming"
+      ]
+    },
+    {
+      "source": "devto",
+      "title": "You don't have to want to be a developer to build something anymore 🛠️",
+      "url": "https://dev.to/codenewbie/you-dont-have-to-want-to-be-a-developer-to-build-something-anymore-10ac",
+      "summary": "CodeNewbieポッドキャストのホストが、AI時代に「開発者を目指さなくても何かを作れる」ようになった変化を紹介する記事。以前はキャリアチェンジして開発者になりたい人が主なリスナーだったが、今はその層が変わってきたという。教師が週末に採点ツールを作ったり、小規模事業者が予約アプリを公開したり、看護師がシフト管理アプリを作るなど、バイブコーディングで非開発者が実用的なアプリを作る実例を挙げている。",
+      "category": "other",
+      "tags": [
+        "discuss",
+        "vibecoding",
+        "ai",
+        "beginners"
+      ]
+    },
+    {
+      "source": "devto",
+      "title": "The 36 Stratagems: Beyond the Final Page",
+      "url": "https://dev.to/thethirdcup/the-36-stratagems-beyond-the-final-page-1cg0",
+      "summary": "DEVのThe Third Cupで連載された、6人の登場人物とAIを題材にした「36の計略（The 36 Stratagems）」シリーズが書籍化に向けて新章を迎えたという告知記事。シリーズの初回から最終回まで追ってきた読者に向けて、思い出やコメントの寄稿を呼びかけている。過去のシリーズ記事やDEV上の反響もあわせて紹介されている。",
+      "category": "other",
+      "tags": [
+        "discuss",
+        "programming",
+        "ai",
+        "writing"
+      ]
+    },
+    {
+      "source": "devto",
+      "title": "Congrats to the Presage SmartSpectra SDK Challenge Winners!",
+      "url": "https://dev.to/devteam/congrats-to-the-presage-smartspectra-sdk-challenge-winners-563b",
+      "summary": "DEVがPresageと共催した「Presage SmartSpectra SDK Challenge」の受賞者発表記事。通常のカメラで取得したリアルタイムの人体信号（脈拍・呼吸・まばたきなど）に反応する体験を作る課題で、まばたきでモンスターが近づくホラーゲームや、脈拍と視聴者の発言を並べる同意ベースの広告テストなどが寄せられた。多くの応募作が映像を端末内に留める、テレメトリをオフにするなど、同意とデータ取り扱いに配慮していた点が評価されている。",
+      "category": "product",
+      "tags": [
+        "presagechallenge",
+        "devchallenge",
+        "ai"
+      ]
+    },
+    {
+      "source": "qiita",
+      "title": "ベーシストがAI音楽を批判しようとしたら、思ったよりすごくて困った話",
+      "url": "https://qiita.com/Hayashi-sapeet/items/127ecec7a13f6ede3f73",
+      "summary": "バンドでベースを弾くエンジニアが、AI音楽を批判するつもりで実際に触ってみたら想像以上の出来で「返り討ちにあった」体験記。Deezerによれば2026年6月には1日の新規アップロード曲の半分以上がAI生成で、聴き比べ調査では97%が人間の曲を見分けられなかったという。筆者は生楽器のニュアンスが再現できない、核となるフレーズがないといった批判点を用意していたが、実際の生成結果を前に評価を改めていく過程を描いている。",
+      "category": "other",
+      "tags": [
+        "ai音楽生成",
+        "音楽",
+        "AI",
+        "Gemini"
+      ]
+    },
+    {
+      "source": "qiita",
+      "title": "SESから自社開発に転職したQAエンジニアが感じた、役割の変化とAI時代に活きた経験",
+      "url": "https://qiita.com/skataoka/items/2a4bdd30486255fcf083",
+      "summary": "SESで約4年QAエンジニアとして働いた後、自社開発企業に転職した筆者が、役割と品質への視点の変化を振り返る記事。SES時代は依頼されたテストを確実に実施することが中心だったが、自社開発では「何をテストするか」を考える機会が増え、リリース後の品質まで見届けられるようになったという。また、SES時代に身につけた「作業を整理して正確に伝える力」が、Claude Codeなどを活用したAI時代のQA業務にも活きていると述べている。",
+      "category": "other",
+      "tags": [
+        "QA",
+        "ソフトウェアテスト",
+        "ses",
+        "キャリア",
+        "ClaudeCode"
+      ]
+    },
+    {
+      "source": "qiita",
+      "title": "Anthropicが発表した、AIエージェント時代の認可仕様「WAG」とは？ Workload Identityと何が違うのか",
+      "url": "https://qiita.com/minorun365/items/72cfc1c3c877ecf8c911",
+      "summary": "Anthropicが発表したAIエージェント向けの認可仕様「Workload Authorization Grant（WAG）」を図解した記事。WAGはOpenAIやOktaのメンバーも共著者に加わりIETFにドラフトが提出されており、エージェントが自分の権限で動く場合の認可を対象とする。従来のAPIキーやOAuth 2LOは鍵をエージェント側に持たせる必要があり、Workload Identity連携（WIF）でその問題は軽減されるが、多数のエージェントが同じMCPサーバーを使う場合などに課題が残る。WAGがこうしたエージェント増加時の認可の課題をどう解決するかを、既存方式と比較して解説している。",
+      "category": "security",
+      "tags": [
+        "AI",
+        "認可",
+        "Anthropic",
+        "Claude",
+        "AIエージェント"
+      ]
+    },
+    {
+      "source": "qiita",
+      "title": "VSCodeのDev Containersフリーズ問題の対処法と学び",
+      "url": "https://qiita.com/Gakuto1112/items/e4ee83522b18fb5addf3",
+      "summary": "VSCodeのDev Containersで、2回目以降の起動時に高確率でウィンドウが応答しなくなる問題の原因調査と対処をまとめた新人エンジニアの記事。原因はDev Containers拡張機能側（devcontainer.json）とdocker-compose.ymlの双方が443番・80番ポートを確保しようとし、拡張機能側がポート確保失敗時のハンドリングに失敗していたことだった。対処法はどちらか一方から443/80番ポートの静的転送設定を削除することである。チーム全体で起きていた問題を切り分けていった調査の過程と学びも紹介している。",
+      "category": "devtool",
+      "tags": [
+        "VSCode",
+        "devcontainer",
+        "Docker",
+        "トラブルシューティング",
+        "新人エンジニア"
+      ]
+    },
+    {
+      "source": "qiita",
+      "title": "我々新卒エンジニアは何を伸ばせばいいのか",
+      "url": "https://qiita.com/kokokoko0825/items/c99ab8ed63ffb03e6dff",
+      "summary": "AIの台頭で新卒エンジニアが何を伸ばすべきかを考察した記事。AI支援で理解度が下がるという研究がある一方、筆者は今AIにできることはAIに任せるべきだという立場を取る。そのうえで、テックリードがプロンプトをレビューし「どの前提が抜けていたか」「どちらの選択肢を選ぶべきだったか」をフィードバックする取り組みに注目し、レビューのフェーズが移行したと感じたという。エージェントに伝える前提や判断のポイントを学ぶことこそ、新卒が成長すべき場所だと論じている。",
+      "category": "other",
+      "tags": [
+        "新卒エンジニア",
+        "AI",
+        "AI開発",
+        "ポエム",
+        "レビュー"
+      ]
+    }
+  ]
+}

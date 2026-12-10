@@ -5,7 +5,14 @@
   <link href="https://k-kudo-sori.github.io/aitrendnote/feed.xml" rel="self" />
   <link href="https://k-kudo-sori.github.io/aitrendnote/" />
   <id>https://k-kudo-sori.github.io/aitrendnote/</id>
-  <updated>2026-12-10T00:00:00+09:00</updated>
+  <updated>2026-12-11T00:00:00+09:00</updated>
+  <entry>
+    <title>2026年12月11日 のAIトレンド</title>
+    <link href="https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-11.html" />
+    <id>https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-11.html</id>
+    <updated>2026-12-11T00:00:00+09:00</updated>
+    <summary>GitLab 19.2以降の全インスタンスに、AIエージェント向けの非表示指示文（事実上のプロンプトインジェクション）が埋め込まれていると報告 / Anthropicがエージェント向け認可仕様「WAG」を発表、OpenAI・Okta共著でIETFドラフト化 / Googleが音声認識モデル「Gemini Transcribe Live 1 / Transcribe 1」を公開 / 自己投機型拡散LM「ZAYA1.5-8B-Diffusion」がSWE-bench Verified 61.1%、2.1倍高速デコード / DeepSeekが上海IPOで約2,500億ドルの評価額を目指すとロイター…</summary>
+  </entry>
   <entry>
     <title>2026年12月10日 のWeb速報</title>
     <link href="https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-10-news.html" />
@@ -208,12 +215,5 @@
     <id>https://k-kudo-sori.github.io/aitrendnote/notes/2026-11-25-news.html</id>
     <updated>2026-11-25T00:00:00+09:00</updated>
     <summary>NVIDIA取締役会がジェンスン・ファン氏を辞任から11日でCEOに再任、独立委員会による調査は継続 / AmazonがDecartの推論最適化技術とチームを取得へ（Trainium/Graviton最適化） / Google DeepMindがGemini 4エージェント＋Lean形式検証で量子アルゴリズムを最大11.8倍効率化 / OpenAIとCiscoがeBPFで稼働中Linuxを一時防御するOSS「Shirudo」を公開 / Z.aiがLoop Transformer採用の750Bモデル「GLM-5.4」を発表、OpenAIはChatGPT向けGPT-6.2 Solを展開</summary>
-  </entry>
-  <entry>
-    <title>2026年11月25日 のAIトレンド</title>
-    <link href="https://k-kudo-sori.github.io/aitrendnote/notes/2026-11-25.html" />
-    <id>https://k-kudo-sori.github.io/aitrendnote/notes/2026-11-25.html</id>
-    <updated>2026-11-25T00:00:00+09:00</updated>
-    <summary>PrismMLが5.9GBの3値量子化モデル「Ternary Bonsai 2.5 27B」を公開し、SWE-bench Verifiedで75.6を記録 / GreyNoiseがCheck Point管理サーバーを狙う侵入キャンペーン（22組織が被害）を報告 / Claude Codeの /ship スキルやpstackなど、PR作成から監視まで任せる自律開発の実践記事が続出 / Google Workspace CLI（gwscli）とWorkspace MCPが一般提供、AWSもエージェントによるアカウント作成に対応 / Gemini 4 Neon・Claude Opus 5.5・GP…</summary>
   </entry>
 </feed>
