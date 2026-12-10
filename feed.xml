@@ -7,6 +7,13 @@
   <id>https://k-kudo-sori.github.io/aitrendnote/</id>
   <updated>2026-12-11T00:00:00+09:00</updated>
   <entry>
+    <title>2026年12月11日 のWeb速報</title>
+    <link href="https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-11-news.html" />
+    <id>https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-11-news.html</id>
+    <updated>2026-12-11T00:00:00+09:00</updated>
+    <summary>Anthropic がアライメント研究ブログで「事前学習データがミスアラインメントに大きく影響し得る」とする研究を公開 / Google が Workspace 向けにタスクを任せられるサブエージェント「Gemini Minis」を発表 / OpenAI がマツダと AI エージェント Astra を用いた自動車設計の共同検証結果を公開 / Broadcom の AI 半導体売上が前年比 245% 増の 223 億ドルに到達 / AI 検索の Exa が評価額 70 億ドルで 5 億ドルを調達</summary>
+  </entry>
+  <entry>
     <title>2026年12月11日 のAIトレンド</title>
     <link href="https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-11.html" />
     <id>https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-11.html</id>
@@ -208,12 +215,5 @@
     <id>https://k-kudo-sori.github.io/aitrendnote/notes/2026-11-26.html</id>
     <updated>2026-11-26T00:00:00+09:00</updated>
     <summary>Claude Code の /ship スキル（β版）や pstack、AAE スキルなど、PR作成からマージ直前まで、あるいは最適化までをエージェントに任せる流れが広がっている / VS Code 1.147/1.148 で、エージェントへの依頼の予約や下書きの保存、専用の Dev Container やサンドボックスが追加された / Sierra と Meta が発表した Personal Agent Protocol（Poppy）v1.0 で、企業がパーソナルエージェントを見分けて受け入れる仕組みができた / Gemini 4 Neon の一般提供や GPT-6.2 Astra のコー…</summary>
-  </entry>
-  <entry>
-    <title>2026年11月25日 のWeb速報</title>
-    <link href="https://k-kudo-sori.github.io/aitrendnote/notes/2026-11-25-news.html" />
-    <id>https://k-kudo-sori.github.io/aitrendnote/notes/2026-11-25-news.html</id>
-    <updated>2026-11-25T00:00:00+09:00</updated>
-    <summary>NVIDIA取締役会がジェンスン・ファン氏を辞任から11日でCEOに再任、独立委員会による調査は継続 / AmazonがDecartの推論最適化技術とチームを取得へ（Trainium/Graviton最適化） / Google DeepMindがGemini 4エージェント＋Lean形式検証で量子アルゴリズムを最大11.8倍効率化 / OpenAIとCiscoがeBPFで稼働中Linuxを一時防御するOSS「Shirudo」を公開 / Z.aiがLoop Transformer採用の750Bモデル「GLM-5.4」を発表、OpenAIはChatGPT向けGPT-6.2 Solを展開</summary>
   </entry>
 </feed>
