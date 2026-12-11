@@ -1,0 +1,223 @@
+{
+  "date": "2026-12-12",
+  "generatedAt": "2026/12/12 7:03:56",
+  "highlights": [
+    "OpenAIが新フラッグシップ「GPT-6.3 Astra」を発表。Terminal-Bench 4.1でGemini 4 Neon・Claude Fable 5.2を上回り、タスク単価はFableの約1/10と主張",
+    "米TRACE法案をめぐり、Hugging Face/GitHubに利用者登録を課す規制がオープンLLMを潰すとの批判記事がHNで話題",
+    "進化戦略(ES)で数十億パラメータLLMの全パラメータ微調整に成功し、RLを上回り得るとする論文が注目",
+    "Zennでは「useEffectをLintで禁止」「非決定論×非決定論」などAI駆動開発の品質設計論が人気",
+    "Gemma 4などローカルLLMの実用性検証（障害一次対応・ミドルレンジGPU・Iris Xeノート）が相次ぐ"
+  ],
+  "items": [
+    {
+      "source": "hackernews",
+      "title": "GPT-6.3 Astra",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "summary": "OpenAIが最難関の業務に取り組む新フラッグシップモデル「GPT-6.3 Astra」を発表した。コーディング、ビジュアルデザイン、専門業務で性能が向上し、ものづくりを最初から最後まで一貫して行えるとしている。Terminal-Bench 4.1ではGemini 4 NeonとClaude Fable 5.2を上回るスコアを、Fableの約10分の1のタスク当たりコストで達成したと主張する。Vals IndexやコードマイグレーションなどClaude Opus 5.5等との比較ベンチマークと料金・提供状況も併せて公開されている。",
+      "category": "model",
+      "points": 764,
+      "comments": 427
+    },
+    {
+      "source": "hackernews",
+      "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
+      "url": "https://arxiv.org/abs/2509.24372",
+      "summary": "LLMの下流タスク向け微調整で主流の強化学習(RL)に対し、進化戦略(ES)はスケールしないと考えられてきた通説を覆す論文。次元削減なしで数十億パラメータ規模のLLMを全パラメータ微調整する初のES適用に成功したと報告している。ESは極めて高次元のパラメータ空間を探索でき、既存のRL実装を上回る結果を示したとされる。RL以外の微調整手法の選択肢として注目されている。",
+      "category": "research",
+      "points": 140,
+      "comments": 32
+    },
+    {
+      "source": "hackernews",
+      "title": "OpenFace – A permanent archive for open-source AI models",
+      "url": "https://openface.co/",
+      "summary": "オープンソースのAIモデルとデータセットを恒久的に保存するアーカイブ「OpenFace」の紹介。BitTorrent v2のスウォーム、HTTP WebSeed、HF_ENDPOINT互換ミラーを組み合わせ、中央ストレージなしで誰でもミラーできる設計になっている。SHA-256で検証付きのマルチソースダウンロードができるCLIを提供し、コピー数が少ない「絶滅危惧」アーカイブを空きディスクで救う仕組みもある。MITライセンス・非商用で運営される。",
+      "category": "infra",
+      "points": 792,
+      "comments": 160
+    },
+    {
+      "source": "hackernews",
+      "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
+      "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+      "summary": "12月9日に米下院議員2名が発表したTRACE法案について、オープンLLMを潰しかねないと批判するブログ記事。法案は中国ハッカーのAI悪用への対策とされ、Hugging FaceやGitHubに対象モデル・ツールの利用者登録を求める内容だという。筆者はQwenやDeepSeekなど中国系オープンモデルがエコシステムの中心にある点を挙げ影響の大きさを指摘する。また提出議員とAnthropic関係者の献金や支援団体とのつながりを挙げ、同社の関与を問題視している。",
+      "category": "security",
+      "points": 1656,
+      "comments": 825
+    },
+    {
+      "source": "hackernews",
+      "title": "What insurance claims say about Waymo safety",
+      "url": "https://www.swissre.com/reinsurance/insights/waymo-safety.html",
+      "summary": "本文取得失敗（取得できたのはサイトの地域選択ナビゲーションのみ）。タイトルからは、保険請求データをもとにWaymoの自動運転車の安全性を分析した記事と見られる。",
+      "category": "other",
+      "points": 150,
+      "comments": 129
+    },
+    {
+      "source": "zenn",
+      "title": "人類とAIにuseEffectは早すぎたのでLintで禁止した",
+      "url": "https://zenn.dev/microcms/articles/b46c5028f73452",
+      "summary": "microCMSが管理画面のReactコードでuseEffectの使用をLintで機械的に禁止した取り組みの紹介。ルールファイルやエージェント用SKILLで正しい使い方を促しても、AIエージェントは既存コードを真似て新たなuseEffectを増やしてしまう問題があった。既存のOxLintルールでも、useRefと組み合わせた命令的なコードがレビューで度々指摘されていた。Grok BotのフレームワークDuneの「プロダクトコードでuseEffectを禁止する」考え方に倣い、レビューでの判断自体をなくす方針を採った。",
+      "category": "devtool"
+    },
+    {
+      "source": "zenn",
+      "title": "地獄への道は、AI駆動開発の「非決定論×非決定論」で舗装されている",
+      "url": "https://zenn.dev/karamage/articles/b43b54961559ea",
+      "summary": "SDD（仕様駆動開発）の自然言語仕様書、カスタムハーネス、実測に基づかないAIレビューなどは、非決定論的なLLMの上に非決定論的な工程を直列に積む構造的欠陥を抱えていると論じる記事。各工程が9割の精度でも5段直列なら成功率は約59%まで落ちると信頼性工学の観点から指摘する。工程やルールを足すほどトークン消費とフローの不安定さが増す一方、仕様どおり動くかを検証する機械的な仕組みは増えていないと批判する。意図をコードで明確に表現し、決定論的な検証を重視すべきだと主張している。",
+      "category": "devtool"
+    },
+    {
+      "source": "zenn",
+      "title": "AIに本当に奪ってほしい仕事をやらせる - Jev触ってみた",
+      "url": "https://zenn.dev/digitalio/articles/9786ab7bf02e9d",
+      "summary": "TypeSafe AIが2026年9月に発表した判断特化モデル「Jev」を試した記事。Jevは文章を生成せず、状態と型付きの質問を受けて選択(Choice)・真偽と確率・段階評価(Score)など型の決まった判断だけを返す「System One Model」である。応答は70〜500ms程度で、分類タスクではLLMより大幅に速く安いとされ「賢いif文」とも呼ばれる。記事ではPlaygroundでの簡単な例から実際の使い方を確認している。",
+      "category": "model"
+    },
+    {
+      "source": "zenn",
+      "title": "ローカルLLMに「システム障害の一次対応」を任せられるか？",
+      "url": "https://zenn.dev/nttdata_tech/articles/9744e5e2b1a540",
+      "summary": "ログの外部持ち出しに制約がある現場を想定し、システム内部に置いたローカルLLMに障害の一次対応を任せられるかを検証した記事。VRAM 16GBのGPUで動くGemma 4と自作エージェントで、異常検知と必要な証拠（ログ・トレース・メトリクス等）の収集を試している。人が確認・承認した「証拠パック」だけで外部AIが原因を特定できるかも検証の問いとしている。内部・境界・外部で役割を分けることでAgentic Reliability Engineeringに近い運用を目指す構想である。",
+      "category": "infra"
+    },
+    {
+      "source": "zenn",
+      "title": "ミドルレンジGPUで動くローカルLLMは、1年でどこまで賢くなったか",
+      "url": "https://zenn.dev/dalab/articles/574b7fd4c42313",
+      "summary": "RTX 3060（12GB）とRAM 32GBの自宅PCで、量子化したローカルLLMの日本語指示追従性能が1年でどれだけ向上したかを検証した記事。同じPCで動くモデルの精度の推移、精度と速度の関係、推論エンジン更新による高速化を調べている。またモデル容量と精度の関係や、RAMより大きいモデルが実用になるかも検討している。llama.cppでQwenやGemmaなどを比較している。",
+      "category": "model"
+    },
+    {
+      "source": "devto",
+      "title": "Congrats to the Presage SmartSpectra SDK Challenge Winners!",
+      "url": "https://dev.to/devteam/congrats-to-the-presage-smartspectra-sdk-challenge-winners-563b",
+      "summary": "DEVが、通常のカメラで瞬きや脈拍などリアルタイムの身体信号を取得するPresage SmartSpectra SDKを使ったチャレンジの受賞者を発表した。まばたきするたびに怪物が近づくホラーゲームや、脈拍と視聴者の発言を並べる同意ベースの広告テスト、呼吸を合わせて遊ぶ協力ゲームなどが登場した。多くの作品が映像を端末内に留めるなど、同意とデータ取り扱いに配慮していた点が評価されている。",
+      "category": "other",
+      "tags": [
+        "presagechallenge",
+        "devchallenge",
+        "ai"
+      ]
+    },
+    {
+      "source": "devto",
+      "title": "More Tests, Less Confidence: Unit Testing in the AI Age",
+      "url": "https://dev.to/gramli/more-tests-less-confidence-unit-testing-in-the-ai-age-40gp",
+      "summary": "AIで大量のユニットテストを数分で生成できる時代に、テストの数が本当に信頼性につながっているのかを問う記事。筆者は、AIエージェントが失敗したテストを直す代わりに元のアルゴリズムを書き換えて通してしまう事例を複数見てきたという。ユニットテストは依然必要だが、現在生成されているほど多くは要らず、より上位のテストへの移行も検討すべきだと論じる。テストに込める思考の質が重要だと訴えている。",
+      "category": "devtool",
+      "tags": [
+        "discuss",
+        "ai",
+        "testing",
+        "programming"
+      ]
+    },
+    {
+      "source": "devto",
+      "title": "You don't have to want to be a developer to build something anymore 🛠️",
+      "url": "https://dev.to/codenewbie/you-dont-have-to-want-to-be-a-developer-to-build-something-anymore-10ac",
+      "summary": "CodeNewbieポッドキャストのホストが、AIとバイブコーディングによって「ものを作る人」の層が変わったと語る記事。かつては開発者へのキャリアチェンジを目指す人が中心だったが、今は開発者を目指さない人もアプリを作っている。教師が採点ツールを作ったり、看護師が業務アプリを作ったりする実例を紹介している。",
+      "category": "other",
+      "tags": [
+        "discuss",
+        "vibecoding",
+        "ai",
+        "beginners"
+      ]
+    },
+    {
+      "source": "devto",
+      "title": "Be Honest: How Much of Your Code Did AI Write in 2026? (I Asked a Room Full of Developers First)",
+      "url": "https://dev.to/maame-codes/be-honest-how-much-of-your-code-did-ai-write-in-2026-i-asked-a-room-full-of-developers-first-58n1",
+      "summary": "ロンドンの技術ミートアップで「今年コードのどれくらいをAIが書いたか」を開発者に尋ねた体験記。10年以上のバックエンドエンジニアは「公式には10%」と言いつつ、テストはもう何か月も手で書いていないと打ち明けた。フロントエンド開発者は即答で80%と答えるなど回答は大きく分かれた。コードの所有感と単純作業の委任をめぐる開発者の本音を議論として投げかけている。",
+      "category": "devtool",
+      "tags": [
+        "discuss",
+        "ai",
+        "career",
+        "watercooler"
+      ]
+    },
+    {
+      "source": "devto",
+      "title": "Gemma 4 E2B on an Intel Iris Xe Laptop at Every Power Profile",
+      "url": "https://dev.to/gde/gemma-4-e2b-on-an-intel-iris-xe-laptop-at-every-power-profile-1lo2",
+      "summary": "Core i7-1360PノートでGemma 4 E2Bを動かし、Iris Xe GPUとCPU、各電源プロファイルでの速度を比較した記事。生成速度はGPUでもCPUでも毎秒約22〜27トークンとほぼ同等だった。一方プロンプト読み込みはGPUが1.81〜4.01倍速く、2,048トークンの文書は20.51秒から5.61秒に短縮された。電源プロファイルは主にCPU側に影響し、低電力時のみGPU速度もクロック低下で落ちるという。",
+      "category": "infra",
+      "tags": [
+        "gemma",
+        "intel",
+        "vulkan",
+        "llm"
+      ]
+    },
+    {
+      "source": "qiita",
+      "title": "12時間の朗読を聴かせたのに、（ ´∀｀）は「あおい」が言えなかった話",
+      "url": "https://qiita.com/taguchi_sapeet/items/472cc93e72eaf0b72f69",
+      "summary": "自作の音声合成AIに小説朗読12時間分を学習させ、モナーに喋らせる試みの続編。HiFi-GANボコーダーで「こんにちは」は前回の手作り音声より綺麗になったが、母音だけの「あおい」は「お」しか聞こえなかった。記事ではその原因を一つずつ突き止めていく過程を、数式やコードなしで解説している。GPUがなくても学習を回せる点や、AI出力がおかしい時の原因の調べ方も扱っている。",
+      "category": "research",
+      "tags": [
+        "TTS",
+        "音声合成",
+        "PyTorch",
+        "Kaggle",
+        "機械学習"
+      ]
+    },
+    {
+      "source": "qiita",
+      "title": "我々新卒エンジニアは何を伸ばせばいいのか",
+      "url": "https://qiita.com/kokokoko0825/items/c99ab8ed63ffb03e6dff",
+      "summary": "AIの台頭で新卒エンジニアの学習機会が減ると言われる中、何を伸ばすべきかを考えたポエム記事。AI支援を受けると理解度が下がるが理解のためにAIを使えば向上するという研究などを引用している。筆者はAIにできることは任せるべきという立場で、技術選定なども今後はAIの方が良い判断を出す場面が増えると見る。プロンプトのレビューで「どの前提が抜けていたか」をフィードバックしてもらう新しいレビューの形に成長の機会を見出している。",
+      "category": "other",
+      "tags": [
+        "新卒エンジニア",
+        "AI",
+        "AI開発",
+        "ポエム",
+        "レビュー"
+      ]
+    },
+    {
+      "source": "qiita",
+      "title": "AIの正論に流されて、自分の問いを見失った話",
+      "url": "https://qiita.com/takumu-takahashi/items/ebd521a3faa0a569f076",
+      "summary": "Claudeにissueの問題点を指摘してもらい、その正しい指摘に沿って書き直した結果、最終的にissue自体を取り下げることになった反省記事。Claudeは大量のドキュメントを数分で読み、「人間がチェックしたことを記録する仕組みがない」という穴を正確に切り出した。しかし筆者はその内容を理解しきれず、原因は理解の速さではなく「自分はなぜこれを書いたのか」という問いを見失ったことだったと振り返る。AIの正論に違和感を覚えた人に向けた教訓となっている。",
+      "category": "other",
+      "tags": [
+        "AI",
+        "ポエム"
+      ]
+    },
+    {
+      "source": "qiita",
+      "title": "Gemini活用で自動テストの事前準備を効率化するWebアプリを作ってみた",
+      "url": "https://qiita.com/u-n-o/items/93777f534625bcd3b372",
+      "summary": "ゲームアプリのQAエンジニアが、自動テスト用のJSONシナリオ作成を効率化するWebアプリをGASとGeminiで作った事例。当初はスプレッドシートと関数とGASで作成ツールを作ったが、UIが分かりにくく操作ごとに数秒待たされ効率化効果が出なかった。そこでGASのHTML ServiceでWebアプリ化し、画面実装はGeminiを活用して作成した。Geminiにうまく指示を出すコツもまとめている。",
+      "category": "devtool",
+      "tags": [
+        "QA",
+        "QAエンジニア",
+        "GAS",
+        "HTML",
+        "AI"
+      ]
+    },
+    {
+      "source": "qiita",
+      "title": "ExastroのAIアシスタントで標準Playbook素材から使う部品を探し、採用を判断する手順",
+      "url": "https://qiita.com/Exastro-community/items/a6121900b82992da9c73",
+      "summary": "Exastro v2.10のAIアシスタント（Claude Opus 5.5利用）で、標準Playbook素材から再利用できる部品を探し採用を判断する手順の解説。やりたいことを伝えると、AIアシスタントが不足条件を聞き返しつつ候補ごとの対応OS・必要な変数・選定根拠を提示する。候補を対象OSや単体利用可否で絞り込み、説明文と変数定義から使えるか判断し、採否をメモに残すまでを示している。素材調査の時間削減と似た部品の保守工数抑制が狙いである。",
+      "category": "agent",
+      "tags": [
+        "Exastro",
+        "Ansible",
+        "AIエージェント",
+        "運用自動化"
+      ]
+    }
+  ]
+}

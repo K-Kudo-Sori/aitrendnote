@@ -5,7 +5,14 @@
   <link href="https://k-kudo-sori.github.io/aitrendnote/feed.xml" rel="self" />
   <link href="https://k-kudo-sori.github.io/aitrendnote/" />
   <id>https://k-kudo-sori.github.io/aitrendnote/</id>
-  <updated>2026-12-11T00:00:00+09:00</updated>
+  <updated>2026-12-12T00:00:00+09:00</updated>
+  <entry>
+    <title>2026年12月12日 のAIトレンド</title>
+    <link href="https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-12.html" />
+    <id>https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-12.html</id>
+    <updated>2026-12-12T00:00:00+09:00</updated>
+    <summary>OpenAIが新フラッグシップ「GPT-6.3 Astra」を発表。Terminal-Bench 4.1でGemini 4 Neon・Claude Fable 5.2を上回り、タスク単価はFableの約1/10と主張 / 米TRACE法案をめぐり、Hugging Face/GitHubに利用者登録を課す規制がオープンLLMを潰すとの批判記事がHNで話題 / 進化戦略(ES)で数十億パラメータLLMの全パラメータ微調整に成功し、RLを上回り得るとする論文が注目 / Zennでは「useEffectをLintで禁止」「非決定論×非決定論」などAI駆動開発の品質設計論が人気 / Gemma 4など…</summary>
+  </entry>
   <entry>
     <title>2026年12月11日 のWeb速報</title>
     <link href="https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-11-news.html" />
@@ -208,12 +215,5 @@
     <id>https://k-kudo-sori.github.io/aitrendnote/notes/2026-11-26-news.html</id>
     <updated>2026-11-26T00:00:00+09:00</updated>
     <summary>OpenAI、GPT-6系モデルが専用生物モデルなしでタンパク質設計能力を示したと発表（ミニバインダー命中率10.9%） / Anthropic、Claudeのアーティファクトを Mac/Windows のデスクトップアプリとしてインストールできる機能をベータ公開 / Anthropic、社内Claude研究モデルが VP ≠ VNP（Valiant予想）を証明したと主張する論文とLean 4証明を公開（人間の検証は未了） / Dell の第3四半期売上が前年比2倍超の549億ドル、AIサーバー受注残は1,323億ドルに / 英NCSC、9月以降AI駆動のサイバー攻撃が「顕著に増加」と警告</summary>
-  </entry>
-  <entry>
-    <title>2026年11月26日 のAIトレンド</title>
-    <link href="https://k-kudo-sori.github.io/aitrendnote/notes/2026-11-26.html" />
-    <id>https://k-kudo-sori.github.io/aitrendnote/notes/2026-11-26.html</id>
-    <updated>2026-11-26T00:00:00+09:00</updated>
-    <summary>Claude Code の /ship スキル（β版）や pstack、AAE スキルなど、PR作成からマージ直前まで、あるいは最適化までをエージェントに任せる流れが広がっている / VS Code 1.147/1.148 で、エージェントへの依頼の予約や下書きの保存、専用の Dev Container やサンドボックスが追加された / Sierra と Meta が発表した Personal Agent Protocol（Poppy）v1.0 で、企業がパーソナルエージェントを見分けて受け入れる仕組みができた / Gemini 4 Neon の一般提供や GPT-6.2 Astra のコー…</summary>
   </entry>
 </feed>
