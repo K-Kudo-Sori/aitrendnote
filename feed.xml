@@ -7,6 +7,13 @@
   <id>https://k-kudo-sori.github.io/aitrendnote/</id>
   <updated>2026-12-12T00:00:00+09:00</updated>
   <entry>
+    <title>2026年12月12日 のWeb速報</title>
+    <link href="https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-12-news.html" />
+    <id>https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-12-news.html</id>
+    <updated>2026-12-12T00:00:00+09:00</updated>
+    <summary>Anthropicが8月のリスク報告書を更新し、内部の「Model 7」を踏まえてミスアライメントのリスク評価を引き上げ、次期フロンティアモデルの事前学習を1月まで延期 / 自律型の仕事用エージェント「Claude Duet」のウェイトリストが廃止され、150か国以上で一般提供に移行（EEA・英国・スイスは対象外） / Google DeepMindがAlphaFold Kinomeを公開し、キナーゼシグナルの予測1億5,000万件超を非商用研究向けに無償提供 / MicrosoftのMAI Code 2.1がコーディング評価でGPT-6.2 Astraと同点、タスク当たりのコストは約10分…</summary>
+  </entry>
+  <entry>
     <title>2026年12月12日 のAIトレンド</title>
     <link href="https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-12.html" />
     <id>https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-12.html</id>
@@ -208,12 +215,5 @@
     <id>https://k-kudo-sori.github.io/aitrendnote/notes/2026-11-27.html</id>
     <updated>2026-11-27T00:00:00+09:00</updated>
     <summary>GoogleがWorkspaceのMCPサーバーをGA化し、2027年2月からAIエージェントはMCP経由のアクセスが義務に。GmailのMCPは送信不可 / OpenAIのAstra 6.2 / Sol 6.2は推論・出力トークンが有意に減っており、コスト削減チューニングの疑い / Claude Codeの/shipスキル解説、セキュリティのベストプラクティス、AIゲートウェイ経由での性能劣化など開発ツール周りの記事が充実 / SierraとMetaのPersonal Agent Protocol（Poppy）がv1.0に。Shopifyが全加盟店で有効化</summary>
-  </entry>
-  <entry>
-    <title>2026年11月26日 のWeb速報</title>
-    <link href="https://k-kudo-sori.github.io/aitrendnote/notes/2026-11-26-news.html" />
-    <id>https://k-kudo-sori.github.io/aitrendnote/notes/2026-11-26-news.html</id>
-    <updated>2026-11-26T00:00:00+09:00</updated>
-    <summary>OpenAI、GPT-6系モデルが専用生物モデルなしでタンパク質設計能力を示したと発表（ミニバインダー命中率10.9%） / Anthropic、Claudeのアーティファクトを Mac/Windows のデスクトップアプリとしてインストールできる機能をベータ公開 / Anthropic、社内Claude研究モデルが VP ≠ VNP（Valiant予想）を証明したと主張する論文とLean 4証明を公開（人間の検証は未了） / Dell の第3四半期売上が前年比2倍超の549億ドル、AIサーバー受注残は1,323億ドルに / 英NCSC、9月以降AI駆動のサイバー攻撃が「顕著に増加」と警告</summary>
   </entry>
 </feed>

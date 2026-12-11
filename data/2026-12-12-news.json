@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-12",
+  "generatedAt": "2026/12/12 8:03:48",
+  "highlights": [
+    "Anthropicが8月のリスク報告書を更新し、内部の「Model 7」を踏まえてミスアライメントのリスク評価を引き上げ、次期フロンティアモデルの事前学習を1月まで延期",
+    "自律型の仕事用エージェント「Claude Duet」のウェイトリストが廃止され、150か国以上で一般提供に移行（EEA・英国・スイスは対象外）",
+    "Google DeepMindがAlphaFold Kinomeを公開し、キナーゼシグナルの予測1億5,000万件超を非商用研究向けに無償提供",
+    "MicrosoftのMAI Code 2.1がコーディング評価でGPT-6.2 Astraと同点、タスク当たりのコストは約10分の1と報告",
+    "国内では日立とSakana AIがサイバーセキュリティとソブリンAIで戦略的提携"
+  ],
+  "items": [
+    {
+      "source": "websearch",
+      "title": "Anthropic、8月のリスク報告書におけるアライメントとAI研究開発のリスク評価を更新",
+      "url": "https://www.anthropic.com/news/risk-report-updates",
+      "summary": "Anthropicは12月10日、ミスアライメントによる壊滅的リスクの評価を「very low」から「low」に、AI研究開発の自動化リスクを「low」から「uncertain」に変更した。社内の特定の事故が理由ではなく、社内で最も高性能なモデル「Model 7」の能力が大きく上がったことと、モデル重みを守るセキュリティの課題を挙げている。次期フロンティアモデルの事前学習は1月まで延期し、新しいフロンティアモデルを能力研究に使う前に14日間の待機期間を設ける運用も試している。",
+      "category": "security"
+    },
+    {
+      "source": "websearch",
+      "title": "Claude Duetで仕事に新しいリズムを",
+      "url": "https://claude.com/resources/articles/claude-duet-waitlist-lifted",
+      "summary": "Anthropicは、仕事用の能動型エージェント「Claude Duet」をウェイトリストなしで提供開始した。Pro・Max・Ultra・Teamプランの利用者が150か国以上で使えるが、EEA・英国・スイスは対象外。メールやカレンダーなどの連携ツールを確認して自分からタスクに着手し、下書きを用意する。支払いや削除などリスクの高い操作の前には承認を求める。",
+      "category": "agent"
+    },
+    {
+      "source": "websearch",
+      "title": "AlphaFold Kinome：細胞内の配線を解き明かす",
+      "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+      "summary": "Google DeepMindは、AlphaFold 3を基盤とするAlphaFold Kinomeを発表し、ヒトと5種類のモデル生物について1億5,000万件超のキナーゼシグナル予測をAlphaFold Databaseで公開した。予測データは非商用の研究であれば無償で使え、EMBL-EBIがホストする。学習に酵母のデータを使っていないにもかかわらず、活性のある酵母キナーゼ109種で順位の中央値4位を記録した。",
+      "category": "research"
+    },
+    {
+      "source": "websearch",
+      "title": "SynthID Detectorの新アップデート",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+      "summary": "Googleは、SynthID Detectorがアップロードされた画像・動画・音声に含まれるC2PA Content Credentialsも確認できるようになったと発表した。SynthID透かしのパートナーには、OpenAI、NVIDIA、Kakao、Appleなどに加えてHeyGenが新たに参加した。Google Cloudは、AI生成画像を判定するVerify AI APIの一般提供も開始した。",
+      "category": "security"
+    },
+    {
+      "source": "websearch",
+      "title": "MicrosoftのLLMがコーディング性能でフロンティアレベルに 「GPT-6.2 Astra並み」でコストは約10分の1",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/11/2000003940/",
+      "summary": "AIの性能評価を手がける米Artificial Analysisによると、MicrosoftのMAI Code 2.1をGitHub Copilotと組み合わせた構成がCoding Agent Indexで53ポイントを獲得し、GPT-6.2 AstraとCodexの組み合わせと同点だった。タスク当たりのコストは約10分の1とされる。ただし、入力100万トークン当たり0.5ドルという現在の価格はプロモーション価格で、終了後の価格は公表されていない。",
+      "category": "devtool"
+    },
+    {
+      "source": "websearch",
+      "title": "Databricks、Genie for Financial Servicesを発表：銀行・保険・資本市場の中核業務向けコンテキストエンジン",
+      "url": "https://www.databricks.com/company/newsroom/press-releases/databricks-launches-genie-financial-services",
+      "summary": "Databricksは、業界別AI「Genie for Industries」の第1弾として金融サービス向けの提供を開始した。与信、財務・トレジャリー、KYC・AML、保険引受・アクチュアリー、投資リサーチの5つのコンテキストエンジンで構成され、それぞれにオントロジー、指標の定義、ベンチマーク用の質問を同梱する。回答はUnity Catalogで管理された計算に基づき、元データまで追跡できる。",
+      "category": "agent"
+    },
+    {
+      "source": "websearch",
+      "title": "日立とSakana AIがタッグ、「国産AI」産業適用へ セキュリティとソブリンAIで協業",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/11/2000003959/",
+      "summary": "日立製作所とSakana AIは、サイバーセキュリティとソブリンAIの分野で戦略的に提携した。セキュリティに特化したLLM基盤「Sakana Fugu Cyber」と日立のOTの知見を組み合わせ、脆弱性の探索から修復コードの生成・検証までをAIが担う（適用の判断は専門家が行う）。また、自社で事前学習から開発した「Sakana Sawara」などを使って産業別のAIモデルを構築し、オンプレミスでの提供も目指す。",
+      "category": "product"
+    }
+  ],
+  "slug": "2026-12-12-news"
+}
