@@ -7,6 +7,13 @@
   <id>https://k-kudo-sori.github.io/aitrendnote/</id>
   <updated>2026-12-13T00:00:00+09:00</updated>
   <entry>
+    <title>2026年12月13日 のWeb速報</title>
+    <link href="https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-13-news.html" />
+    <id>https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-13-news.html</id>
+    <updated>2026-12-13T00:00:00+09:00</updated>
+    <summary>OpenAIが新フラッグシップ「GPT-6.3 Astra」を公開。Fable 5.2を9ベンチ中7つで上回り、タスク当たりコストを大幅に低減 / CodexにGPT-6.3 Astraを長時間動かし続ける「Persistent Mode」が登場 / Anthropicが社内の未公開「Model 7」のデータに基づくリスク評価を更新し、次期モデルの事前学習を1月に延期 / Ai2が3D空間理解に強いオープンな視覚モデル「Molmo 3」を公開 / OpenAIの11月売上が目標未達と報道、GoogleはMercorとの取引を一時停止か</summary>
+  </entry>
+  <entry>
     <title>2026年12月13日 のAIトレンド</title>
     <link href="https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-13.html" />
     <id>https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-13.html</id>
@@ -208,12 +215,5 @@
     <id>https://k-kudo-sori.github.io/aitrendnote/notes/2026-11-28.html</id>
     <updated>2026-11-28T00:00:00+09:00</updated>
     <summary>OpenAIの新モデル「GPT-6.2 Astra」が1808年の匿名スケッチブックの作者を22分で自律的に特定したとの検証レポート / Claude Code関連の実践記事が多数：並列セッション用ダッシュボード、/btw・/fork・/rewindの使い分け、新スキル /ship の図解 / AIゲートウェイでのプロトコル変換が、HTTP 200のまま思考リセットやキャッシュ失効を招く落とし穴を解説 / MarkItDownでExcel設計書を渡すと取り消し線や非表示シートの情報が失われ、Claudeが誤回答する検証結果</summary>
-  </entry>
-  <entry>
-    <title>2026年11月27日 のWeb速報</title>
-    <link href="https://k-kudo-sori.github.io/aitrendnote/notes/2026-11-27-news.html" />
-    <id>https://k-kudo-sori.github.io/aitrendnote/notes/2026-11-27-news.html</id>
-    <updated>2026-11-27T00:00:00+09:00</updated>
-    <summary>Anthropic が Claude エージェントを使い Messages API を Python から Rust へ移行、リクエストあたり CPU 約70%削減 / OpenAI が ChatGPT の Chat と Work の利用枠を統合、ヘビーユーザーは上限到達が早まる可能性 / 米国の遠隔アクセス規制強化を受け、Nvidia チップ販売側がネオクラウドに中国企業への貸し出し排除を要求 / Ant Group がマルチモーダルモデル Ling-3.2-air を MIT ライセンスで公開 / FCC が SpaceX の軌道上 AI データセンター衛星群 Starmind（最大10…</summary>
   </entry>
 </feed>

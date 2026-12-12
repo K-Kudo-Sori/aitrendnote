@@ -1,0 +1,56 @@
+{
+  "date": "2026-12-13",
+  "generatedAt": "2026/12/13 8:04:21",
+  "highlights": [
+    "OpenAIが新フラッグシップ「GPT-6.3 Astra」を公開。Fable 5.2を9ベンチ中7つで上回り、タスク当たりコストを大幅に低減",
+    "CodexにGPT-6.3 Astraを長時間動かし続ける「Persistent Mode」が登場",
+    "Anthropicが社内の未公開「Model 7」のデータに基づくリスク評価を更新し、次期モデルの事前学習を1月に延期",
+    "Ai2が3D空間理解に強いオープンな視覚モデル「Molmo 3」を公開",
+    "OpenAIの11月売上が目標未達と報道、GoogleはMercorとの取引を一時停止か"
+  ],
+  "items": [
+    {
+      "source": "websearch",
+      "title": "OpenAI、効率と動画処理を改善したフラッグシップモデル GPT-6.3 を公開",
+      "url": "https://siliconangle.com/2026/12/11/openai-launches-flagship-gpt-6-3-model-with-efficiency-video-processing-improvements/",
+      "summary": "OpenAIは12月11日、新フラッグシップLLM「GPT-6.3 Astra」の提供を開始した。AnthropicのFable 5.2と9つのベンチマークで比較し7つで上回ったとし、Terminal-Bench 4.1では67.3%を1タスク約4.40ドル（Fable 5.2は65.8%・約50ドル）で達成したという。動画の音声を文字起こしを介さず直接解析できるようになり、ChatGPTではPlus/Pro/Businessの利用上限が3倍に。APIは入力100万トークンあたり8ドル、出力40ドル。",
+      "category": "model"
+    },
+    {
+      "source": "websearch",
+      "title": "OpenAI、GPT-6.3 Astra を繰り返しプロンプトなしで動かし続ける Codex の Persistent Mode を詳説",
+      "url": "https://the-decoder.com/openai-details-codexs-persistent-mode-for-keeping-gpt-6-3-astra-working-without-repeated-prompts/",
+      "summary": "GPT-6.3 Astraと同時に導入されたCodexの「Persistent Mode」は、目標に向けて長時間作業を続け、改善の余地があれば入力を待たずに反復する機能。既定ではオフで、設定やモデル選択の∞アイコン、`/persistent`・`/goal`コマンドで有効化できる。待機中の「Resting」状態ではトークンを消費しないが、タスクによってはトークン消費が大きく利用上限に早く達する可能性があるとOpenAIは注意している。",
+      "category": "devtool"
+    },
+    {
+      "source": "websearch",
+      "title": "Anthropic、社内モデル「Model 7」のデータに基づくAIリスク評価の更新を公表",
+      "url": "https://siliconangle.com/2026/12/11/anthropic-shares-ai-risk-update-based-on-data-from-internal-model-7/",
+      "summary": "Anthropicは2本のリスク報告書とAI進展予測の論文を公開し、社内で使い始めた未公開の高性能モデル「Model 7」のデータをもとに評価を更新した。壊滅的なミスアライメントのリスクを「非常に低い」から「低い」へ、AI研究開発の自動化による再帰的自己改善のリスクを「低い」から「低〜中」へ引き上げた。新モデルをAI開発の自動化に使う前に14日間待つ方針を導入し、次期モデルの事前学習は1月に延期した。",
+      "category": "security"
+    },
+    {
+      "source": "websearch",
+      "title": "Molmo 3、コンパクトな視覚モデルにオープンソースの3D空間理解をもたらす",
+      "url": "https://the-decoder.com/molmo-3-brings-open-source-3d-spatial-understanding-to-compact-vision-models/",
+      "summary": "Allen Institute for AI（Ai2）は、4Bと8Bパラメータの視覚言語モデル「Molmo 3」を、コード・重み・学習データとともに公開した。距離のメートル推定、面の向きの判定、複数視点間の点対応などの空間理解に注力し、別途のセグメンテーションモデルなしで点・輪郭・3Dバウンディングボックスを出力できる。空間に関する質問ではオープンモデル最高とする一方、物体セグメンテーションではGemini 4 ArgonやSAM 3に及ばないという。",
+      "category": "model"
+    },
+    {
+      "source": "websearch",
+      "title": "OpenAI、売上の大幅な伸び悩みに直面と報道",
+      "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+      "summary": "TechCrunchがWall Street Journalの報道として伝えたところによると、OpenAIは11月の売上目標の大半を達成できず、エンタープライズ製品の売上は目標を42%下回った。法人売上は前月比約1%増、消費者向けは6%増にとどまり、GitHubやJane Street、OpenRouterなど主要顧客の支出も大きく減ったという。不評だったGPT-6.2の投入などが要因とされ、同社は新モデルGPT-6.3 Astraでの巻き返しを狙っている。",
+      "category": "product"
+    },
+    {
+      "source": "websearch",
+      "title": "Google、データラベリング企業Mercorとの取引を一時停止か",
+      "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+      "summary": "Forbesの報道によると、Mercorの大口顧客であるGoogleが同社との作業を一時停止した（Googleはコメントを控えた）。競合Micro1が中国のAI企業による米国モデルの蒸留や学習データ購入を指摘したことを発端に、Mercorが蒸留を許していたとの告発が出ていたが、同社CEOは否定し、中国向け売上は1%未満だと説明した。MercorはThe Economistに対し中国事業を縮小していると述べている。",
+      "category": "product"
+    }
+  ],
+  "slug": "2026-12-13-news"
+}
