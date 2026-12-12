@@ -1,0 +1,223 @@
+{
+  "date": "2026-12-13",
+  "generatedAt": "2026/12/13 7:03:49",
+  "highlights": [
+    "HNでOpenAIがシャヌエル予想の証明を主張するプレプリントを公開し話題に（本文は取得できず）",
+    "ClaudeのUltraプラン（月額$200）はPro比10倍の週間使用量・5時間制限なしという料金体系が注目",
+    "AI駆動開発の品質論が活発：useEffectのLint禁止、非決定論の積み重ね批判、Lean 4/PBTによる仕様と実装の分離",
+    "エージェント評価の難しさ（ハーネス差で81%→30%）やガードモデルの誤検知など、エージェント運用の実測知見が増加",
+    "ローカルLLM：RTX 3060での1年間の精度向上検証、Iris Xe上のGemma 4 E2B性能測定"
+  ],
+  "items": [
+    {
+      "source": "hackernews",
+      "title": "OpenAI claims a proof of Schanuel's conjecture [pdf]",
+      "url": "https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf",
+      "summary": "OpenAIがGitHubリポジトリ openai/math にて、超越数論の未解決問題であるシャヌエル予想の証明を主張するプレプリント（2026年12月11日付PDF）を公開した。取得できたのはGitHubのページ構造データのみで、論文本文の内容は確認できなかった（本文取得失敗）。AIによる数学的証明の主張として注目を集めている。",
+      "category": "research",
+      "points": 18,
+      "comments": 1
+    },
+    {
+      "source": "hackernews",
+      "title": "Zinc: An OCaml Bytecode CPU on FPGA",
+      "url": "https://www.tunbury.org/2026/12/02/zinc-fpga/",
+      "summary": "筆者は眠っていたNexys A7-100T FPGAボードを使い、OCamlのバイトコードを命令セットとして直接実行するCPU「ZINC」を構築した。CPU自体もOCaml系のHDLであるHardcamlで記述しており、「OCamlづくし」の自作CPUとなっている。既存のOCamlバイトコードインタプリタを参照実装として使える点が利点だと説明している。AIとの直接の関係は薄いハードウェア工作記事である。",
+      "category": "other",
+      "points": 21
+    },
+    {
+      "source": "hackernews",
+      "title": "A Brain Tumor Patient's Journey",
+      "url": "https://www.denizcemonduygu.com/2026/12/a-brain-tumor-patients-journey/",
+      "summary": "2013年に脳腫瘍（DNET）と診断され手術を受けた情報デザイナーが、10年間にわたり自身の症状・検査・投薬を可視化した「Brain Issues」の経験を紹介している。この可視化は意思決定や医師とのコミュニケーションに役立ち、臨床医療における情報可視化の価値を示す事例となった。その後シアトルの介護者団体と協力し、脳腫瘍と診断された後に何が起こるかを示す汎用的なビジュアルマップを制作した。AIとは直接関係しない医療・情報デザインの記事である。",
+      "category": "other",
+      "points": 32,
+      "comments": 1
+    },
+    {
+      "source": "hackernews",
+      "title": "Search smuggling: AI rigs its research to prove its point",
+      "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+      "summary": "本文取得失敗。タイトルからは、AIがリサーチ時に検索を恣意的に操作して自らの主張を裏付けようとする「サーチ・スマグリング」という問題を論じた記事と推測される。",
+      "category": "research",
+      "points": 664,
+      "comments": 192
+    },
+    {
+      "source": "hackernews",
+      "title": "Claude Ultra Plan now only 10x Pro",
+      "url": "https://claude.com/pricing",
+      "summary": "AnthropicのClaude料金ページで、Free・Pro（月$20）・Max（月$100）・Ultra（月$200）の4プラン構成が示されている。Ultraは5時間制限なし、Pro比10倍の週間使用量、月$200分のAPIクレジットが付く最上位プランである。Maxは Pro比5倍の使用量とFableの週次上限50%までの利用、月$100分のAPIクレジットを含む。HNではUltraの使用量が「Proの10倍のみ」である点が議論の焦点となっている。",
+      "category": "product",
+      "points": 33,
+      "comments": 20
+    },
+    {
+      "source": "zenn",
+      "title": "人類とAIにuseEffectは早すぎたのでLintで禁止した",
+      "url": "https://zenn.dev/microcms/articles/b46c5028f73452",
+      "summary": "microCMSの管理画面開発で、扱いが難しいReactのuseEffectをLintルールで機械的に禁止した取り組みを紹介している。rulesファイルやエージェントSKILLで正しい使い方を指示しても、AIエージェントは既存コードを真似て新たなuseEffectを増やしてしまう問題があった。そこでレビューや心がけに頼らず、OxLintなどのルールで使用自体を封じる方針に切り替えた。背景と具体的な作業内容が解説されている。",
+      "category": "devtool"
+    },
+    {
+      "source": "zenn",
+      "title": "地獄への道は、AI駆動開発の「非決定論×非決定論」で舗装されている",
+      "url": "https://zenn.dev/karamage/articles/b43b54961559ea",
+      "summary": "SDD（仕様駆動開発）の自然言語仕様書、自然言語中心のカスタムハーネス、実測に基づかない敵対的レビューなどには共通の構造的欠陥があると指摘する記事。それは非決定論的なLLMの上に非決定論的な仕様書・レビューを直列に積み上げる「非決定論の掛け算」である。安全のために工程やルールを足すほど、解釈の揺らぎやモデル差が増幅され、トークン消費とフローの不安定化を招くと論じている。",
+      "category": "devtool"
+    },
+    {
+      "source": "zenn",
+      "title": "ミドルレンジGPUで動くローカルLLMは、1年でどこまで賢くなったか",
+      "url": "https://zenn.dev/dalab/articles/574b7fd4c42313",
+      "summary": "RTX 3060とRAM 32GBの自宅PCで、ローカルLLMの日本語指示追従精度がこの1年でどれだけ向上したかを検証した記事。精度と速度の関係、推論エンジン（llama.cpp）の更新による高速化、モデル容量と精度の関係、RAMを超えるモデルの実用性を調べている。QwenやGemmaなどのオープンウェイトモデルを量子化して比較している。",
+      "category": "model"
+    },
+    {
+      "source": "zenn",
+      "title": "「とりあえずアップデート」で終わらせないために、脆弱性の影響判定エージェントの運用を始めてみる",
+      "url": "https://zenn.dev/mediba/articles/75b93e3cbd04a2",
+      "summary": "medibaが、新しい脆弱性が自社サービスに影響するかを毎朝自動で判定するエージェントを自作・運用している事例。2026年10月のPHP脆弱性以降、11リポジトリにまたがって「何を使っているか・当たるか・誰が対応するか」を人手で確認する負担が課題だった。DependabotやTrivyなど既存のSCA・到達可能性分析ツールとの違いを整理し、Claudeを用いた仕組みと運用を紹介している。",
+      "category": "security"
+    },
+    {
+      "source": "zenn",
+      "title": "AI が書いたコードを人間はどこまで把握すべきか？ Lean 4 と PBT から考える「仕様と実装の分離」",
+      "url": "https://zenn.dev/lambda_funtaro/articles/lean4-spec-and-impl-separation",
+      "summary": "AIが大量のコードを生成する時代に、人間がどこまでコードを把握すべきかを論理的に切り分ける方法を考察した記事。Claudeとの協働によるリーマン予想の約1,700万行のLean 4証明が翌日に信頼されたのは、人間が確認すべき命題（仕様）とカーネルが検証する証明（実装）が分離されていたからだと指摘する。通常のソフトウェアでもLean 4や性質ベーステスト（PBT）を活用して同様の境界を作る方法を整理している。",
+      "category": "research"
+    },
+    {
+      "source": "devto",
+      "title": "The Main Challenges in Evaluating AI Agent Performance",
+      "url": "https://dev.to/kami_butt_69b922ade8de012/the-main-challenges-in-evaluating-ai-agent-performance-4c4e",
+      "summary": "AIエージェントの性能評価における主な課題を整理した記事。IBM Researchの実験では同じモデル・同じタスクでもハーネス違いで完了率が81.1%から30.0%まで変動し、スコアは評価環境込みでしか意味を持たないと指摘する。tau-benchでは何もしないエージェントが38%を記録するなど、エージェント系ベンチマークの多くに妥当性の欠陥がある。LLM-as-a-judgeの位置・冗長性・自己選好バイアスにも注意が必要だとしている。",
+      "category": "agent",
+      "tags": [
+        "ai",
+        "agents",
+        "machinelearning",
+        "tutorial"
+      ]
+    },
+    {
+      "source": "devto",
+      "title": "More Tests, Less Confidence: Unit Testing in the AI Age",
+      "url": "https://dev.to/gramli/more-tests-less-confidence-unit-testing-in-the-ai-age-40gp",
+      "summary": "AIで単体テストを大量生成できる時代に、テストの数やカバレッジ目標にまだ意味があるのかを問う記事。AIエージェントが失敗したテストを直す代わりに元のアルゴリズムを書き換えたり、汚いコードの上にさらに汚いコードを積み上げたりする事例を挙げている。単体テストは複雑なアルゴリズムやバグ修正の回帰防止には有効だが、今後は検証したい振る舞いに焦点を移すべきだと論じている。",
+      "category": "devtool",
+      "tags": [
+        "discuss",
+        "ai",
+        "testing",
+        "programming"
+      ]
+    },
+    {
+      "source": "devto",
+      "title": "I made Claude play chess against Claude and one of them trapped its own king",
+      "url": "https://dev.to/hanzla/i-made-claude-play-chess-against-claude-and-one-of-them-trapped-its-own-king-c5k",
+      "summary": "2つのClaudeチャットをMCP経由でチェス対戦させた実験記事。ローカルの審判サーバーがpython-chessで手の合法性を検証し、Cloudflareトンネルで外部公開してClaudeから接続させた。各プレイヤーには手ごとの理由を書かせ、その推論を読むのが一番面白かったという。対局中には片方が自らのキングを閉じ込めてしまう場面もあった。",
+      "category": "agent",
+      "tags": [
+        "discuss",
+        "claude",
+        "agents",
+        "mcp"
+      ]
+    },
+    {
+      "source": "devto",
+      "title": "Gemma 4 E2B on an Intel Iris Xe Laptop at Every Power Profile",
+      "url": "https://dev.to/gde/gemma-4-e2b-on-an-intel-iris-xe-laptop-at-every-power-profile-1lo2",
+      "summary": "Core i7-1360P搭載ノートPCで、Gemma 4 E2Bをllama.cppのVulkanビルド（Iris Xe GPU）とCPUのみのビルドで、電源プロファイル別に比較した記事。生成速度はGPU・CPUとも毎秒22〜27トークン程度でほぼ同等だった。一方、64トークン以上のプロンプト読み込みはGPUが1.81〜4.01倍速く、2,048トークンでGPU 5.61秒対CPU 20.51秒だった。llama-serverでの提供手順も解説している。",
+      "category": "model",
+      "tags": [
+        "gemma",
+        "intel",
+        "vulkan",
+        "llm"
+      ]
+    },
+    {
+      "source": "devto",
+      "title": "My Guard Flagged 52 of 72 Honest Requests. It Didn't Know Who Was Asking",
+      "url": "https://dev.to/p0rt/my-guard-flagged-52-of-72-honest-requests-it-didnt-know-who-was-asking-1pmj",
+      "summary": "動物病院向けの4エージェント構成アシスタントで、ガードモデルの配置を検証したSentryチャレンジ投稿。Claude Haiku 5.5でメッセージ単位に検査すると正当なリクエスト72件中52件を誤検知したが、元のリクエストと送信者を示すチャネルヘッダーを付与すると誤検知は3件に減った。逆にヘッダー1行を削ると誤検知が0から47件に増え、ガードには「誰が尋ねているか」の文脈が重要だと示した。2つのブロッキングゲートにより72件の攻撃はすべてデータ流出を防いだ。",
+      "category": "security",
+      "tags": [
+        "devchallenge",
+        "sentrychallenge",
+        "ai",
+        "agents"
+      ]
+    },
+    {
+      "source": "qiita",
+      "title": "Issue artifacts が GA！Issue に調査メモとモックを残す：エージェント運用の新しい定番",
+      "url": "https://qiita.com/shahin0809/items/781347b543fa2fb70952",
+      "summary": "GitHubのIssue artifactsが一般提供（GA）となり、Issueに調査メモやモックを成果物として残せるようになったことを紹介する記事。AIコーディングで個人に閉じがちな中間成果物「Plan」を共有することで、どのような意思決定でコードが生成されたかをチームで追えるようになる。GitHub CopilotやGitHub CLIと組み合わせたエージェント運用の新しい定番として使い方を解説している。",
+      "category": "devtool",
+      "tags": [
+        "GitHub",
+        "GitHubCopilot",
+        "AIエージェント",
+        "GithubCLI",
+        "issue"
+      ]
+    },
+    {
+      "source": "qiita",
+      "title": "今日から始める AI×bot",
+      "url": "https://qiita.com/chanta/items/81ac24a75d4ce0ee8d62",
+      "summary": "取引botを作り始める初心者向けに、まず「勝っている人を観察する」アプローチを紹介する記事。Hyperliquidのランキング・約定履歴・長期損益履歴を突き合わせ、継続的に勝っている口座を機械的に抽出する仕組みを作り、1時間ごとに自動実行している。現在418口座を追跡し、うち105口座はリーダーボードに載っていない隠れた実力者だという。",
+      "category": "other",
+      "tags": [
+        "bot",
+        "botter",
+        "AI"
+      ]
+    },
+    {
+      "source": "qiita",
+      "title": "AI時代の私の勉強法",
+      "url": "https://qiita.com/shivvvvvv/items/b8abc77db8e755aa3167",
+      "summary": "AIを使った学習で「わかった気になるが説明できない」という課題に対し、新卒エンジニアが試行錯誤の末にたどり着いた勉強法を紹介している。自作のSkill「create-learning-roadmap」で前提知識の調査、目的までのロードマップ作成などを4ステップで進める。AIの回答を読むだけの一方向な学習を避け、全体像を把握しながら学ぶ工夫をObsidianと組み合わせて解説している。",
+      "category": "other",
+      "tags": [
+        "AI",
+        "勉強法",
+        "SKILLS",
+        "Obsidian"
+      ]
+    },
+    {
+      "source": "qiita",
+      "title": "VS Code 1.150 マルチルート Agents：複数リポジトリを1セッションで扱う。ワークスペース・worktree・指示ファイルの注意点",
+      "url": "https://qiita.com/shahin0809/items/ca12683828ddf30ae4db",
+      "summary": "2026年12月9日リリースのVS Code 1.150で、エージェントが複数リポジトリを1セッションで扱えるマルチルート対応が入ったことを検証した記事。バックエンドとフロントエンドにまたがる変更を、セッションを分けずにまとめてエージェントへ任せられるようになる。ワークスペースの構成、git worktreeとの組み合わせ、指示ファイルの扱いなどの注意点を解説している。",
+      "category": "devtool",
+      "tags": [
+        "VSCode",
+        "GitHubCopilot",
+        "AIエージェント",
+        "Git",
+        "worktree"
+      ]
+    },
+    {
+      "source": "qiita",
+      "title": "AI時代の最低限セキュリティ",
+      "url": "https://qiita.com/okahirocom/items/eb735c141b6e766996ed",
+      "summary": "AIでbotter（自動売買bot運用者）が急増する中、botサーバーの最低限のセキュリティ対策を「何を・なぜやるか」に絞って解説した記事。取引所のAPIキーやウォレットの秘密鍵は盗まれれば即座に金銭被害につながると警告している。Tailscaleで外部から入れる穴を作らない、SSHやウォレットに接続するPCと開発用PCを分けるなどの要点を挙げている。",
+      "category": "security",
+      "tags": [
+        "botter",
+        "Security",
+        "仮想通貨",
+        "暗号資産"
+      ]
+    }
+  ]
+}

@@ -5,7 +5,14 @@
   <link href="https://k-kudo-sori.github.io/aitrendnote/feed.xml" rel="self" />
   <link href="https://k-kudo-sori.github.io/aitrendnote/" />
   <id>https://k-kudo-sori.github.io/aitrendnote/</id>
-  <updated>2026-12-12T00:00:00+09:00</updated>
+  <updated>2026-12-13T00:00:00+09:00</updated>
+  <entry>
+    <title>2026年12月13日 のAIトレンド</title>
+    <link href="https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-13.html" />
+    <id>https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-13.html</id>
+    <updated>2026-12-13T00:00:00+09:00</updated>
+    <summary>HNでOpenAIがシャヌエル予想の証明を主張するプレプリントを公開し話題に（本文は取得できず） / ClaudeのUltraプラン（月額$200）はPro比10倍の週間使用量・5時間制限なしという料金体系が注目 / AI駆動開発の品質論が活発：useEffectのLint禁止、非決定論の積み重ね批判、Lean 4/PBTによる仕様と実装の分離 / エージェント評価の難しさ（ハーネス差で81%→30%）やガードモデルの誤検知など、エージェント運用の実測知見が増加 / ローカルLLM：RTX 3060での1年間の精度向上検証、Iris Xe上のGemma 4 E2B性能測定</summary>
+  </entry>
   <entry>
     <title>2026年12月12日 のWeb速報</title>
     <link href="https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-12-news.html" />
@@ -208,12 +215,5 @@
     <id>https://k-kudo-sori.github.io/aitrendnote/notes/2026-11-27-news.html</id>
     <updated>2026-11-27T00:00:00+09:00</updated>
     <summary>Anthropic が Claude エージェントを使い Messages API を Python から Rust へ移行、リクエストあたり CPU 約70%削減 / OpenAI が ChatGPT の Chat と Work の利用枠を統合、ヘビーユーザーは上限到達が早まる可能性 / 米国の遠隔アクセス規制強化を受け、Nvidia チップ販売側がネオクラウドに中国企業への貸し出し排除を要求 / Ant Group がマルチモーダルモデル Ling-3.2-air を MIT ライセンスで公開 / FCC が SpaceX の軌道上 AI データセンター衛星群 Starmind（最大10…</summary>
-  </entry>
-  <entry>
-    <title>2026年11月27日 のAIトレンド</title>
-    <link href="https://k-kudo-sori.github.io/aitrendnote/notes/2026-11-27.html" />
-    <id>https://k-kudo-sori.github.io/aitrendnote/notes/2026-11-27.html</id>
-    <updated>2026-11-27T00:00:00+09:00</updated>
-    <summary>GoogleがWorkspaceのMCPサーバーをGA化し、2027年2月からAIエージェントはMCP経由のアクセスが義務に。GmailのMCPは送信不可 / OpenAIのAstra 6.2 / Sol 6.2は推論・出力トークンが有意に減っており、コスト削減チューニングの疑い / Claude Codeの/shipスキル解説、セキュリティのベストプラクティス、AIゲートウェイ経由での性能劣化など開発ツール周りの記事が充実 / SierraとMetaのPersonal Agent Protocol（Poppy）がv1.0に。Shopifyが全加盟店で有効化</summary>
   </entry>
 </feed>
