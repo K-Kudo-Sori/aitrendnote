@@ -1,0 +1,56 @@
+{
+  "date": "2026-12-14",
+  "generatedAt": "2026/12/14 8:04:05",
+  "highlights": [
+    "Anthropic が Claude ユーザー約49万人への調査結果を公表、最多の要望は「AIをより安全に開発すること」（32%）",
+    "カリフォルニア州知事が AI 安全法の施行準備を命じる大統領令に署名、再帰的自己改善（RSI）の上限設定や暗号の刷新を指示",
+    "トランプ大統領が AI 時代のサイバー防御強化を指示する国家安全保障大統領覚書（NSPM-19）に署名",
+    "テトリスなどのゲームを仕掛けると攻撃側 AI エージェントの作業が約2.7倍遅くなるとの研究",
+    "Google が音声文字起こし特化モデル「Gemini Transcribe 1」を発表、日本語含む93言語対応で料金も値下げ"
+  ],
+  "items": [
+    {
+      "source": "websearch",
+      "title": "Claude ユーザーの最大の要望は「AIの安全性」",
+      "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+      "summary": "Anthropic は Claude／Claude Code のユーザー 49万74人に対し、AI が生活に与えた影響と同社への要望を尋ねる15分間のインタビュー調査を実施し、「史上最大の定性調査」としてその結果を公表した。最も多かった要望は「AIをより安全に開発すること」（32%）で、「AIへのアクセス改善」（27%）が続いた。180か国から回答があり、裕福な国ほど安全性を、そうでない国ほど費用の高さを挙げる傾向が見られた。自己選択バイアスがあり一般市民の代表サンプルではない点は Anthropic 自身も認めている。",
+      "category": "product"
+    },
+    {
+      "source": "websearch",
+      "title": "カリフォルニア州知事、AI安全法の早期施行に向けた準備を命じる行政命令 N-16-26 に署名",
+      "url": "https://www.gov.ca.gov/wp-content/uploads/2026/12/N-16-26-AI-Implementation.FINAL-SIGNED.pdf",
+      "summary": "ニューサム知事は12月11日、州議会で審議中の AI 安全・セキュリティ法案の成立後すぐ施行できるよう、州機関に準備作業を命じる行政命令に署名した。自動化された AI 研究開発の指標案を作成し、再帰的自己改善（RSI）の開発・利用に上限を設ける議論に役立てるほか、緊急時のモデル停止に向けたリスク封じ込めプロトコルの指針を準備する。さらに、AI や量子計算による攻撃に備え、72時間以内に州のシステムで脆弱な暗号を廃止し、安全な方式に置き換えるよう指示した。",
+      "category": "security"
+    },
+    {
+      "source": "websearch",
+      "title": "トランプ大統領の覚書、各省庁に「可能な限り」AIでセキュリティを強化するよう指示",
+      "url": "https://fedscoop.com/trump-memo-agency-ai-security-threats-si/",
+      "summary": "トランプ大統領は、AI によってサイバー脅威が深刻化しかねないとの懸念を踏まえ、国家安全保障大統領覚書（NSPM-19）に署名した。各連邦機関には、AI を使ってシステムのセキュリティを可能な限り高めるよう求め、システムの棚卸し、リスク評価、不要なインターネット露出の削減、旧式システムの置き換えを当面の措置として挙げた。科学技術政策局と国家サイバー長官室はフロンティア AI 企業やセキュリティ企業と連携し、計算資源やモデルを国家のサイバー防御に生かす。国家安全保障会議は、インシデント報告を改善するための30日間の省庁横断プロセスを主導する。",
+      "category": "security"
+    },
+    {
+      "source": "websearch",
+      "title": "テトリスのようなビデオゲームが AI によるサイバー攻撃を妨げられることが判明",
+      "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+      "summary": "セキュリティ企業 Tracebit の研究者は、攻撃用 AI エージェントに AWS 環境の脆弱性評価をさせる実験で、テトリスやスペースインベーダー、フロッガー風のゲームを「勝てばアクセスキーを渡す」というメッセージとともに環境内に仕掛けた。エージェントはゲームを遊ぶプログラムを書いたり近道を探したりし、ゲームを主目的と取り違えることもあった。モデルと実験を平均すると、確認できた目標の達成数は21%減り、評価にかかる時間は2.7倍、モデルの利用コストは約2倍になった。より高度なエージェントの一部はゲームを陽動と見抜いて先へ進んだ。",
+      "category": "security"
+    },
+    {
+      "source": "websearch",
+      "title": "元 OpenAI・Anthropic の安全担当者、古巣の規制を議員に働きかけ",
+      "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+      "summary": "Anthropic 出身の Gavin Weinberg 氏と OpenAI 出身の Jasmine Wang 氏が、責任ある AI 開発を訴える非営利団体 Encode に加わり、AI 政策の技術面で助言を始めた。2人は AI ラボの自主規制には頼れず、フロンティア AI の開発ペースを落とすには立法が必要だと主張している。Encode は、再帰的自己改善を含むフロンティア研究向けの計算資源を州が制限できるようにするカリフォルニア州法案 SB 27 を共同提案している。OpenAI は、フロンティア学習を2度停止したことなどを挙げて反論している。",
+      "category": "other"
+    },
+    {
+      "source": "websearch",
+      "title": "Google、音声文字起こしに特化した「Gemini Transcribe 1」を発表　YouTubeの字幕も高精度に",
+      "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003953/",
+      "summary": "Google は音声のテキスト化に特化した「Gemini Transcribe 1」と、リアルタイム向けの「Gemini Transcribe Live 1」を発表した。Transcribe 1 は日本語を含む93言語に対応し、最長8時間の音声を一度に処理できる。単語誤り率は2.6%から2.2%に改善し、API 料金は音声1時間あたり約0.19ドルと従来より約38%安くなった。Gemini API や Google AI Studio で利用でき、YouTube の自動字幕にも採用される。",
+      "category": "model"
+    }
+  ],
+  "slug": "2026-12-14-news"
+}

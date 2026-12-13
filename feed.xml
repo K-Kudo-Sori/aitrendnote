@@ -7,6 +7,13 @@
   <id>https://k-kudo-sori.github.io/aitrendnote/</id>
   <updated>2026-12-14T00:00:00+09:00</updated>
   <entry>
+    <title>2026年12月14日 のWeb速報</title>
+    <link href="https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-14-news.html" />
+    <id>https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-14-news.html</id>
+    <updated>2026-12-14T00:00:00+09:00</updated>
+    <summary>Anthropic が Claude ユーザー約49万人への調査結果を公表、最多の要望は「AIをより安全に開発すること」（32%） / カリフォルニア州知事が AI 安全法の施行準備を命じる大統領令に署名、再帰的自己改善（RSI）の上限設定や暗号の刷新を指示 / トランプ大統領が AI 時代のサイバー防御強化を指示する国家安全保障大統領覚書（NSPM-19）に署名 / テトリスなどのゲームを仕掛けると攻撃側 AI エージェントの作業が約2.7倍遅くなるとの研究 / Google が音声文字起こし特化モデル「Gemini Transcribe 1」を発表、日本語含む93言語対応で料金も値下げ</summary>
+  </entry>
+  <entry>
     <title>2026年12月14日 のAIトレンド</title>
     <link href="https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-14.html" />
     <id>https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-14.html</id>
@@ -208,12 +215,5 @@
     <id>https://k-kudo-sori.github.io/aitrendnote/notes/2026-11-29.html</id>
     <updated>2026-11-29T00:00:00+09:00</updated>
     <summary>Hugging Face 上の GGUF モデルにマルウェアを仕込む攻撃が見つかり、2400件超のダウンロード被害 / タスクの説明の仕方を変えると Claude Code のターン数・実行時間が増えるという予備研究 / AI ゲートウェイでプロバイダー間の変換を挟むと、思考の引き継ぎやキャッシュが黙って失われる問題 / Claude Code の /btw・/fork・/rewind の使い分けや、複数セッションを管理するダッシュボードなど実践ノウハウが充実</summary>
-  </entry>
-  <entry>
-    <title>2026年11月28日 のWeb速報</title>
-    <link href="https://k-kudo-sori.github.io/aitrendnote/notes/2026-11-28-news.html" />
-    <id>https://k-kudo-sori.github.io/aitrendnote/notes/2026-11-28-news.html</id>
-    <updated>2026-11-28T00:00:00+09:00</updated>
-    <summary>Tencent が疎アテンション LLM 向け推測デコーダー DFly2 を公開、最大約4.6倍のデコード高速化 / Sber が 708B パラメータのオープンウェイト MoE「GigaChat 4」を MIT ライセンスで公開 / Google Research のマルチエージェント「Cogentic」が人手を介さず数学論文6本を生成（未査読） / スイス政府が AI エージェントを使ったサイバー攻撃5件を確認、SAP も開発基盤への攻撃を認める / OpenAI が Apple を逆提訴、営業秘密の窃取とサプライヤーへの圧力を主張</summary>
   </entry>
 </feed>
