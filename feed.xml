@@ -5,7 +5,14 @@
   <link href="https://k-kudo-sori.github.io/aitrendnote/feed.xml" rel="self" />
   <link href="https://k-kudo-sori.github.io/aitrendnote/" />
   <id>https://k-kudo-sori.github.io/aitrendnote/</id>
-  <updated>2026-12-13T00:00:00+09:00</updated>
+  <updated>2026-12-14T00:00:00+09:00</updated>
+  <entry>
+    <title>2026年12月14日 のAIトレンド</title>
+    <link href="https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-14.html" />
+    <id>https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-14.html</id>
+    <updated>2026-12-14T00:00:00+09:00</updated>
+    <summary>AI エージェントが 303 機種のモニタファームウェアから HDCP 2.x 秘密鍵 12 本を抽出し、HDMI のコピー保護を突破 / LLM の出力トークン量は 2026 年に「公開 Web 全体相当を 15 日ごと」に生成する規模に達したとする推計 / Anthropic・OpenAI による暗号の弱点発見を受け、TLS のハイブリッド鍵交換・P-256 CA 対策を促す解説サイト / AI 駆動開発の『非決定論×非決定論』や useEffect の Lint 禁止など、機械的検証で AI の揺らぎを抑える論考が国内で相次ぐ / Lean 4 や PBT で『人間が把握すべき仕様』と…</summary>
+  </entry>
   <entry>
     <title>2026年12月13日 のWeb速報</title>
     <link href="https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-13-news.html" />
@@ -208,12 +215,5 @@
     <id>https://k-kudo-sori.github.io/aitrendnote/notes/2026-11-28-news.html</id>
     <updated>2026-11-28T00:00:00+09:00</updated>
     <summary>Tencent が疎アテンション LLM 向け推測デコーダー DFly2 を公開、最大約4.6倍のデコード高速化 / Sber が 708B パラメータのオープンウェイト MoE「GigaChat 4」を MIT ライセンスで公開 / Google Research のマルチエージェント「Cogentic」が人手を介さず数学論文6本を生成（未査読） / スイス政府が AI エージェントを使ったサイバー攻撃5件を確認、SAP も開発基盤への攻撃を認める / OpenAI が Apple を逆提訴、営業秘密の窃取とサプライヤーへの圧力を主張</summary>
-  </entry>
-  <entry>
-    <title>2026年11月28日 のAIトレンド</title>
-    <link href="https://k-kudo-sori.github.io/aitrendnote/notes/2026-11-28.html" />
-    <id>https://k-kudo-sori.github.io/aitrendnote/notes/2026-11-28.html</id>
-    <updated>2026-11-28T00:00:00+09:00</updated>
-    <summary>OpenAIの新モデル「GPT-6.2 Astra」が1808年の匿名スケッチブックの作者を22分で自律的に特定したとの検証レポート / Claude Code関連の実践記事が多数：並列セッション用ダッシュボード、/btw・/fork・/rewindの使い分け、新スキル /ship の図解 / AIゲートウェイでのプロトコル変換が、HTTP 200のまま思考リセットやキャッシュ失効を招く落とし穴を解説 / MarkItDownでExcel設計書を渡すと取り消し線や非表示シートの情報が失われ、Claudeが誤回答する検証結果</summary>
   </entry>
 </feed>

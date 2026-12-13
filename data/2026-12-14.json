@@ -1,0 +1,224 @@
+{
+  "date": "2026-12-14",
+  "generatedAt": "2026/12/14 7:04:04",
+  "highlights": [
+    "AI エージェントが 303 機種のモニタファームウェアから HDCP 2.x 秘密鍵 12 本を抽出し、HDMI のコピー保護を突破",
+    "LLM の出力トークン量は 2026 年に「公開 Web 全体相当を 15 日ごと」に生成する規模に達したとする推計",
+    "Anthropic・OpenAI による暗号の弱点発見を受け、TLS のハイブリッド鍵交換・P-256 CA 対策を促す解説サイト",
+    "AI 駆動開発の『非決定論×非決定論』や useEffect の Lint 禁止など、機械的検証で AI の揺らぎを抑える論考が国内で相次ぐ",
+    "Lean 4 や PBT で『人間が把握すべき仕様』と『機械検証する実装』を分離する考え方に注目"
+  ],
+  "items": [
+    {
+      "source": "hackernews",
+      "title": "AI is writing the equivalent of the public internet every 15 days",
+      "url": "https://www.sid.ai/research/llm-output-vs-human-text",
+      "summary": "SID Research の論文で、2026 年 12 月時点で LLM が生成した出力トークン量は、公開 Web・メール・私的文書など人間が書いたデジタルテキスト総量の約 1.7 倍に達すると推計しています。2026 年には、検索エンジンでインデックスされた公開 Web 相当の出力トークンを 15 日ごとに生成している計算です。「AI コンテンツが人間のコンテンツを大きく上回る」という出典不明の主張を検証するため、LLM 出力トークン・公開 Web・私的デジタルテキストを定義して見積もり、感度分析と影響を議論しています。",
+      "category": "research",
+      "points": 230,
+      "comments": 183
+    },
+    {
+      "source": "hackernews",
+      "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+      "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
+      "summary": "Vector 35 の研究者 Xusheng Li 氏が AI エージェントを使い、303 機種・814 個の公開モニタファームウェアを解析して HDCP 2.x の秘密鍵 12 本を回収しました。エージェントは中古スマートフォンを約 5.5 時間で root 化して共有秘密 LC128 を取得し、24 時間以上かけて FPGA ボード上に HDCP 2.x レシーバーを実装しました。鍵はすべて検証に通り、Netflix を含む保護された 4K HDMI ストリームの復号に成功しています。鍵を失効させると最大 303 機種の市販モニタで 4K 再生が壊れかねないため、ライセンス団体 DCP は難しい判断を迫られています。",
+      "category": "security",
+      "points": 223,
+      "comments": 53
+    },
+    {
+      "source": "hackernews",
+      "title": "Bild AI (YC W25) Is a Founding Product Engineer",
+      "url": "https://jobs.ashbyhq.com/bild-ai/f147abf8-7548-46e4-bf0f-5873fdf16036",
+      "summary": "YC W25 採択のスタートアップ Bild AI が、サンフランシスコ勤務（オンサイト・正社員）の Founding Product Engineer を募集する求人です。同社は建設業界の図面読解・コスト見積もり・建築許可申請という煩雑な業務を、最新の CV（コンピュータビジョン）と AI 手法で解決することを目指しています。取得できた本文の大半は求人ページのアプリデータで、待遇などの詳細は確認できませんでした。",
+      "category": "product",
+      "comments": 1
+    },
+    {
+      "source": "hackernews",
+      "title": "TldrTLS: TLS in Plain English",
+      "url": "https://tldrtls.com/",
+      "summary": "TLS の設定を緊急度別に平易な英語で解説するサイトです。2026 年 12 月の更新では、Anthropic と OpenAI がそれぞれ別に、インターネットで使われる暗号の数学的な弱点を見つけたと報告したこと（対象アルゴリズムは非公開）や、両社が耐量子暗号への移行を 2027 年前半に前倒ししたことを伝えています。Chrome は 2027 年 3 月 15 日以降、P-256 の CA 鍵に依存する証明書チェーンに警告を出す予定のため、ハイブリッド鍵交換の有効化や証明書チェーンの確認を勧めています。ほかに eMudhra の CA 不信任や HSTS についても取り上げています。",
+      "category": "security",
+      "points": 8,
+      "comments": 3
+    },
+    {
+      "source": "hackernews",
+      "title": "OpenDNS Service Unavailable to Users in Belgium",
+      "url": "https://community.cisco.com/t5/security-knowledge-base/opendns-service-unavailable-to-users-in-belgium/ta-p/5590519",
+      "summary": "本文取得失敗（取得できたのはページのスタイル定義のみで、記事本文は読み取れませんでした）。タイトルからは、OpenDNS のサービスがベルギーのユーザーに提供されなくなったことを伝える Cisco コミュニティの告知とみられます。",
+      "category": "other",
+      "points": 5
+    },
+    {
+      "source": "zenn",
+      "title": "地獄への道は、AI駆動開発の「非決定論×非決定論」で舗装されている",
+      "url": "https://zenn.dev/karamage/articles/b43b54961559ea",
+      "summary": "SDD（仕様駆動開発）の自然言語仕様書、カスタムハーネス、AI による敵対的レビュー、人間による全行レビューは、非決定論的な LLM の上に非決定論的な工程を直列に積み上げる『非決定論の掛け算』だと指摘する記事です。各工程の精度が 9 割でも、5 工程を直列につなげば成功率は約 59% まで落ちると試算しています。プロンプトやエージェントを足し続けた結果、新モデルへ移行できなくなった事例も紹介しています。そのうえで、仕様どおりに動くかを機械的に検証する仕組みを増やすべきだと主張しています。",
+      "category": "devtool"
+    },
+    {
+      "source": "zenn",
+      "title": "人類とAIにuseEffectは早すぎたのでLintで禁止した",
+      "url": "https://zenn.dev/microcms/articles/b46c5028f73452",
+      "summary": "microCMS が管理画面の React コードで、useEffect の直接 import を Lint で禁止し、用途を絞った自前の抽象化フックの中でだけ使えるようにした取り組みです。ルールファイルや SKILL で正しい使い方を指示しても、AI エージェントが既存コードを真似て誤った useEffect を増やす問題がありました。Grok のフレームワーク Dune の事例から、レビューで妥当性を判断するのではなく機械的に禁止する方針を採ったといいます。既存の 47 箇所を用途別に分類し、共通フック・共通コンポーネントへ置き換えていった過程を紹介しています。",
+      "category": "devtool"
+    },
+    {
+      "source": "zenn",
+      "title": "#Zennfes Autumn 2026 で登壇しました (Lean 入門 + local LLM)",
+      "url": "https://zenn.dev/microsoft/articles/261212-lean-at-zennfess",
+      "summary": "ちょまど氏が Zennfes Autumn 2026 で行った登壇の内容をまとめたレポートです。数学が苦手だった文系の筆者が AI のおかげで数学に夢中になった経緯や、AI が Lean で難問を証明した最近のニュース（Claude と共同で証明したと主張されたリーマン予想など）を紹介しています。高校数学を題材にした Lean 入門や、Lean を学べるブラウザゲームのデモに加え、128GB メモリ搭載の PC でローカル LLM を動かすデモも行いました。",
+      "category": "other"
+    },
+    {
+      "source": "zenn",
+      "title": "LLMとVLAの推論を解剖する ― Token生成からAction生成へ",
+      "url": "https://zenn.dev/nttdata_tech/articles/2bb03e9ae0b0c6",
+      "summary": "テキストを生成する LLM と、ロボットの動作指令を生成する VLA（Vision-Language-Action）モデルの推論の違いを、Qwen2.5 と SmolVLA を自宅 PC で動かして比べた技術検証です。自己回帰型 LLM の Prefill/Decode と、Flow Matching で連続値の動作系列を作る VLA の構造の違いを整理しています。Flow Matching の反復回数を 10 回から 1 回に減らすと、Action Chunk の平均生成時間は 824.55ms から 209.06ms へ約 74.6% 短くなり、各条件 1 回ずつの試行ではすべてタスクに成功しました。",
+      "category": "research"
+    },
+    {
+      "source": "zenn",
+      "title": "AI が書いたコードを人間はどこまで把握すべきか？ Lean 4 と PBT から考える仕様と実装を揃える工夫",
+      "url": "https://zenn.dev/lambda_funtaro/articles/lean4-spec-and-impl-separation",
+      "summary": "AI が大量のコードを生成する時代に、人間が把握すべき範囲を論理的に切り分ける方法を考察した記事です。リーマン予想の約 1,700 万行の Lean 4 証明が短期間で正しいと確信されたのは、人間が読む数行の命題（仕様）と、カーネルが機械検証する膨大な実装が分離されていたからだと説明しています。一般的な言語では実装が定義を兼ねてしまうため、AI に例示テストを書かせても思い込みを共有するだけだと指摘しています。Lean 4 の依存型やプロパティベーステスト（PBT）で仕様と実装を揃える工夫を紹介しています。",
+      "category": "devtool"
+    },
+    {
+      "source": "devto",
+      "title": "The Keynote Had Me at Hello",
+      "url": "https://dev.to/earlgreyhot1701d/the-keynote-had-me-at-hello-enk",
+      "summary": "DevFest LA 2026 で Google Cloud の Richard Seroter 氏が行った基調講演の参加レポートです。講演では「エージェントがソフトウェアの作り方と使われ方を変えることに備えているか」という問いが、10 通りの形で投げかけられました。エージェント中心のコーディングツール Google Antigravity で /swarm を実行し、コーディネーターのもとで複数のワーカーエージェントが並行してアプリを作る様子を、蜂の巣のように可視化したデモが紹介されています。筆者は、そこから自分の開発に持ち帰る ToDo をまとめています。",
+      "category": "agent",
+      "tags": [
+        "discuss",
+        "ai",
+        "google",
+        "agents"
+      ]
+    },
+    {
+      "source": "devto",
+      "title": "Are We There Yet? A Pizza Tracker for My Builds.",
+      "url": "https://dev.to/necoz/are-we-there-yet-a-pizza-tracker-for-my-builds-3fpj",
+      "summary": "プロジェクトが持つ Markdown のチェックリストを読み取り、進捗をピザ配達トラッカーのように表示する Windows デスクトップアプリ「Avanti Clew」を、1 日で作った体験記です。Claude（Fable 5.2）がプロンプト作成とレビュー、ChatGPT が計画、Codex がコーディングを担当し、最初の計画は 21 分でできました。使えるものになったのは完成後に実際に使い、素朴な疑問を投げかけて改善を重ねたおかげだったと振り返っています。",
+      "category": "devtool",
+      "tags": [
+        "claude",
+        "openai",
+        "buildinpublic",
+        "vibecoding"
+      ]
+    },
+    {
+      "source": "devto",
+      "title": "Our Product Hunt Demo Took Blender, Claude, Four Laptops and a Farm of Strangers",
+      "url": "https://dev.to/lovestaco/our-product-hunt-demo-took-blender-claude-four-laptops-and-a-farm-of-strangers-2j30",
+      "summary": "AI コードレビューツール LiveReview の Product Hunt ローンチ動画を、Blender の 3D シーンで作った舞台裏の記事です。チームのほとんどが Blender 未経験だったため、Claude に Blender を操作させてシーンを作り、テストスイートでしか見つからないバグにも対処しました。ノート PC 4 台のレンダーファームは 1 台に負け、最後は見知らぬ人たちのボランティアによる無料レンダーファームで仕上げたといいます。動画は Product Hunt でその日の 2 位を獲得しました。",
+      "category": "product",
+      "tags": [
+        "showdev",
+        "blender",
+        "ai",
+        "devops"
+      ]
+    },
+    {
+      "source": "devto",
+      "title": "More Tests, Less Confidence: Unit Testing in the AI Age",
+      "url": "https://dev.to/gramli/more-tests-less-confidence-unit-testing-in-the-ai-age-40gp",
+      "summary": "AI でユニットテストを大量に生成できるようになった今、その数が本当に必要かを問う論考です。筆者は、AI エージェントが失敗したテストを直さず元のアルゴリズムを書き換えてしまう事例や、汚いコードの上にさらに汚いコードを積み重ねる傾向を見てきたといいます。ユニットテストは今も必要だが、考えずに量産されたテストはむしろ信頼性を下げると指摘しています。より上位のテストとのバランスを見直すよう呼びかけています。",
+      "category": "devtool",
+      "tags": [
+        "discuss",
+        "ai",
+        "testing",
+        "programming"
+      ]
+    },
+    {
+      "source": "devto",
+      "title": "I built a tool that reads Arabic freelance contracts, and the hard part was not the model",
+      "url": "https://dev.to/ahmed_talaat/i-built-a-tool-that-reads-arabic-freelance-contracts-and-the-hard-part-was-not-the-model-34of",
+      "summary": "エジプトの AI エンジニアが、アラビア語のフリーランス案件の募集文や契約書を解析し、リスクを指摘するツール「ScopeGuard」を作った話です。契約文を貼り付けて立場（フリーランス・代理店・従業員）と LLM プロバイダを選ぶと、リスクスコア、該当条項を引用した注意点、受注前に確認すべき質問、契約と同じ言語の返信案が返ってきます。FastAPI・Pydantic v2・Vercel で構築しており、難しかったのはモデルではなく、現実の契約に潜むリスクの扱いだったと振り返っています。",
+      "category": "product",
+      "tags": [
+        "ai",
+        "machinelearning",
+        "nlp",
+        "arabic"
+      ]
+    },
+    {
+      "source": "qiita",
+      "title": "AI slopを直すのは、自分がムカつくからか、相手のためか",
+      "url": "https://qiita.com/kskwtnk/items/1ad6d5ee5c7ecac61c64",
+      "summary": "AI が生成した低品質な出力（AI slop）を「中身の slop」と「文体の slop」に分けて扱いを変えようと提案する記事です。中身の slop は誰が読んでも困るので、プロジェクトの背景や過去の判断などのコンテキストを与えて減らすべきだとしています。一方、文体の slop は自分しか読まないなら放っておき、コンテキストウィンドウを圧迫する対策は控えてもよいと主張します。他人に渡す文章のときだけ手間をかけて直し、文体の好みは社会の変化で変わりうるので世の中の雰囲気を見ておく、としています。",
+      "category": "other",
+      "tags": [
+        "AI",
+        "生成AI",
+        "文章"
+      ]
+    },
+    {
+      "source": "qiita",
+      "title": "SF 小説を読むとき Muse に宇宙船の 3D モデルを作ってもらったら読書体験が最高になりました (個人の感想)",
+      "url": "https://qiita.com/Ryo-Nakano/items/40ca338659ae49be344f",
+      "summary": "SF 小説『火星の人』に登場する宇宙船やメカ、周辺環境を、AI エージェント Muse に 3D モデル化してもらい、読書体験が大きく向上したという体験記です。作ったモデルは Web 上で閲覧・操作でき、文章だけではつかみにくい機器の位置関係が目で見てわかるようになったといいます。ビジュアルシンカーの読書感覚に少し近づけたとして、AI を使った読書の補助を勧めています。",
+      "category": "other",
+      "tags": [
+        "AI",
+        "AIエージェント",
+        "SF",
+        "読書",
+        "ポエム"
+      ]
+    },
+    {
+      "source": "qiita",
+      "title": "GH-300（GitHub Copilot）合格体験記",
+      "url": "https://qiita.com/shahin0809/items/d9e25f8342ecf3c2817d",
+      "summary": "GitHub Copilot の認定資格 GH-300 に 857 点（合格点 700）で合格した筆者による体験記です。補完・Chat・エージェント・CLI の使い分けや、コンテキストの渡し方、指示ファイルでのルール共有、生成コードの人間による検証といった出題内容は、Claude Code や Codex など他のコーディングエージェントにも通じると述べています。コンテンツ除外やパブリックコード一致フィルターなど、安全に使うための仕組みを説明できるようになる点もメリットに挙げ、使った教材 2 つと勉強の進め方を紹介しています。",
+      "category": "devtool",
+      "tags": [
+        "GitHubCopilot",
+        "GitHub",
+        "資格",
+        "Udemy",
+        "GH-300"
+      ]
+    },
+    {
+      "source": "qiita",
+      "title": "非エンジニアPdMの生存戦略：Claude Codeを相棒に、仕様把握・モック作成・ゴール策定に挑んでみた話",
+      "url": "https://qiita.com/nishiyama_sapeet/items/947721364c95d4951290",
+      "summary": "非エンジニア出身で初めて PdM になった筆者が、Claude Code を相棒として業務に取り入れた実践記です。自然言語で質問するだけでリポジトリを横断して仕様の背景や構造を説明してくれるため、エンジニアに問い合わせずに仕様を自分で把握できるようになったといいます。モック作成やゴール策定の壁打ちにも使い、Claude Code は非エンジニアの PdM にこそ役立つツールだと述べています。",
+      "category": "devtool",
+      "tags": [
+        "PdM",
+        "ClaudeCode",
+        "生成AI",
+        "AdventCalendar2026",
+        "プロダクトマネジメント"
+      ]
+    },
+    {
+      "source": "qiita",
+      "title": "プロンプトを毎回書くのをやめて、AIの仕事を「設計」してみた",
+      "url": "https://qiita.com/himorish/items/36dd54a38e006baea2fc",
+      "summary": "毎回のプロンプトや、約 90 個に増えた Skills・Rules に頼るのをやめ、AI に任せる仕事そのものを「設計」するようにした取り組みの紹介です。筆者は仕事も私生活も任せられることはすべて AI に任せ、自分は判断と現地での情報収集だけを担うと決め、AI の相棒「アオイ」を育てています。文章で書いた Skills や Rules では AI の解釈が揺らぐという限界を踏まえ、繰り返しの事務作業を仕組みとして AI に任せる考え方をまとめています。",
+      "category": "agent",
+      "tags": [
+        "AI",
+        "生成AI",
+        "AIエージェント",
+        "LLM",
+        "ClaudeCode"
+      ]
+    }
+  ]
+}
