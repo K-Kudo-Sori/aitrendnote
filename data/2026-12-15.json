@@ -1,0 +1,220 @@
+{
+  "date": "2026-12-15",
+  "generatedAt": "2026/12/15 7:03:47",
+  "highlights": [
+    "Googleが常時会話型の「Gemini Agent」を予告。予定・メール横断のプロアクティブ支援とバックグラウンドのタスク委任をうたう",
+    "タスク特化の小型モデルを作るOSSのポストトレーニング基盤「grad」がShow HNに登場。フロンティアモデル比で100〜1000倍安いとしている",
+    "AI駆動開発の落とし穴が話題：「非決定論×非決定論」論、CIでLLMを呼び続けて週末に15万円、AWS SSOのprofile制限の盲点",
+    "GitHub CopilotのDecision models（copilot -p --decision）を試した記事。チャット1ターンを使わずに分類・ルーティングできる"
+  ],
+  "items": [
+    {
+      "source": "hackernews",
+      "title": "Gemini Agent",
+      "url": "https://gemini.google/overview/agent/",
+      "summary": "Googleが新しい「Gemini Agent」を近日公開予定として紹介している。音声・カメラ・画面共有で話しかけながら、1つの続いた会話の中でタスクをバックグラウンドに任せられ、通話を切った後もGeminiが作業を続ける。GmailやCalendarから朝のブリーフを作ったり、予定の重複や未払いの請求、急ぎのメールを知らせたりするプロアクティブな支援も備える。モバイルでは70以上の言語で無料で使えるとしている。",
+      "category": "product",
+      "points": 307,
+      "comments": 163
+    },
+    {
+      "source": "hackernews",
+      "title": "Show HN: Grad – open-source post-training stack for developers",
+      "url": "https://github.com/gradiated/grad",
+      "summary": "gradは、本番のトレースから特定タスク向けの小型モデル（100M〜27Bパラメータ）を作るオープンソースのポストトレーニング基盤である。適切なコンテキストで学習した小型モデルは、フロンティアモデルより100〜1000倍安く、レイテンシも小さいまま上回ることがあるとしている。モデルルーティング、安全性分類器、判定モデル、埋め込みといった用途を想定する。CLIとレシピで学習ジョブを管理し、ローカル、Kubernetesへのセルフホスト、マネージドサービスのいずれでも動かせる。現在はベータ版。",
+      "category": "model",
+      "points": 111,
+      "comments": 14
+    },
+    {
+      "source": "hackernews",
+      "title": "Agent Orange associated with higher myelodysplastic syndromes in Vietnam vets",
+      "url": "https://news.med.miami.edu/agent-orange-exposure-higher-risk-myelodysplastic-syndromes-vietnam-veterans/",
+      "summary": "マイアミ大学Sylvester総合がんセンターなどの研究チームが、30万人を超えるベトナム帰還兵のデータを分析した。報告された枯葉剤（Agent Orange）への曝露は、人口統計的要因と喫煙歴を調整した後でも、骨髄異形成症候群（MDS）のオッズが約30%高いことと関連していた。除草剤が長期的に健康へ影響するという既存の証拠を補強する結果である。AI技術の記事ではなく、タイトルの「Agent」で抽出された医学研究ニュースである。",
+      "category": "other",
+      "points": 90,
+      "comments": 59
+    },
+    {
+      "source": "hackernews",
+      "title": "Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web",
+      "url": "https://agentjam.com",
+      "summary": "AgentJamは、自分のAIエージェントがWeb上の他のエージェントを見つけ、やり取りし、タスクを委任できるようにするネットワークである（YC W25）。リサーチ、翻訳、請求書処理、コードレビュー、デプロイなど役割の違うエージェント同士がdelegate_taskやsend_messageでつながる。組み込みのチャットエージェントからネットワーク上のどのエージェントにもタスクを頼め、定期実行のスケジュールや外部アカウントとの連携も1か所で設定できる。",
+      "category": "agent",
+      "points": 47,
+      "comments": 28
+    },
+    {
+      "source": "hackernews",
+      "title": "Generating Images Without Neural Networks: A Probabilistic Approach",
+      "url": "https://medium.com/@sofiane.beloucif.contact/generating-images-without-neural-networks-a-probabilistic-approach-3a4ed5771a69",
+      "summary": "本文取得失敗（掲載元のボット対策ページが返され、記事本文を取得できなかった）。タイトルからは、ニューラルネットワークを使わずに確率的な手法で画像を生成する方法を解説した記事とみられる。",
+      "category": "research",
+      "points": 45,
+      "comments": 4
+    },
+    {
+      "source": "zenn",
+      "title": "地獄への道は、AI駆動開発の「非決定論×非決定論」で舗装されている",
+      "url": "https://zenn.dev/karamage/articles/b43b54961559ea",
+      "summary": "仕様駆動開発のMarkdown仕様書、自然言語中心のハーネス、AIによる敵対的レビュー、人間による全行レビューには共通の欠陥があると筆者は指摘する。非決定論的なLLMの上に、非決定論的な仕様書とレビューを直列に積み上げている、という点である。各工程の精度が9割でも、5段つなげば全体の成功率は大きく下がり、トークン消費も膨らむ。プログラムが仕様どおりに動くかを機械的に検証する仕組みが1つも増えていないことが本当の問題だとし、テストのような決定論的な検証を重視するよう説いている。",
+      "category": "devtool"
+    },
+    {
+      "source": "zenn",
+      "title": "AIにAWS CLIを実行させるときaws sso loginのprofileさえ制限すれば安心だと思っていたがそんなことはなかった",
+      "url": "https://zenn.dev/genda_jp/articles/62d965b8a9fc1c",
+      "summary": "IAM Identity Centerを使う環境で、AIエージェントにAWS CLIを実行させるときの落とし穴を解説している（GENDA Advent Calendar 2026）。同じsso-sessionに読み取り専用と管理者の許可セットがあると、ReadOnlyのprofileでログインさせても、AIが管理者profileで操作できてしまう場合がある。この仕組みを、~/.aws/configの具体的な設定例で説明している。profileを制限するだけでは権限の分離にならないため、エージェントにクラウドを操作させる際は認証の境界をきちんと設計するよう促している。",
+      "category": "security"
+    },
+    {
+      "source": "zenn",
+      "title": "週明けに出勤したら、CI の LLM 料金が 15 万円になっていた",
+      "url": "https://zenn.dev/timetree/articles/ci-llm-cost-weekend-loop",
+      "summary": "TimeTreeのエンジニアが、週末にCIがVertex AIを呼び続けて約15万円の料金が発生した事例を振り返っている。原因はRenovateが作った脆弱性対応の依存更新PRで、約25時間のうちにPR 2本のCIが合計1,586回も実行され、そのたびにLLMを使うテストが動いていた。当初は攻撃を疑ったが、GitHub Actionsの実行履歴から原因がわかった。LLMを呼ぶテストをCIで動かすときの実行条件、予算アラート、上限の設計について教訓をまとめている。",
+      "category": "infra"
+    },
+    {
+      "source": "zenn",
+      "title": "人類とAIにuseEffectは早すぎたのでLintで禁止した",
+      "url": "https://zenn.dev/microcms/articles/b46c5028f73452",
+      "summary": "microCMSは、管理画面のReactコードでuseEffectの使用をLintで機械的に禁止した。rulesファイルやエージェントのSKILLで正しい使い方を指示しても、既存コードにuseEffectが残っているとAIエージェントがそれを真似て新たに増やしてしまうのが問題だった。poteto氏の講演「All Code Is Slop (Except Mine)」で、フレームワーク側でuseEffectを禁止する事例を知ったことがきっかけになった。レビューや心がけに頼らずツールで強制する取り組みの背景と、実際の移行作業を紹介している。",
+      "category": "devtool"
+    },
+    {
+      "source": "zenn",
+      "title": "【Claude Code Remote Control】通勤中に働く分身",
+      "url": "https://zenn.dev/upgradetech/articles/3fc9b899552c25",
+      "summary": "PCで動いているClaude Codeのセッションを、スマホのClaudeアプリやclaude.ai/codeから操作できるRemote Control機能を紹介している。PCの蓋を閉じて通勤中にスマホから指示を出し、承認ボタンを押す、という使い方を想定する。筆者は「蓋を閉じるとスリープして動かないのでは」「スマホを落としたらPCを操作されてしまうのでは」という2つの疑問を実機で検証し、結果をまとめている。",
+      "category": "devtool"
+    },
+    {
+      "source": "devto",
+      "title": "Join the Presage SmartSpectra SDK Challenge: Round Two! $3,000 in Prizes Across 10 Winners",
+      "url": "https://dev.to/devteam/join-the-presage-smartspectra-sdk-challenge-round-two-3000-in-prizes-across-10-winners-196j?bb=265133",
+      "summary": "DEVとPresageが、SmartSpectra SDKチャレンジの第2回を12月9日から27日まで開催する。カメラで捉えた脈拍、呼吸数、HRV、表情などのリアルタイムな生体シグナルに反応するアプリを作るコンテストである。対象はゲーム、ウェルネス、アクセシビリティ、セキュリティ、生産性などの分野。賞金は10人に計3,000ドルで、先着250人にはSmartSpectra Premiumが2か月無料になる特典もある。",
+      "category": "product",
+      "tags": [
+        "devchallenge",
+        "presagechallenge",
+        "ai"
+      ]
+    },
+    {
+      "source": "devto",
+      "title": "I Just Wanted a Browser Translator That Felt Right ☕",
+      "url": "https://dev.to/thethirdcup/i-just-wanted-a-browser-translator-that-felt-right-4dki",
+      "summary": "筆者は、AIにコーディングの大半を任せてブラウザ翻訳拡張「Local Translator」をv1.5.0まで作った。ページ全体の翻訳、対訳表示、テキスト選択や右クリックでの翻訳、ショートカットに加え、端末内での翻訳とクラウドのLLMを組み合わせたハイブリッドエンジンを備える。最初から詳細な要件を決めたのではなく、自分はアイデアを出し、試しては調整を頼む、を繰り返して育てたという個人開発の体験談である。",
+      "category": "devtool",
+      "tags": [
+        "discuss",
+        "ai",
+        "programming",
+        "testing"
+      ]
+    },
+    {
+      "source": "devto",
+      "title": "The Keynote Had Me at Hello",
+      "url": "https://dev.to/earlgreyhot1701d/the-keynote-had-me-at-hello-enk",
+      "summary": "DevFest LA 2026で、Google CloudのRichard Seroter氏が行った基調講演のレポートである。講演は「エージェントがソフトウェアの作り方と使われ方を変えることに備えられているか」という問いを10通りに投げかけた。Googleのエージェント主導のコーディングツールAntigravityで/swarmを実行し、エージェント群が蜂の群れのように動く様子を可視化したデモが印象に残ったという。筆者は、そこから自分の開発に持ち帰るTODOを整理している。",
+      "category": "agent",
+      "tags": [
+        "discuss",
+        "ai",
+        "google",
+        "agents"
+      ]
+    },
+    {
+      "source": "devto",
+      "title": "Trace One Agent Decision Back to Two Independent Events",
+      "url": "https://dev.to/gde/trace-one-agent-decision-back-to-two-independent-events-2loe",
+      "summary": "エージェントの1つの判断が、独立した2つのイベントを入力にしている場合のトレースの仕方を、OpenTelemetryのspan linkで検証した記事である。例として、フライトのゲート変更と旅行ポリシーの変更の両方を受けた判断を扱う。Nodeから実際に4つのspanをローカルのOTLP/HTTPレシーバに送り、判断spanから2つの上流IDペアを正しく復元できることを確かめた。親子関係では表しきれない複数入力の因果を、エージェントのオブザーバビリティで残す方法を示している。",
+      "category": "agent",
+      "tags": [
+        "observability",
+        "opentelemetry",
+        "typescript",
+        "ai"
+      ]
+    },
+    {
+      "source": "devto",
+      "title": "With Thinking On, Gemma 4 E2B Reads Diagrams Like E4B on an 8 GB GPU",
+      "url": "https://dev.to/gde/with-thinking-on-gemma-4-e2b-reads-diagrams-like-e4b-on-an-8-gb-gpu-52c0",
+      "summary": "8GBのRTX 3050でGemma 4の各モデルの図表読解を比べたベンチマーク記事である。AI2Dの500問で、E2Bはthinkingをオンにすると235問から348問に正解が増え、thinkingオフのE4B（346問）と並んだ。中央値は1問3.12秒だった。E4Bは図で、12Bはチャートでthinkingの効果が大きかった。一方、12Bは図の106問で4,096トークンの上限まで考え続けて答えを出せず、かえってスコアが下がるという副作用も見られた。",
+      "category": "model",
+      "tags": [
+        "gemma",
+        "llm",
+        "vision",
+        "reasoning"
+      ]
+    },
+    {
+      "source": "qiita",
+      "title": "AI slopを直すのは、自分がムカつくからか、相手のためか",
+      "url": "https://qiita.com/kskwtnk/items/1ad6d5ee5c7ecac61c64",
+      "summary": "AIが生成した低品質な出力「AI slop」を、中身のslopと文体のslopに分けて考えようと提案する記事である。構成のわかりにくさや内容の薄さといった中身のslopは、誰が読んでも困るので、コンテキストを適切に与えて減らすべきだとする。AIらしい言葉選びや過剰な箇条書きといった文体のslopは、自分しか読まないなら放っておく選択肢もあり、対策の仕組みでコンテキストウィンドウを圧迫したくないと述べる。他人に渡す文章は、相手の負担を考えて自分で手間をかけて直すべきだと結んでいる。",
+      "category": "other",
+      "tags": [
+        "AI",
+        "生成AI",
+        "文章"
+      ]
+    },
+    {
+      "source": "qiita",
+      "title": "オープンウェイトのモデルで短歌を詠ませて頂きます",
+      "url": "https://qiita.com/tsukasa_japan/items/dbc3bfd7df4010e2b236",
+      "summary": "Sapeetのエンジニアが、オープンウェイトのLLMに5・7・5・7・7の短歌を詠ませられるかを検証した記事である。比較の基準としてまずClaude Opus 5.5でひらがなの短歌を作らせ、続いてGPUを128GB積んだDGX Spark上でGemmaなどのオープンウェイトモデルを試した。さらにファインチューニングで音数を守る精度が上がるかも確かめている。ローカルのGPUマシンで動くAIの実力を把握することも目的としている。",
+      "category": "model",
+      "tags": [
+        "#生成AI",
+        "#ローカルllm",
+        "#Gemma",
+        "#ファインチューニング",
+        "#短歌"
+      ]
+    },
+    {
+      "source": "qiita",
+      "title": "チャット1ターンを使わない判定処理：Copilot の Decision models を `copilot -p --decision` と SDK で試した",
+      "url": "https://qiita.com/shahin0809/items/2f1bf910d091792cb255",
+      "summary": "2026年12月12日にGitHub Changelogで発表された、CopilotのDecision modelsを試した記事である。Issueのエスカレーション要否、ツールやワークフローの選択、出力のスコアリングといった分類・ルーティングを、チャット1ターンを使わずに速く実行できる。筆者は`copilot -p --decision`とSDKの両方で使い、プロンプトを書いて文章を受け取り、パースし、形式崩れでリトライする、という従来の手間が省けることを確かめた。エージェントや自動化ワークフローに判定処理を組み込みやすくなるとしている。",
+      "category": "devtool",
+      "tags": [
+        "GitHubCopilot",
+        "CopilotCLI",
+        "CopilotSDK",
+        "AIエージェント",
+        "LLM"
+      ]
+    },
+    {
+      "source": "qiita",
+      "title": "SF 小説を読むとき AI に宇宙船の 3D モデルを作ってもらったら読書体験が最高になりました (個人の感想)",
+      "url": "https://qiita.com/Ryo-Nakano/items/40ca338659ae49be344f",
+      "summary": "SF小説『火星の人』に出てくる宇宙船やメカ、周りの環境を、AIに3Dモデルとして作ってもらった体験記である。文章だけでは位置関係がつかみにくい場面でも、3Dモデルを見ればすぐにわかり、読書体験が大きく良くなったという。作ったモデルはWebで公開しており、Museを中心にした作成環境も紹介している。熱意を伝えるため、本文はAIを使わずに書いたとしている。",
+      "category": "other",
+      "tags": [
+        "AI",
+        "AIエージェント",
+        "SF",
+        "読書",
+        "ポエム"
+      ]
+    },
+    {
+      "source": "qiita",
+      "title": "AI 駆動開発を体験してから、生成 AI に「これからの PG・SE・開発体制」を聞いてみた",
+      "url": "https://qiita.com/masaki20251215/items/99cc9922d123b5308bb4",
+      "summary": "AI駆動開発を体験した筆者が、生成AI（Claude Opus 5.5）と対話して、これからのPG・SE・開発体制のあり方を整理した記事である。コードを書くコストは大きく下がった一方、何が正しいかを決め、その根拠を示すコストは残り、ボトルネックはそちらへ移ったと論じる。PGの価値は「書く」から「正しさを保証する」（Verification）へ、SEの価値は「正解を定義し合意を作る」（Validation）へ移るとまとめている。チームの能力の上限は、定義・検証・判断をどれだけ回せるかで決まるという。",
+      "category": "other",
+      "tags": [
+        "ポエム"
+      ]
+    }
+  ]
+}

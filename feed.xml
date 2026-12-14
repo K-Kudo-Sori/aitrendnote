@@ -5,7 +5,14 @@
   <link href="https://k-kudo-sori.github.io/aitrendnote/feed.xml" rel="self" />
   <link href="https://k-kudo-sori.github.io/aitrendnote/" />
   <id>https://k-kudo-sori.github.io/aitrendnote/</id>
-  <updated>2026-12-14T00:00:00+09:00</updated>
+  <updated>2026-12-15T00:00:00+09:00</updated>
+  <entry>
+    <title>2026年12月15日 のAIトレンド</title>
+    <link href="https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-15.html" />
+    <id>https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-15.html</id>
+    <updated>2026-12-15T00:00:00+09:00</updated>
+    <summary>Googleが常時会話型の「Gemini Agent」を予告。予定・メール横断のプロアクティブ支援とバックグラウンドのタスク委任をうたう / タスク特化の小型モデルを作るOSSのポストトレーニング基盤「grad」がShow HNに登場。フロンティアモデル比で100〜1000倍安いとしている / AI駆動開発の落とし穴が話題：「非決定論×非決定論」論、CIでLLMを呼び続けて週末に15万円、AWS SSOのprofile制限の盲点 / GitHub CopilotのDecision models（copilot -p --decision）を試した記事。チャット1ターンを使わずに分類・ルーティ…</summary>
+  </entry>
   <entry>
     <title>2026年12月14日 のWeb速報</title>
     <link href="https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-14-news.html" />
@@ -208,12 +215,5 @@
     <id>https://k-kudo-sori.github.io/aitrendnote/notes/2026-11-29-news.html</id>
     <updated>2026-11-29T00:00:00+09:00</updated>
     <summary>Anthropic、「Claude は作業を妨害するよう訓練されている」との批判を否定（過剰な慎重さの問題と説明） / Sakana AI CEO、自社基盤モデル「Sawara」は国家安全保障だけでなく製造業支援が長期目標と語る / Nvidia、東南アジア4カ国へのサーバー出荷を一時停止し輸出規制順守を調査 / SAP、AI 対応で少なくとも1万人の削減を検討と報道 / AI ショッピングエージェントが普及し始める一方、Amazon などがアクセスを制限</summary>
-  </entry>
-  <entry>
-    <title>2026年11月29日 のAIトレンド</title>
-    <link href="https://k-kudo-sori.github.io/aitrendnote/notes/2026-11-29.html" />
-    <id>https://k-kudo-sori.github.io/aitrendnote/notes/2026-11-29.html</id>
-    <updated>2026-11-29T00:00:00+09:00</updated>
-    <summary>Hugging Face 上の GGUF モデルにマルウェアを仕込む攻撃が見つかり、2400件超のダウンロード被害 / タスクの説明の仕方を変えると Claude Code のターン数・実行時間が増えるという予備研究 / AI ゲートウェイでプロバイダー間の変換を挟むと、思考の引き継ぎやキャッシュが黙って失われる問題 / Claude Code の /btw・/fork・/rewind の使い分けや、複数セッションを管理するダッシュボードなど実践ノウハウが充実</summary>
   </entry>
 </feed>
