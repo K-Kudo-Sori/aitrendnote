@@ -7,6 +7,13 @@
   <id>https://k-kudo-sori.github.io/aitrendnote/</id>
   <updated>2026-12-16T00:00:00+09:00</updated>
   <entry>
+    <title>2026年12月16日 のWeb速報</title>
+    <link href="https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-16-news.html" />
+    <id>https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-16-news.html</id>
+    <updated>2026-12-16T00:00:00+09:00</updated>
+    <summary>OpenAI が音声・テキストで Mac をリアルタイム操作する「Skydive」を発表（従来比10倍超の高速化） / Google が Gemini エージェントを米加豪韓で無料展開、Gemini 4 Live もバックグラウンドタスクに対応 / DeepSeek が 763B パラメータの V4.1-Flash-1214 を MIT ライセンスで公開 / 規制面では英 CMA が Meta に WhatsApp の他社 AI エージェント開放を命令、米上院では AI モデル公開を阻止し得る超党派法案</summary>
+  </entry>
+  <entry>
     <title>2026年12月16日 のAIトレンド</title>
     <link href="https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-16.html" />
     <id>https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-16.html</id>
@@ -208,12 +215,5 @@
     <id>https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-01.html</id>
     <updated>2026-12-01T00:00:00+09:00</updated>
     <summary>Anthropicが今週公開予定とされる暗号解析の成果について、論文タイトルが流出したと話題に（格子暗号への量子アルゴリズム） / WebMCP・MCP Apps 2.1・AG-UIなど、エージェントとWeb画面をつなぐ仕様の実践記事が相次ぐ / Background Agent・ソフトウェアファクトリなど、開発業務をエージェントで回す事例が増加 / CLAUDE.mdのダイエットや、自分で直して差分を聞く方法など、Claude Code運用の工夫が共有された / AIを悪用した攻撃と防御をテーマにした特集で、GPT-6 Cyberなどの報告を整理</summary>
-  </entry>
-  <entry>
-    <title>2026年11月30日 のWeb速報</title>
-    <link href="https://k-kudo-sori.github.io/aitrendnote/notes/2026-11-30-news.html" />
-    <id>https://k-kudo-sori.github.io/aitrendnote/notes/2026-11-30-news.html</id>
-    <updated>2026-11-30T00:00:00+09:00</updated>
-    <summary>米感謝祭の連休明けで大型発表は少なめ。OpenAI と Apple の法廷闘争が反訴でさらに激化 / インドのバイブコーディング新興 Rocket が12月末でサービス終了へ / Gartner：企業のAI支出は2年で18倍に。「AIインフレ」でコスト増が続く / 英NHSで、勤務表作成や診療記録など医療現場の地味な業務にAI活用が広がる</summary>
   </entry>
 </feed>
