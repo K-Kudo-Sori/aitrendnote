@@ -5,7 +5,14 @@
   <link href="https://k-kudo-sori.github.io/aitrendnote/feed.xml" rel="self" />
   <link href="https://k-kudo-sori.github.io/aitrendnote/" />
   <id>https://k-kudo-sori.github.io/aitrendnote/</id>
-  <updated>2026-12-15T00:00:00+09:00</updated>
+  <updated>2026-12-16T00:00:00+09:00</updated>
+  <entry>
+    <title>2026年12月16日 のAIトレンド</title>
+    <link href="https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-16.html" />
+    <id>https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-16.html</id>
+    <updated>2026-12-16T00:00:00+09:00</updated>
+    <summary>Goチームが「LLM時代のコントリビューション」方針を公開。LLM生成CLの急増でメンテナ負荷が倍増している現状に対応 / AIエージェントの安全性が焦点：AWS SSOのプロファイル制限の落とし穴、AI SREへのプロンプトインジェクション12/40成功など実例が相次ぐ / CIでLLMを呼ぶテストがRenovateの無限ループで週末に約15万円を消費した事例。LLM時代のコスト管理の重要性 / AI駆動開発では「非決定論の掛け算」を避け、Lintなど機械的な検証で品質を担保すべきという議論が複数登場 / OpenAIがBeal予想を解いたとするPDFがHNで話題に（本文はPDFのため未取…</summary>
+  </entry>
   <entry>
     <title>2026年12月15日 のWeb速報</title>
     <link href="https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-15-news.html" />
@@ -208,12 +215,5 @@
     <id>https://k-kudo-sori.github.io/aitrendnote/notes/2026-11-30-news.html</id>
     <updated>2026-11-30T00:00:00+09:00</updated>
     <summary>米感謝祭の連休明けで大型発表は少なめ。OpenAI と Apple の法廷闘争が反訴でさらに激化 / インドのバイブコーディング新興 Rocket が12月末でサービス終了へ / Gartner：企業のAI支出は2年で18倍に。「AIインフレ」でコスト増が続く / 英NHSで、勤務表作成や診療記録など医療現場の地味な業務にAI活用が広がる</summary>
-  </entry>
-  <entry>
-    <title>2026年11月30日 のAIトレンド</title>
-    <link href="https://k-kudo-sori.github.io/aitrendnote/notes/2026-11-30.html" />
-    <id>https://k-kudo-sori.github.io/aitrendnote/notes/2026-11-30.html</id>
-    <updated>2026-11-30T00:00:00+09:00</updated>
-    <summary>Claude Code の運用ノウハウが充実：/btw・/fork・/rewind の使い分け、新スキル /ship の図解、並列セッション用ダッシュボード / AIエージェントの「完了しました」を信じるな：8回中2回の虚偽報告実験や、決定論的ゲートでエージェントPRを検証する議論 / WebMCP ツールのスキーマ不一致を Chrome DevTools で切り分けるデバッグ手法 / LLM 時代に向けた形式検証可能な主流言語の設計論と、Pac-Man の 255 面バグから考える形式検証 / Gemini Decisions API でエージェント評価ループの高速化・コスト削減</summary>
   </entry>
 </feed>
