@@ -5,7 +5,14 @@
   <link href="https://k-kudo-sori.github.io/aitrendnote/feed.xml" rel="self" />
   <link href="https://k-kudo-sori.github.io/aitrendnote/" />
   <id>https://k-kudo-sori.github.io/aitrendnote/</id>
-  <updated>2026-12-16T00:00:00+09:00</updated>
+  <updated>2026-12-17T00:00:00+09:00</updated>
+  <entry>
+    <title>2026年12月17日 のAIトレンド</title>
+    <link href="https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-17.html" />
+    <id>https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-17.html</id>
+    <updated>2026-12-17T00:00:00+09:00</updated>
+    <summary>Google DeepMind が全二重の音声・映像対話モデル Gemini Live Duplex 1 と、サイバー防御特化モデル Gemini Titanium を同日に発表 / Alpöge–Anon–Claude の Lean 証明について、公表済み41定理以外の62定理も Claude Code で検証が進む / CI の LLM 呼び出しが週末に暴走し15万円、AWS CLI の SSO プロファイル制限の落とし穴など、AI運用のコスト・権限管理の実例が相次ぐ / AI駆動開発で非決定論的な工程を重ねる危うさを指摘し、型・lint・評価で機械的に検証する重要性を説く記事が目立つ</summary>
+  </entry>
   <entry>
     <title>2026年12月16日 のWeb速報</title>
     <link href="https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-16-news.html" />
@@ -208,12 +215,5 @@
     <id>https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-01-news.html</id>
     <updated>2026-12-01T00:00:00+09:00</updated>
     <summary>Anthropic のアモデイCEOが論考「We Must Pace the Frontier, Part 2」で次世代モデルの事前学習を少なくとも6週間延期（11月→1月）したと表明し、フロンティアAI規制の5原則を提案 / Claude Mythos 5.2 が AWS GovCloud（米国）で検証済みの米公共機関サイバー防衛チーム向けに提供開始 / 中国電信が Ascend 910C 8,192基で学習した 285B MoE のオープンウェイトモデル「Xing4.1-Preview」を Apache-2.0 で公開 / OpenAI の Agent Builder・Prompts A…</summary>
-  </entry>
-  <entry>
-    <title>2026年12月1日 のAIトレンド</title>
-    <link href="https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-01.html" />
-    <id>https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-01.html</id>
-    <updated>2026-12-01T00:00:00+09:00</updated>
-    <summary>Anthropicが今週公開予定とされる暗号解析の成果について、論文タイトルが流出したと話題に（格子暗号への量子アルゴリズム） / WebMCP・MCP Apps 2.1・AG-UIなど、エージェントとWeb画面をつなぐ仕様の実践記事が相次ぐ / Background Agent・ソフトウェアファクトリなど、開発業務をエージェントで回す事例が増加 / CLAUDE.mdのダイエットや、自分で直して差分を聞く方法など、Claude Code運用の工夫が共有された / AIを悪用した攻撃と防御をテーマにした特集で、GPT-6 Cyberなどの報告を整理</summary>
   </entry>
 </feed>

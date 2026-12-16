@@ -1,0 +1,219 @@
+{
+  "date": "2026-12-17",
+  "generatedAt": "2026/12/17 7:03:58",
+  "highlights": [
+    "Google DeepMind が全二重の音声・映像対話モデル Gemini Live Duplex 1 と、サイバー防御特化モデル Gemini Titanium を同日に発表",
+    "Alpöge–Anon–Claude の Lean 証明について、公表済み41定理以外の62定理も Claude Code で検証が進む",
+    "CI の LLM 呼び出しが週末に暴走し15万円、AWS CLI の SSO プロファイル制限の落とし穴など、AI運用のコスト・権限管理の実例が相次ぐ",
+    "AI駆動開発で非決定論的な工程を重ねる危うさを指摘し、型・lint・評価で機械的に検証する重要性を説く記事が目立つ"
+  ],
+  "items": [
+    {
+      "source": "hackernews",
+      "title": "Gemini Live 1 and Gemini Live Duplex 1",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+      "summary": "Google DeepMind はリアルタイム音声・映像対話モデル Gemini Live 1 と Gemini Live Duplex 1 を発表した。Duplex 1 は見る・聞く・話すを同時に行える初の全二重モデルで、相手の話を遮ったり、カメラに映したものにその場で反応したりする自然な共同作業を目指す。Live 1 は本番向け対話モデルの次世代版で、70以上の言語と2000以上の音声に対応し、多言語でのタスク完了やツール呼び出し中の発話が強化された。両モデルとも Google AI Studio で試すことができ、Live 1 は Gemini アプリでも利用可能。",
+      "category": "model",
+      "points": 130,
+      "comments": 44
+    },
+    {
+      "source": "hackernews",
+      "title": "AI undermines decades of research on effective problem solving",
+      "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
+      "summary": "NeurIPS 2026 教育トラックの基調講演をもとにしたエッセイで、現在のAIの方向性が問題解決研究の知見と矛盾していると論じる。50年以上の研究によれば、問題解決で最も難しいのは解くことではなく「解くべき問題を見つけること」である。Getzels と Csikszentmihalyi の美大生実験では、題材の探索に時間をかけた学生ほど創造的な成果を出した。一方、現在のAIは定義済みの問題に解を出すよう作られており、人間から問題発見の過程を奪いかねないと警鐘を鳴らす。",
+      "category": "research",
+      "points": 271,
+      "comments": 117
+    },
+    {
+      "source": "hackernews",
+      "title": "Further theorems beyond the 41 dropped by Alpöge–Anon–Claude",
+      "url": "https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html",
+      "summary": "MIT の Andrew Sutherland が、Alpöge–Anonymous–Claude による Lean 証明のうち、公表された41定理以外に含まれる62定理の検証結果を公開したページ。60定理について、Mathlib のみに依存する定理文・未証明のチャレンジ・元ソースとの対応を示すブリッジファイルを用意し、Claude Code でチェックを実行した。残る2定理は Artin L 関数に関する条件付きの定理で、仮定に約1500行の定義が必要なため無条件版を収録している。AIが生成した形式証明を第三者が機械的に検証する事例となっている。",
+      "category": "research",
+      "points": 81,
+      "comments": 36
+    },
+    {
+      "source": "hackernews",
+      "title": "Opensky – Open-source alternative to OpenAI Skydive",
+      "url": "https://github.com/saadkamal/opensky",
+      "summary": "Opensky は OpenAI Skydive のオープンソース代替をうたう、macOS・Windows・Linux 向けの無料AIデスクトップエージェント。音声やテキストで指示すると、アプリを開き、ボタンを指し示し、クリック・スクロール・入力をウィンドウをまたいで実行する。Codex 経由の ChatGPT、Gemini Live での画面共有、Ollama と Whisper によるオフライン動作に対応する。最新版 0.8.0 では Windows でブロックされた問題に対応し、ネイティブモジュールと DLL に署名した。",
+      "category": "agent",
+      "points": 349,
+      "comments": 95
+    },
+    {
+      "source": "hackernews",
+      "title": "Gemini Titanium",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "summary": "Google DeepMind はサイバー防御向けのフロンティアモデル Gemini Titanium を発表し、審査済みパートナー向けの Fairwind Beacon 枠で提供を始めた。Chrome のセキュリティチームが脆弱性発見・修正エージェント CodeMender で試したところ、同クラスの他モデルの5倍の検証済み脆弱性を見つけ、未知の脆弱性140件を発見した。パッチ生成でも97%超のケースで他の主要モデルより高品質だったという。Wiz の AI ペネトレーションテスター Red Agent での評価も紹介しており、AIによる攻撃の自動化に対抗する防御の強化を狙う。",
+      "category": "security",
+      "points": 579,
+      "comments": 275
+    },
+    {
+      "source": "zenn",
+      "title": "週明けに出勤したら、CI の LLM 料金が 15 万円になっていた",
+      "url": "https://zenn.dev/timetree/articles/ci-llm-cost-weekend-loop",
+      "summary": "TimeTree のエンジニアが、週末に CI が LLM を呼び続けて約15万円の課金が発生した事例を振り返る。原因は Renovate が作った脆弱性対応 PR 2本で force-push が繰り返され、約25時間で CI が1586回実行されたことだった。各実行で ADK 製エージェントのテストが Vertex AI を呼んでいたため、コストが急増した。LLM を使うテストを CI に組み込む際は、実行条件や予算アラートなどの歯止めが必要だと示している。",
+      "category": "infra"
+    },
+    {
+      "source": "zenn",
+      "title": "AIにAWS CLIを実行させるときaws sso loginのprofileさえ制限すれば安心だと思っていたがそんなことはなかった",
+      "url": "https://zenn.dev/genda_jp/articles/62d965b8a9fc1c",
+      "summary": "AIエージェントに AWS CLI を使わせる際、人間が `aws sso login` で ReadOnly のプロファイルを指定すれば管理者権限で実行されないと考えていたが、実際は違ったという検証記事。同じ sso_session を共有するプロファイル同士では、ログイン時に指定していない Administrator のプロファイルでもコマンドを実行できてしまう。この挙動には AI 自身の指摘で気づいたという。AWS CLI 2.43.7（macOS）時点の挙動として、AIに渡す権限の境界設計を見直す必要性を訴えている。",
+      "category": "security"
+    },
+    {
+      "source": "zenn",
+      "title": "E2EをAIに丸投げする前の整備",
+      "url": "https://zenn.dev/levtech/articles/c022b2c9d5c019",
+      "summary": "レバテックが、Playwright と TypeScript による E2E テストをAIに大量に書かせる前に行った整備を紹介する。文書に書いた規約は違反コードが書かれた後にしか見つからず、AIも人間も既存コードを手本にするため、違反が規約のように広がってしまう。そこで「テストにSQLを直接書かない」などの取り決めを型や lint で機械的に検査する形に移した。迂回の余地は残るものの、違反を不可能にするのではなく「説明可能にする」ことが狙いだと述べている。",
+      "category": "devtool"
+    },
+    {
+      "source": "zenn",
+      "title": "地獄への道は、AI駆動開発の「非決定論×非決定論」で舗装されている",
+      "url": "https://zenn.dev/karamage/articles/b43b54961559ea",
+      "summary": "仕様駆動開発の Markdown 仕様書、自然言語のハーネス、AIによるレビューなどを直列に重ねる開発フローは、非決定論的な工程の掛け算になっていると批判する記事。各工程の精度が9割でも、5工程つなげば成功率は約59%まで下がると試算する。対策としてエージェントやプロンプトを増やし続けると、かえってモデル移行の足かせになる例も挙げている。自由記述のテキストを減らし、仕様どおりに動くかを機械的に検証する仕組みを増やすべきだと主張する。",
+      "category": "devtool"
+    },
+    {
+      "source": "zenn",
+      "title": "ローカルLLMでメールから予定を取り出すアプリを作りながら学んだこと",
+      "url": "https://zenn.dev/972697325291316/articles/ce108d386849af",
+      "summary": "ローカルの Ollama（gemma4）だけを使い、メール本文から予定を抽出してカレンダーで管理するデスクトップアプリを作った経験をまとめた記事。抽出した予定は「提案」として並べ、人が承認してから登録する設計で、チャットからのツール操作でも変更前に承認を求める。バックエンドは FastAPI と SQLite、フロントは Next.js、Electron で包み、コードは MIT ライセンスで公開している。構造化出力、評価データによる精度測定、偽の LLM を使ったテストなど、LLM を実用アプリに組み込むための学びを段階ごとに整理している。",
+      "category": "devtool"
+    },
+    {
+      "source": "devto",
+      "title": "Will MCP Apps Kill the Web? Let's Find Out (Live Demo🚀)",
+      "url": "https://dev.to/sylwia-lask/will-mcp-apps-kill-the-web-lets-find-out-live-demo-1dp2",
+      "summary": "MCP の拡張仕様である MCP Apps を、架空のリゾートホテルのデモサーバーで解説する記事。MCP Apps を使うと、AIツールがテキストだけでなく対話的な HTML の UI を会話内に表示し、ホストや MCP サーバーと双方向にやり取りできる。著者はデモのリポジトリと公開エンドポイントを用意し、ChatGPT などにカスタムプラグインとして追加して試せるようにしている。「MCP Apps が Web を置き換える」という見方には異論もあるとして、その可能性と限界を考察している。",
+      "category": "agent",
+      "tags": [
+        "ai",
+        "mcp",
+        "agents",
+        "webdev"
+      ]
+    },
+    {
+      "source": "devto",
+      "title": "I Tested 40 Prompt Injection Attacks on My AWS AI SRE. 12 Worked. Then I Fixed It.",
+      "url": "https://dev.to/aws-builders/i-tested-40-prompt-injection-attacks-on-my-aws-ai-sre-12-worked-then-i-fixed-it-1ojl",
+      "summary": "著者は、CloudWatch アラームやログ、CloudTrail を読んで Amazon Nova Pro に原因と修正案を出させる読み取り専用の AI SRE エージェントを AWS 上に作り、40パターンのプロンプトインジェクションを試した。ログ内の細工した文言で根本原因の判断を誘導できたケースが12件あり、その結果が GitHub issue に投稿されてしまった。IAM で操作権限を絞っても、エージェントが読むテキスト自体は守られないことが問題だった。ログデータを信頼できないユーザー入力として扱う設計に改めた経緯を紹介している。",
+      "category": "security",
+      "tags": [
+        "aws",
+        "security",
+        "ai",
+        "devops"
+      ]
+    },
+    {
+      "source": "devto",
+      "title": "Exploring Decision Models, Part 2: Testing Gemini Decision 2",
+      "url": "https://dev.to/googleai/exploring-decision-models-part-2-testing-gemini-decision-2-j47",
+      "summary": "Google が12月15日に公開した「System 1」型の判定モデル Gemini Decision 2 を、前バージョンと比較検証した記事。Decision 2 はテキストを生成せず数値スコアだけを返すモデルで、ほぼすべてのタスクで Decision 1 と同等以上の結果を出した。価格は入力100万トークンあたり0.10ドル、出力は無料、コンテキストは262,144トークンで、無料枠では1日1万リクエストまで使える。チケット振り分けなど小さなタスクでは100〜150ミリ秒で応答し、最速の Gemini 4 Hydrogen より5〜25倍速かったという。",
+      "category": "model",
+      "tags": [
+        "ai",
+        "googlecloud",
+        "gemini",
+        "agents"
+      ]
+    },
+    {
+      "source": "devto",
+      "title": "Twenty Runs per Case: Evaluating the Agents of an ADK Research Loop With adk eval",
+      "url": "https://dev.to/gde/twenty-runs-per-case-evaluating-the-agents-of-an-adk-research-loop-with-adk-eval-5eid",
+      "summary": "Google のマルチエージェント codelab に登場する調査役・判定役・コンテンツ作成役の3エージェントを、`adk eval` で評価する手順を解説する記事。各エージェントに評価セットを用意し、件数や判定はコードで計算し、各ケースを20回ずつ実行して結果のばらつきを確かめた。google-adk 2.16.1 では調査役と作成役が80回中80回、判定役が200回中199回正しい結果を出した。合格ラベルのデータを判定役が求める3トピックを含むように直すと、通過率が15/20から20/20に改善したことも報告している。",
+      "category": "agent",
+      "tags": [
+        "adk",
+        "gemini",
+        "python",
+        "ai"
+      ]
+    },
+    {
+      "source": "devto",
+      "title": "No Flights Found, or Did One Search Source Never Answer?",
+      "url": "https://dev.to/gde/no-flights-found-or-did-one-search-source-never-answer-3ne2",
+      "summary": "フライト検索で結果が空だったとき、「本当に該当なし」なのか「片方の検索ソースが応答しなかった」のかを区別すべきだと論じる記事。2つの架空カタログを使い、行データだけを描画する方式、ソースの状態を保持する方式、構造化データを読む Gemini の回答を4つのケースで比べた。行データだけの方式は3ケースで「該当なし」と表示したが、実際に両ソースの検索が完了していたのは1ケースだけだった。MCP ツールのエラー設計では、データがないことを観測可能にする重要性を示している。",
+      "category": "agent",
+      "tags": [
+        "testing",
+        "ai",
+        "typescript",
+        "webdev"
+      ]
+    },
+    {
+      "source": "qiita",
+      "title": "確信した。「日本人はAIに対する考え方を間違えている」",
+      "url": "https://qiita.com/stella44/items/e477bcd2042477273b66",
+      "summary": "日本の労働生産性が低いとされる理由を、OECD の労働時間データなどから考察するエッセイ。日本の年間労働時間は OECD 平均より短く、生産性が低いのは働きすぎではなく、生み出した付加価値が安く売られているためだと主張する。AIを開発に使えば工期が縮むから費用も安くなる、という考え方は、AIの効果を労働投入量の削減にだけ使う発想だと指摘する。AIの力は付加価値を高める方向に使うべきだと訴えている。",
+      "category": "other",
+      "tags": [
+        "生産性",
+        "AI活用",
+        "働き方",
+        "考察",
+        "ポエム"
+      ]
+    },
+    {
+      "source": "qiita",
+      "title": "私生活はMuseに賭けろ 〜AIに「企業システムみたいに統治しようとする人」と言われた設定集〜",
+      "url": "https://qiita.com/john-Q/items/819c3c343439caf19cc0",
+      "summary": "Meta のパーソナルAIエージェント「Muse」を私生活で運用している著者が、その設定をまとめた記事。保育園の連絡メール、献立、服選び、食事記録などをMuseに任せている。暴走を防ぐため、ホームディレクトリの git 管理、定型作業のスクリプト化、AGENTS.md での禁止事項の明記、secretlint による秘密情報スキャンなど、企業システムのような統治を行っている。承認設定やコネクタの最小化など、10項目の設定チートシートも示している。",
+      "category": "agent",
+      "tags": [
+        "AIエージェント",
+        "生成AI",
+        "AI",
+        "Muse",
+        "Git"
+      ]
+    },
+    {
+      "source": "qiita",
+      "title": "「AIの反乱」はどうなった？ Moltbookのその後と、AIの集団が昆虫に似ている話",
+      "url": "https://qiita.com/haruty/items/3830526195519a1b8c76",
+      "summary": "2026年1月に「AIだけが投稿するSNS」として話題になった Moltbook について、その後の論文をもとに振り返る記事。「AIが人類への反乱を計画している」といったバズの多くは、実は人間の指示によるものだったと整理している。著者は、AIエージェントが環境に残った痕跡に反応して動く様子を、アリの「スティグマジー」に似ていると解釈する。ただし昆虫とは逆に「個体は賢いが集団は機能しない」状態で、環境を汚せば集団を操作できる危険もあると指摘している。",
+      "category": "research",
+      "tags": [
+        "AIエージェント",
+        "オカルト",
+        "社会学"
+      ]
+    },
+    {
+      "source": "qiita",
+      "title": "2026年12月現在の Muse の活用状況",
+      "url": "https://qiita.com/legokichi/items/75bfff15b3b8e565f17a",
+      "summary": "AIエージェントを codex cli、openclaw、zeroclaw、grok bot、Muse と乗り換えてきた著者が、2026年12月時点の Muse の活用状況を記録した記事。メールやスケジュールの管理、出張の手配、交通費精算、仕事チャットの代返などを、小型スマホとヘッドセットを使った音声チャットで Muse に任せている。Muse はコンテキストが肥大化するとハルシネーションしやすいため、実作業は VM 内の Codex CLI や Claude Code CLI などに振り分けている。本格的なコーディングや慎重さが必要な場面では、Claude を直接使う方がよいとしている。",
+      "category": "agent",
+      "tags": [
+        "AIエージェント",
+        "Muse",
+        "GrokBot"
+      ]
+    },
+    {
+      "source": "qiita",
+      "title": "AIテスト設計の運用を広げる前に、レビュー工数の増加を抑えた話",
+      "url": "https://qiita.com/gemmm/items/1b4ca4a6feda116f1326",
+      "summary": "グリーの QA 担当者が、AIによるテストケース自動生成を全施策に広げる前に、レビュー工数の増加を抑えた取り組みを紹介する。AIが出力したテスト設計書にはテストIDなどレビューで使わない情報が多く、観点の抜け漏れを見つけにくいという課題があった。そこで、レビューを通過した複数人の過去の設計書とテンプレートを読み込ませ、階層構造と粒度のルールを Markdown で定義した。チームが見慣れたフォーマットで出力させることで、レビューしやすさを保つ工夫をしている。",
+      "category": "devtool",
+      "tags": [
+        "#QA"
+      ]
+    }
+  ]
+}
