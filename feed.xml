@@ -7,6 +7,13 @@
   <id>https://k-kudo-sori.github.io/aitrendnote/</id>
   <updated>2026-12-17T00:00:00+09:00</updated>
   <entry>
+    <title>2026年12月17日 のWeb速報</title>
+    <link href="https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-17-news.html" />
+    <id>https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-17-news.html</id>
+    <updated>2026-12-17T00:00:00+09:00</updated>
+    <summary>Google が脆弱性発見から修正パッチ作成までこなすサイバーセキュリティ特化モデル「Gemini Titanium」を発表（一般提供はせず、限られたパートナーのみ） / Google DeepMind が判定特化の「Gemini Decision 2」と音楽生成の「Lyria 4」を公開、NVIDIA もオープンな決定モデル「Nemotron 3.5 Decision」を公開 / Anthropic が社内でエージェント約4.3万体を同時に稼働させている実態を公表（従業員約5,300人の約8倍） / Anthropic・OpenAI・Meta が、ロシア軍への偽装勧誘作戦に AI が悪用さ…</summary>
+  </entry>
+  <entry>
     <title>2026年12月17日 のAIトレンド</title>
     <link href="https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-17.html" />
     <id>https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-17.html</id>
@@ -208,12 +215,5 @@
     <id>https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-02.html</id>
     <updated>2026-12-02T00:00:00+09:00</updated>
     <summary>Claudeのプロンプトキャッシュ既定TTL(5分)とGPT(30分)の差で、コーディングエージェントの休憩中の再キャッシュコストが大きく開くという30日間の実測分析 / Zennでは自然言語でE2Eテストを書ける新フレームワーク「e2e」や、エージェントと画面をつなぐ公開仕様AG-UIの採用事例が話題 / DEVではAIエンドポイントの「Denial of Wallet」対策や多重アカウント悪用対策など、AIアプリのコスト防衛がテーマに / 「判断」をLLMから専用の決定モデルに置き換えてコスト1/100・精度向上を実現した業務ワークフロー事例 / Qiitaのアドベントカレンダー初日はR…</summary>
-  </entry>
-  <entry>
-    <title>2026年12月1日 のWeb速報</title>
-    <link href="https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-01-news.html" />
-    <id>https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-01-news.html</id>
-    <updated>2026-12-01T00:00:00+09:00</updated>
-    <summary>Anthropic のアモデイCEOが論考「We Must Pace the Frontier, Part 2」で次世代モデルの事前学習を少なくとも6週間延期（11月→1月）したと表明し、フロンティアAI規制の5原則を提案 / Claude Mythos 5.2 が AWS GovCloud（米国）で検証済みの米公共機関サイバー防衛チーム向けに提供開始 / 中国電信が Ascend 910C 8,192基で学習した 285B MoE のオープンウェイトモデル「Xing4.1-Preview」を Apache-2.0 で公開 / OpenAI の Agent Builder・Prompts A…</summary>
   </entry>
 </feed>

@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-17",
+  "generatedAt": "2026/12/17 8:03:22",
+  "highlights": [
+    "Google が脆弱性発見から修正パッチ作成までこなすサイバーセキュリティ特化モデル「Gemini Titanium」を発表（一般提供はせず、限られたパートナーのみ）",
+    "Google DeepMind が判定特化の「Gemini Decision 2」と音楽生成の「Lyria 4」を公開、NVIDIA もオープンな決定モデル「Nemotron 3.5 Decision」を公開",
+    "Anthropic が社内でエージェント約4.3万体を同時に稼働させている実態を公表（従業員約5,300人の約8倍）",
+    "Anthropic・OpenAI・Meta が、ロシア軍への偽装勧誘作戦に AI が悪用されていた事例を摘発",
+    "GitHub が人間とコーディングエージェントが協働するワークスペース「Noodles」をテクニカルプレビューとして公開"
+  ],
+  "items": [
+    {
+      "source": "websearch",
+      "title": "Google、ライバル各社がハッキングのリスクを検討する中で最強のサイバー AI モデルを発表",
+      "url": "https://www.cnbc.com/2026/12/16/google-gemini-titanium-cybersecurity-ai-wiz.html",
+      "summary": "Google は、脆弱性の発見、悪用できるかの検証、修正パッチの作成までをこなすサイバーセキュリティ特化モデル「Gemini Titanium」を発表した。Wiz の社内テストでは、汎用モデル Gemini 4 Neon が400時間以上スキャンしても新たな欠陥を見つけられなかったコードから、10時間で追加の脆弱性を発見したという。一般提供は行わず、審査を経た少数のパートナーだけが新設の「Fairwind Beacon」プログラムを通じて利用でき、企業向けには Wiz の Red Agent などの製品経由で提供される。",
+      "category": "security"
+    },
+    {
+      "source": "websearch",
+      "title": "Anthropic 社内でのエージェント大規模運用から得られた知見",
+      "url": "https://www.anthropic.com/institute/scaling-agents",
+      "summary": "Anthropic Institute によると、2026年10月時点で Anthropic 社内の主要エージェント基盤では約43,000体のエージェントが同時に稼働しており、従業員約5,300人の約8倍にのぼる。10体以上のチームで動くエージェントの割合は3月の1%から10月には72%に増え、10月の作業量は3月の約200倍になった。また、Claude が主導した AI 研究開発の割合は、2月の1%未満から8月には26%に上昇したとしている。",
+      "category": "agent"
+    },
+    {
+      "source": "websearch",
+      "title": "Gemini Decision 2：最先端の意思決定モデル",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+      "summary": "Google が公開した Gemini Decision 2 は、文章を生成する代わりに、テキスト・画像・音声・動画・PDF の入力に対して、決められた設問の選択肢ごとの確率スコアを1ステップで返すモデル。API のエンドツーエンド遅延は120〜170ms で、Artificial Analysis の Decision Index では首位タイの79を記録した。料金は入力が100万トークンあたり0.10ドル、出力は無料で、Google AI Studio や OpenRouter・LangChain などから利用できる。",
+      "category": "model"
+    },
+    {
+      "source": "websearch",
+      "title": "Lyria 4：音楽生成を「共同制作」へ進化させる",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+      "summary": "Google DeepMind の音楽生成モデル Lyria 4 は、BPM・楽器構成・歌詞を含むタイムスタンプ付きの曲構成を先に組み立ててから、45秒〜5分の楽曲を生成する。特定のパートだけの作り直しやステム（楽器別トラック）の差し替え、ジャンル変換、声質を保ったままの歌詞翻訳に対応し、生成した曲には SynthID の透かしが入る。Google Flow Music と Gemini API で提供が始まり、Gemini アプリでは AI Ultra 加入者向けの早期プレビューとなっている。",
+      "category": "model"
+    },
+    {
+      "source": "websearch",
+      "title": "NVIDIA Nemotron 3.5 Decision が AI エージェントに高速かつ正確な意思決定をもたらす",
+      "url": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/",
+      "summary": "NVIDIA は、エージェント向けのオープンな80億パラメータの決定モデル「Nemotron 3.5 Decision」を公開した。RTX PRO 6000 1枚での1判定あたりの遅延は中央値で約18msで、50億〜100億パラメータ級のモデルの中で最も低いとしている。Hugging Face（NVFP4/BF16）、OpenRouter、SageMaker JumpStart、NIM などで利用でき、vLLM・SGLang・llama.cpp を使ったローカル実行にも対応する。",
+      "category": "model"
+    },
+    {
+      "source": "websearch",
+      "title": "ロシアのウクライナ戦争に向けた偽装勧誘作戦での Claude の悪用を阻止",
+      "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+      "summary": "Anthropic は、モスクワのソフトウェア会社 Skala Technologies を隠れみのにした、外国人をロシア軍へ勧誘する作戦で Claude が悪用されていたことを公表し、関連する少なくとも12のアカウントを停止した。この作戦はジンバブエやコンゴ民主共和国などの求職者に非戦闘職と偽って勧誘しており、Claude は給与計算やダッシュボード、勧誘対象者の位置情報を追跡するアプリの開発といった裏方業務に使われていた。OpenAI と Meta もそれぞれ関連アカウントを停止・削除した。",
+      "category": "security"
+    },
+    {
+      "source": "websearch",
+      "title": "GitHub Noodles がテクニカルプレビューに",
+      "url": "https://blog.github.com/changelog/2026-12-15-github-noodles-in-technical-preview/",
+      "summary": "GitHub は、人間とコーディングエージェントが協働するワークスペース「Noodles」をテクニカルプレビューとして公開した。意思決定の記録、クリックして試せる HTML プロトタイプ、共有 Markdown ページ、Issue と連動したチェックリスト、ホワイトボードの機能を備える。ローカルのコーディングエージェントは、MCP サーバーを含む Noodles プラグインから接続でき、現在は招待制で利用できる。",
+      "category": "devtool"
+    }
+  ],
+  "slug": "2026-12-17-news"
+}
