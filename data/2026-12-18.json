@@ -1,0 +1,224 @@
+{
+  "date": "2026-12-18",
+  "generatedAt": "2026/12/18 7:03:54",
+  "highlights": [
+    "Anthropicが「Claude Conjectures」を発表。Claudeエージェントが公開ゲノムデータから見出した生物学の候補発見を公開し、最大1億ドルの研究助成を提供",
+    "1Passwordの自動入力メニューが、氏名・メールアドレス・カード番号の一部を任意のWebページに漏らしていた脆弱性が報告された",
+    "RenovateのPRでCIが回り続け、週末だけでVertex AIの料金が約15万円に膨らんだ事例が共有された",
+    "MCPの活用事例が続く（Cloudflare公式MCPでの不正アクセス調査、microCMS MCPでのRunbook自動作成、MCP Appsのデモ）",
+    "AIエージェントにAWS CLIを実行させる際、ssoのprofileを制限するだけでは権限を絞り切れない落とし穴が解説された"
+  ],
+  "items": [
+    {
+      "source": "hackernews",
+      "title": "AI companies said the quiet part out loud",
+      "url": "https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud",
+      "summary": "「AIはまもなく人間を超える」と繰り返すテック企業CEOの誇張した発言の裏側を考察したエッセイ。筆者は、実行能力は急速に伸びているが、人間の判断を置き換える段階には至っていないと指摘する。大手4社の今年の設備投資は7,250億ドル（前年比77%増）に達する一方、DeepSeekなどの中国製オープンモデルが価格で攻勢をかけ、利用者がモデルを乗り換えやすく囲い込みも弱い。こうした状況から、過激な発言は兆ドル規模の企業評価を正当化したいという、ビジネスモデルへの不安の表れではないかと論じている。",
+      "category": "product",
+      "points": 34,
+      "comments": 22
+    },
+    {
+      "source": "hackernews",
+      "title": "Claude Conjectures",
+      "url": "https://www.anthropic.com/conjectures",
+      "summary": "Anthropicは、Claudeのエージェント群が公開ゲノムデータを分析して得た生物学の候補発見を、オープンカタログ「Claude Conjectures」として公開した。分子生物学チームは過去2か月で数万件の候補を生み出し、その中から有望な数百件を厳選して根拠とともに掲載している。研究者はカタログで各候補の根拠を確認し、関心のあるテーマを検証できる。あわせて、これらを追究する研究者向けに最大1億ドルの助成金を用意すると発表した。",
+      "category": "research",
+      "points": 384,
+      "comments": 222
+    },
+    {
+      "source": "hackernews",
+      "title": "Sprites (YC W22) is hiring an AI harness engineer in San Francisco",
+      "url": "https://www.workatastartup.com/jobs/131519",
+      "summary": "本文取得失敗。タイトルから、Y Combinator出身のSpritesがサンフランシスコ勤務の「AIハーネスエンジニア」を募集している求人投稿とみられる。取得できたのは解析用スクリプトのみで、職務内容などの詳細は確認できなかった。",
+      "category": "other",
+      "comments": 1
+    },
+    {
+      "source": "hackernews",
+      "title": "1Password autofill leaked name, email and partial card numbers",
+      "url": "https://www.terra.security/blog/1leak-1password-autofill-leak",
+      "summary": "1Passwordのブラウザ拡張の自動入力メニューが、保管庫のロック解除中に、閲覧中の任意のWebページへ氏名・メールアドレス・保存カード番号の先頭と末尾4桁を漏らしていたとセキュリティ研究者が報告した。ページからメニューの中身は見えないが、入力した推測文字列に応じてメニューの高さが変わることを手がかりに、情報を1文字ずつ推定できる仕組みだった。カード番号と氏名の漏えいはそれぞれ8.12.48.25と8.12.50.20で修正されたが、メールアドレスは初期設定のままだと今も漏れる。研究者は拡張機能の更新と、自動入力候補にメール・ユーザー名を表示する設定の無効化を勧めている。",
+      "category": "security",
+      "points": 195,
+      "comments": 100
+    },
+    {
+      "source": "hackernews",
+      "title": "Ask HN: Google disabled my company's billing mail out of the blue",
+      "url": "https://news.ycombinator.com/item?id=50936177",
+      "summary": "サブスクリプションや請求の受け口だった会社のGoogleアカウント（Geminiも契約中）が突然停止され、SMS認証が繰り返されるせいで異議申し立てすらできないという相談投稿。このアカウントのOAuthでログインしていた複数のサービスにも入れなくなり、高額なサブスクリプションの解約も請求メールの受信もできない状態だという。Google Oneへの電話やBBBへの苦情も定型回答で終わり、コミュニティに助言を求めている。巨大プラットフォームにアカウントを集約するリスクを示す事例として注目を集めた。",
+      "category": "other",
+      "points": 561,
+      "comments": 217
+    },
+    {
+      "source": "zenn",
+      "title": "E2EをAIに丸投げする前の整備",
+      "url": "https://zenn.dev/levtech/articles/c022b2c9d5c019",
+      "summary": "E2EテストをAIに任せて量を増やしたいが、文書に書いた規約は違反コードができてからでないと見つからず、残った違反を次の書き手（人間でもAIでも）が手本にしてしまうという課題を扱う。対策として、規約を人が読む文書から、型（コンパイル時）やlint（実行時）で違反がエラーになる仕組みへ移す方針を説明している。Playwright + TypeScriptで複数プロダクトの共通構造を使う前提で、テストケースにSQLを直接書かない、固定秒数の待機を使わないといった規約を機械的に守らせる設計を解説している。",
+      "category": "devtool"
+    },
+    {
+      "source": "zenn",
+      "title": "週明けに出勤したら、CI の LLM 料金が 15 万円になっていた",
+      "url": "https://zenn.dev/timetree/articles/ci-llm-cost-weekend-loop",
+      "summary": "TimeTreeの開発用Google Cloudプロジェクトで、週末にVertex AIの呼び出しが急増し、11/28の1日だけで約15万円の請求が発生した事例。調べると、Renovateが作った脆弱性対応の依存更新PR 2本でCIが約25時間に1,586回実行され、そのたびにLLMを呼ぶテストが走っていた。記事では原因の特定までの経緯と、CIでLLMを呼ぶ際の実行回数やコストを抑える対策を紹介している。",
+      "category": "infra"
+    },
+    {
+      "source": "zenn",
+      "title": "AIにAWS CLIを実行させるときaws sso loginのprofileさえ制限すれば安心だと思っていたがそんなことはなかった",
+      "url": "https://zenn.dev/genda_jp/articles/62d965b8a9fc1c",
+      "summary": "IAM Identity Centerで同じアカウントにReadOnlyとAdministratorの許可セットが割り当てられている環境で、AIエージェントに読み取り専用のprofileだけを使わせても安全とは限らないことを解説する。aws sso loginで発行されるSSOセッションのトークンは、同じsso-sessionを共有する別のprofile（管理者権限）でも使えてしまうため、権限を絞ったつもりでも抜け道が残る。AIにAWS CLIを実行させる際の権限の分け方と、その注意点をまとめている。",
+      "category": "security"
+    },
+    {
+      "source": "zenn",
+      "title": "平成13年生まれの僕が、赤ちゃんの時にChatGPTを作るなら",
+      "url": "https://zenn.dev/bocek/articles/037e2b8c79b53c",
+      "summary": "2001年生まれの筆者が、自分が赤ちゃんだった頃の技術だけで「ChatGPT風」のWebサービスを作ってみた記事。当時のLinuxを仮想マシンに入れ、当時のApacheとPerl CGIで動かし、当時のブラウザで表示している。IE6やWindows XPが登場した2001年の時代背景と、Perl CGI・PHPなど当時のWeb開発の主な系統を整理しながら、普段はClaude CodeやCodexに頼る世代の視点から昔の開発を体験している。",
+      "category": "other"
+    },
+    {
+      "source": "zenn",
+      "title": "Cloudflare 公式 MCP サーバーを Claude につないで、不正アクセスの調査を一度の質問で済ませる",
+      "url": "https://zenn.dev/nanasess/articles/cloudflare-mcp-claude",
+      "summary": "Cloudflareが公式に提供するMCPサーバーをclaude.aiやClaude Desktopにつなぎ、「どんな不正アクセスが来ているか」と聞くだけでセキュリティイベントを集計・分析させる手順を紹介する。Cloudflareは複数のMCPサーバーを公開しているが、DNS・WAF・Workers・R2など2,500以上のAPIを扱える統合版のMCPサーバー1つで足りると整理している。これまでダッシュボードを何画面も行き来していた調査が、一度の質問で済むようになったという。ChatGPTからCloudflare公式プラグインで同じMCPサーバーを使う方法もあわせて紹介している。",
+      "category": "agent"
+    },
+    {
+      "source": "devto",
+      "title": "Will MCP Apps Kill the Web? Let's Find Out (Live Demo🚀)",
+      "url": "https://dev.to/sylwia-lask/will-mcp-apps-kill-the-web-lets-find-out-live-demo-1dp2",
+      "summary": "MCP（Model Context Protocol）を拡張し、AIツールが会話の中で操作できるHTMLのUIを返せるようにする「MCP Apps」を解説する記事。UIはホストやMCPサーバーと双方向にやり取りできる。筆者は架空のリゾートホテル「UNPLUGGED Resort」のMCPサーバーを作り、GitHubで公開するとともにCloudflare Workers上のライブエンドポイントを用意して、ChatGPTなどにつないで試せるようにしている。MCP Appsがブラウザ中心のWebに取って代わるのかを、歴史的な経緯も交えて考察している。",
+      "category": "agent",
+      "tags": [
+        "ai",
+        "mcp",
+        "agents",
+        "webdev"
+      ]
+    },
+    {
+      "source": "devto",
+      "title": "The Third Cup: Less Is More",
+      "url": "https://dev.to/thethirdcup/the-third-cup-less-is-more-2005",
+      "summary": "カフェを舞台にした全7回の連作エッセイの最終回。チェスの対局を題材に、問題が起きるたびにルールを足して複雑になっていく組織やシステムを批判している。修正のたびにルールが増えるなら何かを手放すべきだという「Less Is More」の考え方を、物語の形で示している。AIやITの現場に共通する、過剰なルールや仕組みの複雑さへの問いかけとなっている。",
+      "category": "other",
+      "tags": [
+        "discuss",
+        "ai",
+        "programming",
+        "writing"
+      ]
+    },
+    {
+      "source": "devto",
+      "title": "Does a Second Gemini Agent Improve Travel Disruption Triage?",
+      "url": "https://dev.to/gde/does-a-second-gemini-agent-improve-travel-disruption-triage-72e",
+      "summary": "旅行の遅延・欠航アラートの判定で、2つ目のGeminiエージェントにレビューさせると精度が上がるかを検証した記事。実行可能なルール、Geminiの1回目の判定、2つ目のGeminiによるレビューの3方式を8件の合成イベントで比較したところ、いずれも期待どおり3件のアラートと5件の非通知を出した。レビュー役のエージェントは判定を1つも変えず、精度向上なしに処理時間が約13秒増えただけだった。境界条件が明確な判定では、エージェントを重ねる前に決定的なルールで足りるかを確かめるべきだと示唆している。",
+      "category": "agent",
+      "tags": [
+        "ai",
+        "gemini",
+        "testing",
+        "typescript"
+      ]
+    },
+    {
+      "source": "devto",
+      "title": "I Trapped an AI Agent in a Dungeon. Every Decision Costs Tokens. 🏰",
+      "url": "https://dev.to/holasoymalva/i-trapped-an-ai-agent-in-a-dungeon-every-decision-costs-tokens-18h7",
+      "summary": "DEV.toのSentry Agent Tracing Challengeへの応募作で、自律型AIエージェントがトークン予算の制約下でどう振る舞うかを調べるオープンソースのダンジョン探索ゲーム「DungeonBench」を紹介している。エージェントは地図なしで、限られた体力、6つのツール、3万トークンの予算だけを持って出口を探す。移動・失敗・記憶など、あらゆる判断にトークンを消費する設計になっている。Sentryのエージェントトレーシングで、エージェントの意思決定の過程を可視化・分析している。",
+      "category": "agent",
+      "tags": [
+        "devchallenge",
+        "sentrychallenge",
+        "ai",
+        "opensource"
+      ]
+    },
+    {
+      "source": "devto",
+      "title": "Your Type Is Not Your Contract",
+      "url": "https://dev.to/kenwalger/your-type-is-not-your-contract-5c4j",
+      "summary": "型システムが保証できることと、できないことを整理する記事。例えば金額を足すJavaのメソッドは型としては正しくても、100ドルと100ユーロを足して200を返せば結果は無意味になる。型安全性はプログラムの性質であり、ビジネス上の正しさは意図した契約に対する振る舞いの性質だと区別している。型だけに頼らず、契約を明示的に表現・検証することの重要性を説いており、AIが生成したコードのレビューにも通じる視点となっている。",
+      "category": "devtool",
+      "tags": [
+        "typescript",
+        "programming",
+        "architecture",
+        "ai"
+      ]
+    },
+    {
+      "source": "qiita",
+      "title": "確信した。「日本人はAIに対する考え方を間違えている」",
+      "url": "https://qiita.com/stella44/items/e477bcd2042477273b66",
+      "summary": "「日本の労働生産性は低い」という通説を、日本生産性本部やOECDのデータで検証したエッセイ。日本の年間労働時間（1,598時間）はOECD平均（1,736時間）より短いため、生産性の低さの原因は働きすぎではなく、生み出す付加価値が低く評価されていることだと論じる。良いものを安く売っているという問題意識から、AIを単なる省力化の道具ではなく付加価値を高める手段として捉えるべきだと主張している。",
+      "category": "other",
+      "tags": [
+        "生産性",
+        "AI活用",
+        "働き方",
+        "考察",
+        "ポエム"
+      ]
+    },
+    {
+      "source": "qiita",
+      "title": "非エンジニアが「デキるふり」できた n8n × AI活用法",
+      "url": "https://qiita.com/shin_otsuka/items/bd5f25eec227ba6a4516",
+      "summary": "非エンジニアの事業推進担当者が、営業メンバーから頼まれて業界ニュースを毎日Slackへ自動投稿する仕組みをn8nで作った体験記。社内の前例を参考に、n8nの設定方法からプロンプトまでGeminiに質問しながら進め、約30分で土台が完成した。テスト結果の精度が今ひとつだったため、ノイズを除外する指示を工夫して改善した過程も紹介している。",
+      "category": "agent",
+      "tags": [
+        "n8n",
+        "AI",
+        "自動化"
+      ]
+    },
+    {
+      "source": "qiita",
+      "title": "microCMS初体験！Claude Code × microCMS MCPでAWS障害対応Runbook（手順書）の自動起票パイプラインを作ってみた",
+      "url": "https://qiita.com/KyoyaNishida/items/50e272692d795cac4fce",
+      "summary": "障害対応の手順書（Runbook）を書くのが苦手なインフラエンジニアが、ヘッドレスCMSのmicroCMSと公式MCPサーバーをClaude Codeにつなぎ、手順書の下書きを自動で登録するパイプラインを作った記事。無料アカウントでのAPI設計、MCPの接続、障害対応メモからの下書き登録、Agent Skillsによる起票手順の固定までを順に解説している。一番の学びとして、AIに任せる範囲をmicroCMSの権限と下書き機能で制御できる点を挙げている。",
+      "category": "agent",
+      "tags": [
+        "microCMS",
+        "MCP",
+        "ClaudeCode",
+        "AWS",
+        "障害対応"
+      ]
+    },
+    {
+      "source": "qiita",
+      "title": "ヘルシープログラマで振り返るエンジニアの健康習慣",
+      "url": "https://qiita.com/evesquare/items/b534b0b4707f65b3ffdf",
+      "summary": "AIにコードを書かせる場面が増え、生成された差分を読んだりエージェントの出力を待ったりして座り続ける時間はむしろ長くなっているという問題意識から、書籍『ヘルシープログラマ』をもとに健康習慣を見直す記事。腰痛・手首の痛み・眼精疲労などのチェック項目と、2〜4問で答えられる自己診断フローを用意している。診断タイプごとに、60分おきに立ち上がるといった小さな習慣から始める方法を提案している。",
+      "category": "other",
+      "tags": [
+        "健康",
+        "習慣化",
+        "AIエージェント",
+        "パーソナルAI"
+      ]
+    },
+    {
+      "source": "qiita",
+      "title": "ExastroのAIアシスタントに任せたAnsibleの作業を、実行前・実行中・実行後に確かめる手順",
+      "url": "https://qiita.com/Exastro-community/items/8c8974966d4660691e0e",
+      "summary": "運用自動化基盤Exastro v2.10のAIアシスタント（Claude Opus 5.5を利用）にAnsibleの作業を任せ、その内容を実行前・実行中・実行後に人が確かめる手順を解説する記事。AIアシスタントが作る作業はMovement・Playbook・パラメータシートという決まった形で登録され、Exastroのジョブとして実行されるため、各段階で内容を確認できる。作業の中身が見えないままAIに任せることのリスクを避け、本番作業を任せてよいか判断するための方法を示している。",
+      "category": "agent",
+      "tags": [
+        "Exastro",
+        "Ansible",
+        "運用自動化",
+        "AIエージェント",
+        "systemd"
+      ]
+    }
+  ]
+}
