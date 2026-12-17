@@ -1,0 +1,56 @@
+{
+  "date": "2026-12-18",
+  "generatedAt": "2026/12/18 8:03:41",
+  "highlights": [
+    "Google がサイバー防衛特化のフロンティアモデル「Gemini Titanium」を審査制で公開",
+    "Google が全二重音声モデル「Gemini Live Duplex 1」と70言語超対応の「Gemini Live 1」を発表",
+    "Replit がオープンソースのコーディングエージェント Cline を買収（同社最大の買収）",
+    "FTC、子ども向け Gemini の既定有効化をめぐり Google に過去最高の10億ドル支払いを要求",
+    "Meta が音声付き動画生成「Muse Video 2」と「Muse Image 2」を公開"
+  ],
+  "items": [
+    {
+      "source": "websearch",
+      "title": "Gemini Titanium でフロンティアのサイバー防衛を前進させる",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "summary": "Google は脆弱性発見・パッチ作成・マルウェア解析・AIレッドチーミングなどに特化したサイバーセキュリティ用フロンティアモデル「Gemini Titanium」を発表した。利用は審査を経た重要インフラ事業者・同盟国政府・認定レッドチーム等に限定される新しい「Fairwind Beacon」ティア経由で、料金は入力100万トークンあたり6ドル・出力30ドル。Chrome のセキュリティチームによる社内評価では、未知の脆弱性140件を含め同クラスの競合モデルの5倍の検証済み脆弱性を発見したとしている。",
+      "category": "security"
+    },
+    {
+      "source": "websearch",
+      "title": "Gemini Live 1 と Gemini Live Duplex 1 で自然な会話のフロンティアを押し広げる",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+      "summary": "Google は話しながら音声・映像を同時に処理できる初の全二重（フルデュプレックス）モデル「Gemini Live Duplex 1」と、70以上の言語に対応する本番向け音声エージェント用モデル「Gemini Live 1」を発表した。Duplex 1 は主に英語向けに最適化され、Artificial Analysis の Speech-to-Speech Index で1位に登場したという。両モデルは Google AI Studio と Live Interactions API で利用でき、キャッシュ済み入力トークンは95%割引となる。",
+      "category": "model"
+    },
+    {
+      "source": "websearch",
+      "title": "Replit、エンタープライズの AI ソフトウェア開発を加速するため Cline を買収",
+      "url": "https://replit.com/news/replit-acquires-cline",
+      "summary": "Replit は、1,500万以上のダウンロードと10万人超の日次アクティブユーザーを持つオープンソースの AI コーディングエージェント Cline の開発元を買収したと発表した。同社にとって過去最大かつ4件目の買収で、Cline のチームは全員 Replit に合流する。Cline は Apache 2.0 ライセンスのオープンソースとして継続し、Replit のクラウド基盤にオンプレミス実行の選択肢を加えるとしている。",
+      "category": "devtool"
+    },
+    {
+      "source": "websearch",
+      "title": "FTC、児童プライバシー法違反の訴えを和解するため Google に過去最高の10億ドルの支払いを要求",
+      "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law",
+      "summary": "米連邦取引委員会（FTC）は、Google が13歳未満の子どもに対し保護者への十分な通知や同意なしに Gemini と検索の Gemini 搭載機能を既定で有効にしたとして、COPPA 違反で過去最高となる10億ドルを支払わせる和解案を発表した。提案された命令では、13歳未満向けに AI チャットモードのない検索の提供、同意のない個人データの削除、保護者による Gemini のオン/オフ管理などを求めている。命令案はカリフォルニア北部地区連邦地裁に提出されており、裁判所の承認が必要となる。",
+      "category": "security"
+    },
+    {
+      "source": "websearch",
+      "title": "Muse の新しい画像・動画機能で物語を伝えよう",
+      "url": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/",
+      "summary": "Meta は動画・画像の生成と編集のための新モデル「Muse Video 2」と「Muse Image 2」を発表した。Muse Video 2 は同期した音声付きで最長30秒のクリップを生成でき、既存クリップの延長や、1回のリクエストからの複数シーン動画の作成にも対応する。Instagram や WhatsApp などの Meta AI、広告向けツールで順次利用でき、開発者は Meta Model API と Muse Code から利用できる。",
+      "category": "model"
+    },
+    {
+      "source": "websearch",
+      "title": "Anthropic Economic Index レポート：Undercurrents（底流）",
+      "url": "https://www.anthropic.com/research/economic-index-december-2026-report",
+      "summary": "Anthropic は最新の Economic Index レポートで、AI の影響を受けやすい産業の労働生産性が2022年末以降20%超伸びた一方、それ以外の産業は3%にとどまると報告した（AI だけが原因ではない可能性も指摘）。AI への曝露度による失業率や賃金の差には、現時点で目に見える影響は表れていないとしている。調査対象の労働者が「AI が単独でこなせる」と見積もる業務の割合は4月の36%から44%に上昇した。",
+      "category": "research"
+    }
+  ],
+  "slug": "2026-12-18-news"
+}
