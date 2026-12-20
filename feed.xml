@@ -5,7 +5,14 @@
   <link href="https://k-kudo-sori.github.io/aitrendnote/feed.xml" rel="self" />
   <link href="https://k-kudo-sori.github.io/aitrendnote/" />
   <id>https://k-kudo-sori.github.io/aitrendnote/</id>
-  <updated>2026-12-18T00:00:00+09:00</updated>
+  <updated>2026-12-21T00:00:00+09:00</updated>
+  <entry>
+    <title>2026年12月21日 のAIトレンド</title>
+    <link href="https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-21.html" />
+    <id>https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-21.html</id>
+    <updated>2026-12-21T00:00:00+09:00</updated>
+    <summary>Gemini Web アプリで他人のチャットタイトルを認証なしで取得できた脆弱性が報告（$31,337 の報奨金） / Anthropic が形式検証可能な Rust 風の新言語「Rattle」を公開、国内でも早速検証記事 / Claude Code Projects・Gemini Agent など、クラウドで並列・自律実行するエージェント機能の実機レビューが相次ぐ / GitHub Copilot code review の Adaptive / Max が GA、12/31 まで30%オフ / AI 判断の監査ログやオンデバイス LLM など、プライバシー・説明責任を意識した実装事例</summary>
+  </entry>
   <entry>
     <title>2026年12月18日 のWeb速報</title>
     <link href="https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-18-news.html" />
@@ -208,12 +215,5 @@
     <id>https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-03-news.html</id>
     <updated>2026-12-03T00:00:00+09:00</updated>
     <summary>Google が低遅延の音声モデル Gemini 4 Live / Live Translate を発表 / Ai2 がオープンなビジュアルWebエージェント MolmoWeb 2 を公開 / Mistral がオープンウェイトのマルチモーダル埋め込みモデルを公開</summary>
-  </entry>
-  <entry>
-    <title>2026年12月3日 のAIトレンド</title>
-    <link href="https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-03.html" />
-    <id>https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-03.html</id>
-    <updated>2026-12-03T00:00:00+09:00</updated>
-    <summary>AIによる暗号・数学的進展への対応、AI前提の言語/テスト/形式検証など開発基盤の変化 / Claude Code・MCP・AG-UI・ハーネスなどエージェント運用ノウハウが多数 / AI時代の働き方・思考力への省察記事も目立つ</summary>
   </entry>
 </feed>
