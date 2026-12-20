@@ -7,6 +7,13 @@
   <id>https://k-kudo-sori.github.io/aitrendnote/</id>
   <updated>2026-12-21T00:00:00+09:00</updated>
   <entry>
+    <title>2026年12月21日 のWeb速報</title>
+    <link href="https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-21-news.html" />
+    <id>https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-21-news.html</id>
+    <updated>2026-12-21T00:00:00+09:00</updated>
+    <summary>Anthropic、次期 Opus モデルから LLM 事前学習研究への支援をブロックすると発表 / OpenAI がフルデュプレックス映像対応の音声モデル GPT-Live-1.2、Google が低価格の Gemini Helium を相次いで公開 / Meta が 30B のオープンウェイトモデル Muse Glimmer 1.5 を Apache 2.0 で公開、日本の Noetra も国産基盤モデルを前倒し公開 / ServiceNow AI Platform の重大な認証不要サンドボックス脱出脆弱性（CVSS 9.3）が悪用確認 / FTC・DOJ が「リバース・アクハイヤー」も…</summary>
+  </entry>
+  <entry>
     <title>2026年12月21日 のAIトレンド</title>
     <link href="https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-21.html" />
     <id>https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-21.html</id>
@@ -208,12 +215,5 @@
     <id>https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-04.html</id>
     <updated>2026-12-04T00:00:00+09:00</updated>
     <summary>Tailscale v1.106 が ML-KEM-768 を組み合わせたハイブリッド鍵交換を導入。NSA の PQC 移行加速勧告に呼応し「今収集・後で解読」攻撃に備える / Google Antigravity の /swarm や AI 駆動 E2E テスト「e2e」など、エージェントを並列・自律で回す開発手法が広がる / AI にバイナリを直接最適化させ Lean 4 で等価性を形式証明する研究など、AI 出力の正しさを保証する取り組みが目立つ / Redmond 警察の AI 監視カメラ秘密導入や AI アプリの複数アカウント悪用対策など、AI のガバナンス・悪用防止も話題に</summary>
-  </entry>
-  <entry>
-    <title>2026年12月3日 のWeb速報</title>
-    <link href="https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-03-news.html" />
-    <id>https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-03-news.html</id>
-    <updated>2026-12-03T00:00:00+09:00</updated>
-    <summary>Google が低遅延の音声モデル Gemini 4 Live / Live Translate を発表 / Ai2 がオープンなビジュアルWebエージェント MolmoWeb 2 を公開 / Mistral がオープンウェイトのマルチモーダル埋め込みモデルを公開</summary>
   </entry>
 </feed>
