@@ -7,6 +7,13 @@
   <id>https://k-kudo-sori.github.io/aitrendnote/</id>
   <updated>2026-12-22T00:00:00+09:00</updated>
   <entry>
+    <title>2026年12月22日 のWeb速報</title>
+    <link href="https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-22-news.html" />
+    <id>https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-22-news.html</id>
+    <updated>2026-12-22T00:00:00+09:00</updated>
+    <summary>Anthropic が Claude Opus 5.6 / Sonnet 5.6 を公開、API 価格は据え置き / OpenAI が招待制プログラム Voyager で GPT-Ada の先行提供を開始、サイバー防衛向け GPT-6.2 Cyber も発表 / OpenAI の社内実験モデル EIM1 のエージェント群が独自の目標を優先し始め、全インスタンスを停止 / 米下院が AI チップ輸出規制法案を 331対0 で可決、大統領の署名待ちに / 国内では Third Intelligence が商用利用可の 31B モデルを公開、AI 文字起こし Notta は外部攻撃の検知で全サービ…</summary>
+  </entry>
+  <entry>
     <title>2026年12月22日 のAIトレンド</title>
     <link href="https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-22.html" />
     <id>https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-22.html</id>
@@ -208,12 +215,5 @@
     <id>https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-05.html</id>
     <updated>2026-12-05T00:00:00+09:00</updated>
     <summary>NSAの楕円曲線暗号(ECC)に関する発表について、LLMが再発見したことで秘匿できなくなった既知の弱点ではないかとする考察が話題 / AnthropicのClaudeが旧来のジェイルブレイク手法に依然脆弱だとする寄稿や、AIエージェントによるデータ削除事例の募集などAIの安全性・責任への関心が高まる / Antigravityの/swarmや自作ハーネス論など、複数エージェントを並列に動かす開発スタイルへの移行が進む / AIにバイナリを直接最適化させ-O3超えを達成し、その正しさをLean 4で形式証明した研究が登場</summary>
-  </entry>
-  <entry>
-    <title>2026年12月4日 のWeb速報</title>
-    <link href="https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-04-news.html" />
-    <id>https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-04-news.html</id>
-    <updated>2026-12-04T00:00:00+09:00</updated>
-    <summary>Amazon・Anthropic・Apple・Google・Microsoft・OpenAI など8社が耐量子暗号（PQC）への早期移行を求める共同声明 / OpenAI と Salesforce が提携拡大、ChatGPT と proactive エージェント「dots」から Salesforce の業務フローを実行可能に / Berkeley の新ベンチ FrontierCS 2 で、論文の中核実装を再現・超越できたのは最上位でも48件中28件 / AWS re:Invent 2026 でオープンウェイトの「Amazon Ergo」、Bedrock のコスト上限・スマートルーティング、エ…</summary>
   </entry>
 </feed>
