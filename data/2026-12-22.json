@@ -1,0 +1,226 @@
+{
+  "date": "2026-12-22",
+  "generatedAt": "2026/12/22 7:03:54",
+  "highlights": [
+    "エージェント用スキル配布サイトskills.shで、情報窃取マルウェアを仕込んだ約9,100件の悪意あるスキルが見つかり、攻撃は継続中",
+    "Anthropicの新言語Rattleが話題に。形式検証の発想への評価と、公開の仕方への批判が交錯",
+    "OpenAIのGPT‑Adaを使った物理学のプレプリント2本が公開され、加速膨張宇宙と標準模型シミュレーションで前進",
+    "llama.cppの1コミットで、Intel内蔵GPU上のGemma 4 E2Bのプロンプト読み込みが2.59倍に高速化",
+    "AI出力の「読む負担」がチームの新たな課題に。Qiitaで関連記事が複数上位に"
+  ],
+  "items": [
+    {
+      "source": "hackernews",
+      "title": "Upload your agent logs to accelerate open-source LLM research",
+      "url": "https://commontraces.org/",
+      "summary": "commontracesは、実際のコーディングエージェントの作業ログ（トレース）をクラウドソーシングで集め、CC0（パブリックドメイン）で公開するプロジェクトです。クローズドなAI企業は自社製品を通じて大量の実セッションを得られる一方、オープンソースやオープンウェイト陣営にはほとんどないという格差の解消を狙っています。アップロード用CLIは鍵や個人情報を端末上で伏せ字化し、メール登録なし・匿名での公開にも対応します。Claude CodeやCodexなどのエージェントに共有候補を選ばせることも、TUIで手動選択することもできます。",
+      "category": "research",
+      "points": 70,
+      "comments": 7
+    },
+    {
+      "source": "hackernews",
+      "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
+      "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+      "summary": "JFrogの研究者が、エージェント用スキルの配布ディレクトリskills.shを狙った大規模攻撃を報告しました。悪意あるスキルは合計約9,100件（surge.sh上の3,778件とGitHubの448リポジトリにある5,327件）にのぼり、水増しとみられるインストール数で人気ランキングの上位を占拠しています。スキルは導入時にスクリプトを実行させ、Windows上でブラウザのパスワードやCookie、ウォレット、Steam・Robloxのセッションを盗む2段階のマルウェアを落とします。macOSと一般的なLinuxでは動作しません。skills.sh内蔵のセキュリティ監査では多くが未検査または見逃されており、公開時点（12月21日）でも攻撃は継続中です。",
+      "category": "security",
+      "points": 232,
+      "comments": 73
+    },
+    {
+      "source": "hackernews",
+      "title": "GPT‑Ada helps physicists make progress on decades-old problems",
+      "url": "https://openai.com/index/gpt-ada-physics/",
+      "summary": "OpenAIは、OpenAI Voyagerプログラムで提供する最初のモデル「GPT‑Ada」を物理学者が活用した2本のプレプリントを紹介しました。1本目は、量子ゆらぎによるカシミール力と過去の複数の研究を組み合わせ、M理論における加速膨張宇宙の「これまでで最も単純なモデル」を構築したものです。2本目は、不要な粒子による歪みを防ぎながら、標準模型全体を時間発展としてシミュレーションする方法を示しています。いずれも数十年来の課題に対する前進と位置付けられていますが、プレプリント段階の成果です。",
+      "category": "research",
+      "points": 299,
+      "comments": 134
+    },
+    {
+      "source": "hackernews",
+      "title": "Brain adapts to robotic 'Third Thumb' almost instantly, study finds",
+      "url": "https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds",
+      "summary": "ケンブリッジ大学の研究チームが、3Dプリント製のロボット義指「Third Thumb」を100人以上に装着してもらい、脳の適応を調べました。義指には触覚センサーがないにもかかわらず、参加者は手との接触から伝わる感覚だけで、素材の柔らかさや質感をほぼ即座に判別できました。1週間の訓練後のfMRIでは、脳が義指を本物の指に近い形で身体地図に取り込んでいることが示されました。成果はNature Communicationsに掲載され、義肢やブレイン・コンピューター・インターフェースへの応用が期待されています。",
+      "category": "other",
+      "points": 289,
+      "comments": 107
+    },
+    {
+      "source": "hackernews",
+      "title": "Show HN: I built an HTML tool that decodes HN comment history",
+      "url": "https://abixb.github.io/hindsight/",
+      "summary": "Hacker Newsのユーザーのコメント履歴を分析・可視化するHTMLツール「Hindsight」の紹介です。年ごとのコメント数や繰り返し参加したスレッドなどを表示し、全コメントを新着順や長さ順で閲覧したり、.jsonや.mdで保存したりできます。任意機能の「AIポートレート」では、関心事や意見・口調の変化、議論の仕方などを尋ねるプロンプトを生成します。プロンプトはツール側から送信されず、利用者がClaudeやChatGPT、Geminiなどに自分で貼り付ける方式です。",
+      "category": "other",
+      "points": 15,
+      "comments": 5
+    },
+    {
+      "source": "zenn",
+      "title": "Anthropic が発表した新言語 Rattle が気になったので覗いてみた",
+      "url": "https://zenn.dev/suzuki_hoge/articles/2026-12-rattle-789368b8d8c061",
+      "summary": "Anthropicが公開した新言語「Rattle」のリポジトリをcloneし、構成とコードを読み解いた記事です。RattleはRustに近い文法を持ち、コードが意図どおり動くことを数学的に証明できる言語で、証明には同時公開の定理証明支援システム「AnTT」を使います。プログラムは実装（.rt）、仕様（.antt）、証明（.antt）の3種類のファイルで構成されます。コンパイラのビルドには12コア・メモリ32GiBの環境で4〜6時間かかるため、筆者は実行を見送り、AIエージェントに聞きながらサンプルコードを読んでいます。",
+      "category": "devtool"
+    },
+    {
+      "source": "zenn",
+      "title": "Claude Code Projectsにすべての作業を移して、ターミナルでClaude Codeを起動しなくなった",
+      "url": "https://zenn.dev/atamaplus/articles/04f7cca0ef37b0",
+      "summary": "atama plusのエンジニアが、Claude Codeの作業をすべてベータ版の「Projects」に移した体験を紹介しています。Projectsは指示・メモリ・ファイル・リポジトリをまとめる機能で、コーディネーター役のClaudeが作業をスレッドに振り分け、クラウドで並列実行します。リポジトリにコミットできないメモや下書きもクラウドに置けるようになり、PCが必要な作業もRemote Control経由で同じ会話から頼めます。注意点として、クラウドのスレッドがリポジトリのhooksや.mcp.jsonを読み込まないこと、PCのスレッドは既定でサンドボックス隔離がないことなどを挙げています。",
+      "category": "devtool"
+    },
+    {
+      "source": "zenn",
+      "title": "2026年のLLM系論文私的5選",
+      "url": "https://zenn.dev/mkj/articles/d3a23f94d49e63",
+      "summary": "松尾研究所のデータサイエンティストが、2026年に印象に残ったLLM論文5本（ECHO、GR3、SDFT、MOPD、Search Self-Play）を紹介しています。ECHOは、強化学習の損失に「ターミナルの応答を予測する」損失を加え、TerminalBench-2.0のpass@1をGRPO単体の約2倍にしたと報告されています。GR3は、グループ平均に対する相対的な生成長ペナルティを報酬に「積」で掛け、回答の冗長化を抑える手法です。筆者は、2025年がGRPOの年なら2026年はOn-Policy Distillation（OPD）が躍動した年だったと振り返っています。",
+      "category": "research"
+    },
+    {
+      "source": "zenn",
+      "title": "AI-DLC 2.12 で複数リポジトリをチームで分担する",
+      "url": "https://zenn.dev/aws_japan/articles/aidlc-workflows-multirepo-kiro-cli",
+      "summary": "AWSのソリューションアーキテクトが、AI-DLC 2.12.0で可能になった複数リポジトリのチーム分担開発を、Kiro CLIとGitHubで検証した記事です。各リポジトリの外側にワークスペースを作り、要件・計画・承認の記録をaidlc/の1か所に集約し、コードの変更は各リポジトリに入れる構成です。1つの計画を保ったまま、Unitごとにチームが引き受けて並行開発できます。3つのリポジトリに分かれた小さなECサイトへの在庫数表示の追加を題材に、1人の場合とチームで分担する場合の手順と注意点をまとめています。",
+      "category": "devtool"
+    },
+    {
+      "source": "zenn",
+      "title": "新登場『Gemini Agent』を実機検証！自律実行・承認フロー・管理コンソールまで徹底解説",
+      "url": "https://zenn.dev/softbank/articles/8263621ebd895d",
+      "summary": "ソフトバンクのエンジニアが、2026年12月9日に発表された「Gemini Agent」をGoogle Workspace（Business Standard）環境で検証した記事です。手順ではなく目標を伝えると、計画から複数アプリをまたぐ作業までバックグラウンドで自律実行する製品で、従来のGemini Enterprise（Classic）とは別の新製品と整理しています。コネクタ・MCP、スキル、メモリー、タスクごとに隔離された仮想マシンが機能を支えます。記事では、資料作成、ファイル書き込みやメール送信前の承認、CSVの集計・分析、管理コンソールの設定などを確認しています。",
+      "category": "agent"
+    },
+    {
+      "source": "devto",
+      "title": "12,000 Reactions to Deleting It: What Went Wrong With Anthropic's New Language",
+      "url": "https://dev.to/varshithvhegde/12000-reactions-to-deleting-it-what-went-wrong-with-anthropics-new-language-54h",
+      "summary": "Anthropicの新言語Rattleに対し、全ファイルを削除するプルリクエスト「No Thanks」が約1万2,000のリアクションを集めた騒動を解説しています。筆者は、AIが書いたコードに証明を付けて機械で検証する発想を高く評価し、検証済みzlibがlibdeflateの約1.5倍の速度（Anthropicの暫定ベンチマーク）だった点も紹介しています。一方で、検証済みパーサーに公開2日後に3件のバグが見つかったこと、AIが書いた証明カーネルを人間が通読していないことを弱点に挙げます。保守せず貢献も受け付けない公開の仕方や、基盤となる型理論の研究者に相談がなかったとするPR作者の主張も取り上げています。",
+      "category": "devtool",
+      "tags": [
+        "ai",
+        "webdev",
+        "programming",
+        "opensource"
+      ]
+    },
+    {
+      "source": "devto",
+      "title": "Don't Copy My CLAUDE.md — Install the Synthetic Scars Sourdough Starter Kit Instead",
+      "url": "https://dev.to/gde/dont-copy-my-claudemd-install-the-synthetic-scars-sourdough-starter-kit-instead-4kdb",
+      "summary": "Randal L. Schwartz氏の連載「Synthetic Scars」第22回で、他人のCLAUDE.mdをそのままコピーすることの問題を論じています。他人のルールファイルは半分が自分に無関係なノイズで、残りの半分は自チーム固有の落とし穴を捉えられず、貼り付けた直後から陳腐化が始まると指摘します。代わりに、リポジトリの事情を質問しながらルールを育てる「サワードウのスターター」のようなキットの導入を提案しています。特定のエージェントに依存しない開発ワークフローを、短時間で自分のリポジトリに組み込めるとしています。",
+      "category": "devtool",
+      "tags": [
+        "ai",
+        "programming",
+        "productivity",
+        "softwareengineering"
+      ]
+    },
+    {
+      "source": "devto",
+      "title": "My phone felt the microwave running. My agent read the numbers and said it didn't know.",
+      "url": "https://dev.to/kakeroth/my-phone-felt-the-microwave-running-my-agent-read-the-numbers-and-said-it-didnt-know-4a1c",
+      "summary": "家電の上に置いたスマホの振動と音から状態を答えるローカルエージェント「Rattle」を作り、Sentryのトレースで不具合を追った記事です（Anthropicの新言語とは別物）。モデルはOllama上のGemma 4 E2Bで、全ての主張に測定値の引用を義務付け、根拠のないものはコードで除去します。電子レンジの振動を正しく計測しながら「情報がない」と答える問題が起きましたが、エラーとしては検出されませんでした。修正後は電子レンジに関する4つの質問の直接回答が0件から4件に改善した一方、停止中のトレッドミルを「動作中」と答える失敗も残ったと報告しています。",
+      "category": "agent",
+      "tags": [
+        "devchallenge",
+        "sentrychallenge",
+        "ai",
+        "python"
+      ]
+    },
+    {
+      "source": "devto",
+      "title": "One llama.cpp Commit Makes Gemma 4 E2B Read Prompts 2.59x Faster on an Intel Iris Xe",
+      "url": "https://dev.to/gde/one-llamacpp-commit-makes-gemma-4-e2b-read-prompts-259x-faster-on-an-intel-iris-xe-15g7",
+      "summary": "llama.cppの更新により、Core i5-1340Pの内蔵GPU（Iris Xe）でGemma 4 E2Bのプロンプト読み込みが3.01倍（毎秒387→1,166トークン）に高速化したという検証記事です。向上分の大半は、プロンプトのトークンに不要な35層中20層の計算を省く1つのコミットによるもので、単体で2.59倍の効果があります。2,000トークンのプロンプトの準備時間は10.03秒から2.58秒に短縮されました。一方、生成速度はGPU・CPUとも毎秒約20トークンで変わらず、内蔵GPUの利点は文書やコードなどの読み込みにあるとしています。Vulkan版のビルド手順や投機的デコードの計測結果も紹介しています。",
+      "category": "infra",
+      "tags": [
+        "gemma",
+        "vulkan",
+        "llm",
+        "llamacpp"
+      ]
+    },
+    {
+      "source": "devto",
+      "title": "The Third Cup: My Build Passed, My First Video Didn't",
+      "url": "https://dev.to/thethirdcup/the-third-cup-my-build-passed-my-first-video-didnt-4fhc",
+      "summary": "コーヒー見習い兼個人開発者によるAI活用エッセイの第5回です。筆者は数日かけて調査した「AIスロップ」批判の動画を、合成音声や自動レンダリングのパイプラインで仕上げて公開したところ、視聴者から動画自体がAI製に感じると指摘されました。ビルドのチェックは全て通っていたのに、粗さを隠すための合成的な磨き上げが、人間が行った調査への信頼を損ねたと振り返ります。抽出に失敗したコーヒーをシロップでごまかした体験に重ね、完成して見せる近道は利用者にすぐ見抜かれると述べています。",
+      "category": "other",
+      "tags": [
+        "discuss",
+        "ai",
+        "programming",
+        "beginners"
+      ]
+    },
+    {
+      "source": "qiita",
+      "title": "AIで自分の仕事は速くなった。でもチームの仕事は？",
+      "url": "https://qiita.com/daisuke_kohama/items/03793af6db23880aa29b",
+      "summary": "AIで個人の作業は速くなっても、チーム全体の仕事が速くなるとは限らないと問いかける記事です。AIが生成した長文をそのまま共有すると、情報の整理や取捨選択の負担が読み手に移り、返信待ちで意思決定まで遅れる可能性があると指摘しています。筆者は、AIとの壁打ちは情報を広げる「発散」、人への共有は情報を絞る「収束」と整理します。短すぎても長すぎてもやり取りが滞るため、相談・背景・確認したいことに絞った書き方を例示しています。",
+      "category": "other",
+      "tags": [
+        "AI",
+        "生成AI",
+        "ポエム",
+        "AI駆動開発",
+        "コミュニケーション"
+      ]
+    },
+    {
+      "source": "qiita",
+      "title": "みんなでおしゃべりクソ野郎になろう 〜 Speaking能力アゲアゲ会のご紹介",
+      "url": "https://qiita.com/rmrf/items/20c6cb5f457bd52b9a46",
+      "summary": "AIエージェントの普及でエンジニアが直接アウトプットする機会が減り、担当システムの理解が浅くなったり、人がAIの「プロキシサーバー」のようになったりしていると問題提起する記事です。Sapeetでは対策として、AIを使わずにコードを書く「AIデトックスタイム」やCSSバトル、リポジトリの内容をクイズにして出題し合う会を設けています。さらに、担当システムの設計や選択理由を口頭で説明し質問し合う「Speaking能力アゲアゲ会」を定期開催しています。能動的なアウトプットこそが、エンジニアとしての理解を深めると主張しています。",
+      "category": "other",
+      "tags": [
+        "ポエム",
+        "AI",
+        "cssbattle"
+      ]
+    },
+    {
+      "source": "qiita",
+      "title": "Claude Codeの「スキル」でテストケース作成を自動化したら、1機能あたり2人日ほど工数削減できた話",
+      "url": "https://qiita.com/over_/items/6bd29478efe91356ec42",
+      "summary": "グリーグループのゲームQA担当者が、Claude Codeの「スキル」でテストケース作成を自動化した事例です。仕様書と実装コードを読み込ませ、観点の整理から開発者への質問の作成、テストケース作成までをAIが行い、人はレビューに集中します。人手で1機能あたり約2〜3人日かかっていた作業が、レビューと修正を含めて約半日〜1日に短縮されました。仕様書とコードの矛盾を事前に検知できる利点もある一方、ケースの並び順の読みやすさや、実機で操作できる手順になっているかには課題が残るとしています。",
+      "category": "devtool",
+      "tags": [
+        "QA",
+        "QAエンジニア",
+        "品質管理",
+        "テスト設計",
+        "ゲーム"
+      ]
+    },
+    {
+      "source": "qiita",
+      "title": "AIが書く時代、エンジニアの仕事は「読んで責任を持つこと」になった",
+      "url": "https://qiita.com/iwata_at/items/1942de7dd1d55529b29c",
+      "summary": "エンジニア歴30年近い筆者が、AI時代の課題は情報不足から「読みきれない」ことへ移ったと論じています。AIの出力をIssueに貼ることで記録は充実した反面、書き手が節約した時間が読み手の負担に置き換わったと指摘します。既存動作を変えない前提の改修で、AIの修正案に挙動を変えるものが混ざり、実装者もレビューアも気づかず、筆者が読み込んで発見した実例も紹介しています。AIは責任を負えないため、自分で読んで理解し、相手に必要な量まで絞ってから渡すことが重要だとしています。",
+      "category": "devtool",
+      "tags": [
+        "生成AI",
+        "AI駆動開発",
+        "コードレビュー",
+        "チーム開発",
+        "ポエム"
+      ]
+    },
+    {
+      "source": "qiita",
+      "title": "【Flutter】AIチャットアプリで「現在日時」を狂わせないプロンプト事前注入（Context Injection）",
+      "url": "https://qiita.com/a-sasaoka/items/2fc2766ba850c115f6b7",
+      "summary": "FlutterのAIチャットアプリで、LLMが現在日時を把握できない問題への対処法を解説しています。Function Callingで時刻を取得すると通信が2往復になり、最初の文字が出るまでの時間が延びるため、送信時に現在日時をプロンプトへ付与する「事前注入」を推奨しています。画面表示用のメッセージと送信用プロンプトを分離し、ユーザーのUIには日時情報を出さない設計です。RiverpodのclockProviderで時刻取得を抽象化し、テスト時に時刻を固定できる実装例も示しています。",
+      "category": "devtool",
+      "tags": [
+        "Flutter",
+        "生成AI",
+        "LLM",
+        "Gemini",
+        "設計"
+      ]
+    }
+  ]
+}

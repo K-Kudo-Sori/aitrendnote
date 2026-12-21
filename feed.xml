@@ -5,7 +5,14 @@
   <link href="https://k-kudo-sori.github.io/aitrendnote/feed.xml" rel="self" />
   <link href="https://k-kudo-sori.github.io/aitrendnote/" />
   <id>https://k-kudo-sori.github.io/aitrendnote/</id>
-  <updated>2026-12-21T00:00:00+09:00</updated>
+  <updated>2026-12-22T00:00:00+09:00</updated>
+  <entry>
+    <title>2026年12月22日 のAIトレンド</title>
+    <link href="https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-22.html" />
+    <id>https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-22.html</id>
+    <updated>2026-12-22T00:00:00+09:00</updated>
+    <summary>エージェント用スキル配布サイトskills.shで、情報窃取マルウェアを仕込んだ約9,100件の悪意あるスキルが見つかり、攻撃は継続中 / Anthropicの新言語Rattleが話題に。形式検証の発想への評価と、公開の仕方への批判が交錯 / OpenAIのGPT‑Adaを使った物理学のプレプリント2本が公開され、加速膨張宇宙と標準模型シミュレーションで前進 / llama.cppの1コミットで、Intel内蔵GPU上のGemma 4 E2Bのプロンプト読み込みが2.59倍に高速化 / AI出力の「読む負担」がチームの新たな課題に。Qiitaで関連記事が複数上位に</summary>
+  </entry>
   <entry>
     <title>2026年12月21日 のWeb速報</title>
     <link href="https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-21-news.html" />
@@ -208,12 +215,5 @@
     <id>https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-04-news.html</id>
     <updated>2026-12-04T00:00:00+09:00</updated>
     <summary>Amazon・Anthropic・Apple・Google・Microsoft・OpenAI など8社が耐量子暗号（PQC）への早期移行を求める共同声明 / OpenAI と Salesforce が提携拡大、ChatGPT と proactive エージェント「dots」から Salesforce の業務フローを実行可能に / Berkeley の新ベンチ FrontierCS 2 で、論文の中核実装を再現・超越できたのは最上位でも48件中28件 / AWS re:Invent 2026 でオープンウェイトの「Amazon Ergo」、Bedrock のコスト上限・スマートルーティング、エ…</summary>
-  </entry>
-  <entry>
-    <title>2026年12月4日 のAIトレンド</title>
-    <link href="https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-04.html" />
-    <id>https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-04.html</id>
-    <updated>2026-12-04T00:00:00+09:00</updated>
-    <summary>Tailscale v1.106 が ML-KEM-768 を組み合わせたハイブリッド鍵交換を導入。NSA の PQC 移行加速勧告に呼応し「今収集・後で解読」攻撃に備える / Google Antigravity の /swarm や AI 駆動 E2E テスト「e2e」など、エージェントを並列・自律で回す開発手法が広がる / AI にバイナリを直接最適化させ Lean 4 で等価性を形式証明する研究など、AI 出力の正しさを保証する取り組みが目立つ / Redmond 警察の AI 監視カメラ秘密導入や AI アプリの複数アカウント悪用対策など、AI のガバナンス・悪用防止も話題に</summary>
   </entry>
 </feed>
