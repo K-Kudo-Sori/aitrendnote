@@ -5,7 +5,14 @@
   <link href="https://k-kudo-sori.github.io/aitrendnote/feed.xml" rel="self" />
   <link href="https://k-kudo-sori.github.io/aitrendnote/" />
   <id>https://k-kudo-sori.github.io/aitrendnote/</id>
-  <updated>2026-12-22T00:00:00+09:00</updated>
+  <updated>2026-12-23T00:00:00+09:00</updated>
+  <entry>
+    <title>2026年12月23日 のAIトレンド</title>
+    <link href="https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-23.html" />
+    <id>https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-23.html</id>
+    <updated>2026-12-23T00:00:00+09:00</updated>
+    <summary>Mistralが科学研究チーム「Mistral Discovery」を発表。オープンな科学向けモデルとツールの開発を進める / Google DeepMindがGemini復調の舞台裏を公開。事後学習と評価基盤を一から再構築 / Anthropicの新言語Rattleに注目が集まる。証明付きコードの発想を評価する声と、公開方法への批判が並ぶ / AIエージェントの権限管理が焦点に。タグや商品ページに隠した指示で誤動作する検証が2本 / 国内では「AIの出力を人が読んで責任を持つ」体制づくりの実践記事が目立つ</summary>
+  </entry>
   <entry>
     <title>2026年12月22日 のWeb速報</title>
     <link href="https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-22-news.html" />
@@ -208,12 +215,5 @@
     <id>https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-05-news.html</id>
     <updated>2026-12-05T00:00:00+09:00</updated>
     <summary>Ai2 が 3D 理解とグラウンディングに対応したオープン VLM「Molmo 3」(4B/8B) を重み・データ・コードごと公開 / Microsoft が音声認識モデル MAI Transcribe 2.5 を発表、65言語対応・1時間の音声を6秒未満で処理し $0.10/時 / Black Forest Labs が画像生成モデル FLUX 3.1 Image を公開、Fast/Quality の2モードで4K出力に対応 / OpenAI がアライメント測定の3手法（静的評価・監視・敵対的監査）を解説 / Microsoft が ISP への AI 支援型侵入を分析、初回コマンドから1…</summary>
-  </entry>
-  <entry>
-    <title>2026年12月5日 のAIトレンド</title>
-    <link href="https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-05.html" />
-    <id>https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-05.html</id>
-    <updated>2026-12-05T00:00:00+09:00</updated>
-    <summary>NSAの楕円曲線暗号(ECC)に関する発表について、LLMが再発見したことで秘匿できなくなった既知の弱点ではないかとする考察が話題 / AnthropicのClaudeが旧来のジェイルブレイク手法に依然脆弱だとする寄稿や、AIエージェントによるデータ削除事例の募集などAIの安全性・責任への関心が高まる / Antigravityの/swarmや自作ハーネス論など、複数エージェントを並列に動かす開発スタイルへの移行が進む / AIにバイナリを直接最適化させ-O3超えを達成し、その正しさをLean 4で形式証明した研究が登場</summary>
   </entry>
 </feed>
