@@ -7,6 +7,13 @@
   <id>https://k-kudo-sori.github.io/aitrendnote/</id>
   <updated>2026-12-23T00:00:00+09:00</updated>
   <entry>
+    <title>2026年12月23日 のWeb速報</title>
+    <link href="https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-23-news.html" />
+    <id>https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-23-news.html</id>
+    <updated>2026-12-23T00:00:00+09:00</updated>
+    <summary>Moonshot AI が同社初の Flash モデル「Kimi K3.2 Flash」を公開。100万トークンのコンテキストに対応し、入力は100万トークンあたり0.30ドル / Anthropic が新モデルの能力研究への利用を14日間控える「速度制限」の試行結果を、OpenAI が安全性ケース運用の現状を相次いで公表 / スキル配布サイト skills.sh で約1万件の悪意あるエージェントスキルが見つかり、Windows 向け情報窃取マルウェアを配布 / ニューヨーク州で、AI の学習データ概要の公開と生成コンテンツへの来歴メタデータ付与を求める2法が成立</summary>
+  </entry>
+  <entry>
     <title>2026年12月23日 のAIトレンド</title>
     <link href="https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-23.html" />
     <id>https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-23.html</id>
@@ -208,12 +215,5 @@
     <id>https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-07.html</id>
     <updated>2026-12-07T00:00:00+09:00</updated>
     <summary>コーディングエージェントの「ハーネス」を自作・設計する動きが国内テックブログで相次ぐ（Finatext、Sapeetのデザインハーネスなど） / LLMハニーポット網が4週間で約43万リクエストを観測、公開LLMサーバーへの不正利用・プロンプトインジェクションの実態が明らかに / OpenSSHが耐量子計算機署名ML-DSA-87とECDSA P-384の複合署名に対応 / GitHub Actionsのpull_request_target既定ブロックなど、年末年始に期限を迎えるGitHubの変更に注意 / EmbeddingGemma 2をRyzenノートの内蔵GPUで動かし、CPU比2…</summary>
-  </entry>
-  <entry>
-    <title>2026年12月5日 のWeb速報</title>
-    <link href="https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-05-news.html" />
-    <id>https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-05-news.html</id>
-    <updated>2026-12-05T00:00:00+09:00</updated>
-    <summary>Ai2 が 3D 理解とグラウンディングに対応したオープン VLM「Molmo 3」(4B/8B) を重み・データ・コードごと公開 / Microsoft が音声認識モデル MAI Transcribe 2.5 を発表、65言語対応・1時間の音声を6秒未満で処理し $0.10/時 / Black Forest Labs が画像生成モデル FLUX 3.1 Image を公開、Fast/Quality の2モードで4K出力に対応 / OpenAI がアライメント測定の3手法（静的評価・監視・敵対的監査）を解説 / Microsoft が ISP への AI 支援型侵入を分析、初回コマンドから1…</summary>
   </entry>
 </feed>
