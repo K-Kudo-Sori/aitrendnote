@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-24",
+  "generatedAt": "2026/12/24 8:03:32",
+  "highlights": [
+    "Z.ai が 754B パラメータの「GLM-5.4」のウェイトを Hugging Face で公開。大規模な MaaS 事業者には事前のセキュリティ審査を求める独自ライセンス",
+    "METR が Anthropic 社内エージェントの監視体制を独立評価。模擬攻撃の85%が本番のブロック用分類器を通過",
+    "米議会を通過した AI チップ輸出規制法案について、トランプ大統領が「大規模な貿易戦争」を招くと警告したと報道",
+    "OpenAI のアルトマン CEO が、最先端 AI の安全性を担う新たな連邦機関の設立を提案",
+    "ホロライブ運営のカバーが、Notion AI の委託先への不正アクセスに伴う延べ784件の情報漏えいの可能性を公表"
+  ],
+  "items": [
+    {
+      "source": "websearch",
+      "title": "GLM-5.4（Z.ai がオープンウェイトを公開）",
+      "url": "https://huggingface.co/zai-org/GLM-5.4",
+      "summary": "Z.ai が11月に発表した「GLM-5.4」のウェイトを Hugging Face で公開した。同社初の Loop Transformer 採用フラッグシップで、パラメータ数は 754B。vLLM や SGLang、Transformers などで動かせる。独自の「GLM-5.4 License」は商用利用や改変を認める一方、関連会社との合算売上高が連続する12か月で10億ドルを超える MaaS 事業者には、商用利用の前に Z.ai のセキュリティ審査に合格することを求めている。",
+      "category": "model"
+    },
+    {
+      "source": "websearch",
+      "title": "Anthropic のエージェント制御・監視システムに関する独立評価",
+      "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+      "summary": "AI 評価機関 METR が、Anthropic 社内で使われる AI エージェントの制御・監視体制の評価結果を公表した。模擬攻撃861件のうち85%が本番のブロック用分類器を2つとも通過し、エンドツーエンドの試験で人間のレビュー担当者に届いたのは約2%だった。ただし METR 側は脆弱性を事前に把握しており、攻撃は実際のインフラ上では実行していない。Anthropic は多くの脆弱性に修正を入れたが、12月初旬時点で完全に解消されたものはないという。",
+      "category": "security"
+    },
+    {
+      "source": "websearch",
+      "title": "トランプ大統領、AI チップ輸出規制は「大規模な貿易戦争」を招く恐れと警告か",
+      "url": "https://www.cnbc.com/2026/12/23/trump-ai-chip-exports-china-trade-war.html",
+      "summary": "トランプ大統領が、先端 AI チップの対中輸出を制限する法案は「大規模な貿易戦争、あるいはそれ以上の事態」を招く可能性が高いと警告したと、CNBC が Wall Street Journal の報道を基に伝えた。法案は上院に続き下院を331対0で通過しており、大統領が署名か拒否権行使かを判断する。中国商務省は対抗措置を取ると表明し、欧州委員会も遺憾の意を示した。",
+      "category": "other"
+    },
+    {
+      "source": "websearch",
+      "title": "サム・アルトマン氏が新たな連邦機関を提案、AI の安全性には「連邦政府の関心が必要」",
+      "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+      "summary": "OpenAI のサム・アルトマン CEO が X への投稿で、AI の害から公衆を守り、恩恵を行き渡らせるための連邦機関の設立を米政府に呼びかけた。対象は最も高性能な AI を開発する企業と、壊滅的な被害を起こし得るシステムに限定する。共通の能力上限を設け、それを超える前に安全性ケースの要件を満たすことを求める構想だ。",
+      "category": "other"
+    },
+    {
+      "source": "websearch",
+      "title": "最前線からの教訓：AI を活用したサイバー攻撃への防御",
+      "url": "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/",
+      "summary": "Cloudflare が、同社のインシデント対応部門 REACT への対応要請が12月1日以降に3,000%増えたと明らかにした（実数は示していない）。複数の攻撃者がエージェント型の攻撃フレームワークを使い、防御の手薄なテスト環境やプレビュー環境を狙っているという。対策として、公開資産の棚卸し、非本番環境への ID 認証の導入、トークン単位のレート制限などを挙げ、Autonomous WAF のクローズドベータも始める。",
+      "category": "security"
+    },
+    {
+      "source": "websearch",
+      "title": "個人向けAI「Muse」、日本でビジネス利用も開拓へ　freeeなど7社と連携",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/23/2000004339/",
+      "summary": "Meta の日本法人 Facebook Japan が12月23日、個人向け AI エージェント「Muse」と新たに7つのサービスとの連携を発表した。対象は freee、HIS、一休.com、NEWT、アソビュー！、STORES、TimeTree で、「コネクター」機能を通じて Muse から利用できる。日本ではビジネス利用にも力を入れ、B2B 分野の連携先を増やす方針。",
+      "category": "agent"
+    },
+    {
+      "source": "websearch",
+      "title": "当社が利用するサービスの委託先への不正アクセスによる情報漏えいの可能性について（カバー）",
+      "url": "https://cover-corp.com/news/detail/c2026122301",
+      "summary": "「ホロライブプロダクション」を運営するカバーが、Notion AI で取り扱った情報が漏えいした可能性があると発表した。原因は Notion の委託先である Fireworks AI の環境への第三者による不正アクセス。対象は10月5日〜24日に業務で扱った延べ784件（関係者・取引先772件、顧客12件）で、個人情報保護委員会に報告済み。現時点で二次被害の報告は確認されていないという。",
+      "category": "security"
+    }
+  ],
+  "slug": "2026-12-24-news"
+}

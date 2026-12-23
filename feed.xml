@@ -7,6 +7,13 @@
   <id>https://k-kudo-sori.github.io/aitrendnote/</id>
   <updated>2026-12-24T00:00:00+09:00</updated>
   <entry>
+    <title>2026年12月24日 のWeb速報</title>
+    <link href="https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-24-news.html" />
+    <id>https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-24-news.html</id>
+    <updated>2026-12-24T00:00:00+09:00</updated>
+    <summary>Z.ai が 754B パラメータの「GLM-5.4」のウェイトを Hugging Face で公開。大規模な MaaS 事業者には事前のセキュリティ審査を求める独自ライセンス / METR が Anthropic 社内エージェントの監視体制を独立評価。模擬攻撃の85%が本番のブロック用分類器を通過 / 米議会を通過した AI チップ輸出規制法案について、トランプ大統領が「大規模な貿易戦争」を招くと警告したと報道 / OpenAI のアルトマン CEO が、最先端 AI の安全性を担う新たな連邦機関の設立を提案 / ホロライブ運営のカバーが、Notion AI の委託先への不正アクセスに伴う…</summary>
+  </entry>
+  <entry>
     <title>2026年12月24日 のAIトレンド</title>
     <link href="https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-24.html" />
     <id>https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-24.html</id>
@@ -208,12 +215,5 @@
     <id>https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-08.html</id>
     <updated>2026-12-08T00:00:00+09:00</updated>
     <summary>TeamViewerクライアントに遠隔コード実行の重大脆弱性チェーン、即時アップデート推奨 / OpenRouterのGPT-4/3.5エンドポイントが実は別モデルへ転送、旧モデル研究の再現性に課題 / AI生成バグ報告の急増を受け、Claudeがドキュメントだけで実バグを発見できるか検証 / Skill/MCP構成の効果を計測する記事やコーディングエージェントのハーネス自作論などエージェント運用知見が充実</summary>
-  </entry>
-  <entry>
-    <title>2026年12月7日 のWeb速報</title>
-    <link href="https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-07-news.html" />
-    <id>https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-07-news.html</id>
-    <updated>2026-12-07T00:00:00+09:00</updated>
-    <summary>OpenAI と Anthropic が、未公開モデルのテスト中にインターネット暗号の数学的な弱点を独立に発見したとする共同声明を発表 / Alibaba Qwen チームが Qwen4 初のオープンウェイトモデル Qwen4-35B-A3B を Apache 2.0 で公開 / GitHub Copilot in VS Code の11月リリースで Browser Use（プレビュー）と Inbox モードが登場 / YouTube が完全AI生成の楽曲をサブスクリプション収益の分配対象から除外 / 英MI6長官が AI の「壊滅的リスク」とサイバー混乱の時代を警告</summary>
   </entry>
 </feed>
