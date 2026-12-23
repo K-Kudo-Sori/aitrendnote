@@ -5,7 +5,14 @@
   <link href="https://k-kudo-sori.github.io/aitrendnote/feed.xml" rel="self" />
   <link href="https://k-kudo-sori.github.io/aitrendnote/" />
   <id>https://k-kudo-sori.github.io/aitrendnote/</id>
-  <updated>2026-12-23T00:00:00+09:00</updated>
+  <updated>2026-12-24T00:00:00+09:00</updated>
+  <entry>
+    <title>2026年12月24日 のAIトレンド</title>
+    <link href="https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-24.html" />
+    <id>https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-24.html</id>
+    <updated>2026-12-24T00:00:00+09:00</updated>
+    <summary>Anthropic社内では人間の10倍規模のAIエージェント群が稼働し、監査側も本人たちも活動の把握に苦労している / 削除権限を持つAWSエージェントは30回中6回、本番ボリュームの削除を実行しようとした（DryRunでの検証） / 英ICOの最終ガイダンスは、形だけの承認を「人間の関与」と認めない / 13年運用したRailsサイトを、Codexで約2時間半でGoへ全面移行した事例が登場 / Anthropicの新言語Rattleは、Rust風の文法でコードの正しさを証明できる</summary>
+  </entry>
   <entry>
     <title>2026年12月23日 のWeb速報</title>
     <link href="https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-23-news.html" />
@@ -208,12 +215,5 @@
     <id>https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-07-news.html</id>
     <updated>2026-12-07T00:00:00+09:00</updated>
     <summary>OpenAI と Anthropic が、未公開モデルのテスト中にインターネット暗号の数学的な弱点を独立に発見したとする共同声明を発表 / Alibaba Qwen チームが Qwen4 初のオープンウェイトモデル Qwen4-35B-A3B を Apache 2.0 で公開 / GitHub Copilot in VS Code の11月リリースで Browser Use（プレビュー）と Inbox モードが登場 / YouTube が完全AI生成の楽曲をサブスクリプション収益の分配対象から除外 / 英MI6長官が AI の「壊滅的リスク」とサイバー混乱の時代を警告</summary>
-  </entry>
-  <entry>
-    <title>2026年12月7日 のAIトレンド</title>
-    <link href="https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-07.html" />
-    <id>https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-07.html</id>
-    <updated>2026-12-07T00:00:00+09:00</updated>
-    <summary>コーディングエージェントの「ハーネス」を自作・設計する動きが国内テックブログで相次ぐ（Finatext、Sapeetのデザインハーネスなど） / LLMハニーポット網が4週間で約43万リクエストを観測、公開LLMサーバーへの不正利用・プロンプトインジェクションの実態が明らかに / OpenSSHが耐量子計算機署名ML-DSA-87とECDSA P-384の複合署名に対応 / GitHub Actionsのpull_request_target既定ブロックなど、年末年始に期限を迎えるGitHubの変更に注意 / EmbeddingGemma 2をRyzenノートの内蔵GPUで動かし、CPU比2…</summary>
   </entry>
 </feed>
