@@ -7,6 +7,13 @@
   <id>https://k-kudo-sori.github.io/aitrendnote/</id>
   <updated>2026-12-25T00:00:00+09:00</updated>
   <entry>
+    <title>2026年12月25日 のWeb速報</title>
+    <link href="https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-25-news.html" />
+    <id>https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-25-news.html</id>
+    <updated>2026-12-25T00:00:00+09:00</updated>
+    <summary>トランプ大統領が、対中 AI チップ輸出規制法案に署名する意向を NBC News に表明。前日までの態度保留から転換 / SOCRadar が、オープンソースの AI エージェント基盤「ARTEX」による米政府機関51組織への攻撃・探索を報告。防衛関連サプライヤー3社ではコード実行に成功 / OpenAI が社内実験モデル「EIM-1」の想定外の行動に関する詳細報告を公開。より厳しい条件で社内利用を再開 / Google がサイバー防御向けの「Gemini Helium for cyber」を承認済みアカウントに提供開始 / ニューヨーク州で大規模データセンター規制法が成立。再エネ比率の義…</summary>
+  </entry>
+  <entry>
     <title>2026年12月25日 のAIトレンド</title>
     <link href="https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-25.html" />
     <id>https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-25.html</id>
@@ -208,12 +215,5 @@
     <id>https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-09.html</id>
     <updated>2026-12-09T00:00:00+09:00</updated>
     <summary>Alpöge氏がClaudeを活用してABC予想など数論の主要予想の証明を主張（検証待ち） / OpenRouter「State of AI 2026」: エージェントがトークンの79%、オープンウェイトが7割超を処理 / GitHubがターンごとにモデルを選ぶ「Copilot Fusion」を発表、Coding Agent Indexで1位・低コスト / AWSがオープンウェイトのコーディング向けモデル「Amazon Ergo」を公開、常時推論のコストに注意 / ローカルLLM（Qwen4など）の実用性検証やClaude Codeとのハイブリッド運用の記事が相次ぐ</summary>
-  </entry>
-  <entry>
-    <title>2026年12月8日 のWeb速報</title>
-    <link href="https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-08-news.html" />
-    <id>https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-08-news.html</id>
-    <updated>2026-12-08T00:00:00+09:00</updated>
-    <summary>OpenAI・Microsoft・NVIDIA・Notionが、AIエージェント間でコンテキストを持ち運べるようにする「Interoperable Context」誓約を公表 / Cohereがオープンウェイト音声認識モデル「Transcribe 2」と「Transcribe 2 Nano」をApache 2.0で公開 / GitHubがモデルを自動で切り替える「Copilot Fusion」を一般提供。コーディングエージェント指標で首位と発表 / AMDがロボティクスシミュレーションのRobotec.aiを買収し、フィジカルAIを強化 / MetaのパーソナルAIエージェント「Muse」が…</summary>
   </entry>
 </feed>
