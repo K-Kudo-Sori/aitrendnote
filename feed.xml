@@ -5,7 +5,14 @@
   <link href="https://k-kudo-sori.github.io/aitrendnote/feed.xml" rel="self" />
   <link href="https://k-kudo-sori.github.io/aitrendnote/" />
   <id>https://k-kudo-sori.github.io/aitrendnote/</id>
-  <updated>2026-12-24T00:00:00+09:00</updated>
+  <updated>2026-12-25T00:00:00+09:00</updated>
+  <entry>
+    <title>2026年12月25日 のAIトレンド</title>
+    <link href="https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-25.html" />
+    <id>https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-25.html</id>
+    <updated>2026-12-25T00:00:00+09:00</updated>
+    <summary>偽のAgent Skillsで情報窃取マルウェアを配る「LeaderboardCoup」が報告され、少なくとも約1万件が確認されている / NvidiaのフアンCEOが「フロンティアAIモデル企業になる」と表明し、Nemotronを軸とするオープンモデル戦略を示した / オープンソースAIの支持派が、規制論議に備えてワシントンでの連合づくりを進めている / Codexに依頼し、13年運用したRailsサイトを約2時間半でGoへ全面移行した事例が公開された / Anthropicの新言語Rattleや、GitHub Copilot Evalsによるスキルのテストなど、AIの成果物を検証する話題…</summary>
+  </entry>
   <entry>
     <title>2026年12月24日 のWeb速報</title>
     <link href="https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-24-news.html" />
@@ -208,12 +215,5 @@
     <id>https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-08-news.html</id>
     <updated>2026-12-08T00:00:00+09:00</updated>
     <summary>OpenAI・Microsoft・NVIDIA・Notionが、AIエージェント間でコンテキストを持ち運べるようにする「Interoperable Context」誓約を公表 / Cohereがオープンウェイト音声認識モデル「Transcribe 2」と「Transcribe 2 Nano」をApache 2.0で公開 / GitHubがモデルを自動で切り替える「Copilot Fusion」を一般提供。コーディングエージェント指標で首位と発表 / AMDがロボティクスシミュレーションのRobotec.aiを買収し、フィジカルAIを強化 / MetaのパーソナルAIエージェント「Muse」が…</summary>
-  </entry>
-  <entry>
-    <title>2026年12月8日 のAIトレンド</title>
-    <link href="https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-08.html" />
-    <id>https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-08.html</id>
-    <updated>2026-12-08T00:00:00+09:00</updated>
-    <summary>TeamViewerクライアントに遠隔コード実行の重大脆弱性チェーン、即時アップデート推奨 / OpenRouterのGPT-4/3.5エンドポイントが実は別モデルへ転送、旧モデル研究の再現性に課題 / AI生成バグ報告の急増を受け、Claudeがドキュメントだけで実バグを発見できるか検証 / Skill/MCP構成の効果を計測する記事やコーディングエージェントのハーネス自作論などエージェント運用知見が充実</summary>
   </entry>
 </feed>
