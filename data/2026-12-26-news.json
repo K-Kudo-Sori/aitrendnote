@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-26",
+  "generatedAt": "2026/12/26 8:04:54",
+  "highlights": [
+    "韓国関税庁のサイトに AI を使ったとみられる不正アクセス、旅行者約86万人分の情報が流出した可能性",
+    "オランダの裁判所が Meta に AI スマートグラスの国内販売の即時停止を命令",
+    "日本政府、半導体・AI・ロボットなどに官民で約160兆円の投資を見込む5カ年計画を閣議決定",
+    "Tencent が 220B パラメータ・100万トークン対応の Hy4.1 flash をオープンウェイトで公開",
+    "NEDO、自己改善型のフィジカル AI 開発の実施予定先に Sakana AI を選定"
+  ],
+  "items": [
+    {
+      "source": "websearch",
+      "title": "韓国の関税庁サイトに AI によるハッキングの疑い、旅行者86万人の情報が流出した可能性",
+      "url": "https://thenextweb.com/news/south-korea-customs-hack-ai-860000-travellers",
+      "summary": "韓国関税庁は12月25日、AI を使ったとみられるハッキングにより、旅行者約86万人分のデータが流出した可能性があると発表しました。対象は氏名、生年月日、税関申告の一部などで、旅券番号は先頭3文字のみが流出した可能性があるとしています。12月22日に高速で自動化された外部アクセスを検知して遮断しましたが、AI によると判断した根拠や容疑者は明らかにしていません。人数は推定値で、規模と侵入経路は調査中です。",
+      "category": "security"
+    },
+    {
+      "source": "websearch",
+      "title": "オランダの裁判所、Meta に AI スマートグラスの販売を直ちに停止するよう命令",
+      "url": "https://the-decoder.com/dutch-court-orders-meta-to-stop-selling-its-ai-smart-glasses-immediately/",
+      "summary": "アムステルダムの裁判所は、Meta にオランダ国内での AI スマートグラス販売の即時停止を命じ、同国居住者の録画データの処理や AI 学習への利用も禁じました。目立たないデザインや録画表示 LED の問題により気付かれずに撮影されやすい点と、GDPR 違反を理由に挙げています。2027年1月18日以降、従わない場合は1日10万ユーロ、最大1,000万ユーロの制裁金が科されます。Meta は判決に同意せず、控訴する方針と報じられています。",
+      "category": "product"
+    },
+    {
+      "source": "websearch",
+      "title": "日本、160兆円の半導体・AI・ロボット計画を承認　大半は民間資金",
+      "url": "https://thenextweb.com/news/japan-chip-plan-160-trillion-yen-ai-robots-rapidus",
+      "summary": "日本政府は12月25日、半導体、AI、ロボットなど17分野で官民合わせて約160兆円の投資を見込む5カ年計画を閣議決定しました。大半は民間投資で、国の支出は約27兆円を見込んでいます。内訳は半導体が39.4兆円、ロボットなどのフィジカル AI が約4.6兆円、データセンターと蓄電池が約21.9兆円です。160兆円は企業への聞き取りなどに基づく推計で、確約された額ではありません。",
+      "category": "product"
+    },
+    {
+      "source": "websearch",
+      "title": "Hy4.1 flash（Tencent がオープンウェイトで公開）",
+      "url": "https://huggingface.co/tencent/Hy4.1-flash",
+      "summary": "Tencent の Hy チームが、オフィス業務やエージェント用途に向けたモデル Hy4.1 flash と量子化版 INT4 の重みを公開しました。総パラメータは 220B（1トークンあたりの稼働は約 12B）で、テキストと画像の入力、約100万トークンのコンテキストに対応します。同社の測定では、PC 操作ベンチマーク OSWorld 2.1 のタスク成功率は 74.9% で、Hy4 flash を 6.8 ポイント上回りました。ライセンスは独自の Tencent Hy License です。",
+      "category": "model"
+    },
+    {
+      "source": "websearch",
+      "title": "NEDO「フィジカルAIに向けたAIモデル開発の加速に関する研究開発」の実施体制を決定、Sakana AI を選定",
+      "url": "https://www.nedo.go.jp/koubo/CD3_100447.html",
+      "summary": "NEDO は12月25日、フィジカル AI に向けた再帰的自己改善型 AI の研究開発事業について、5件の応募から Sakana AI を実施予定先に決定しました。AI 自身がモデルやエージェントを改良する自己改善型の開発を行い、フィジカル AI 向け世界モデルの構築への貢献を目指します。事業期間は2026年度から2028年度までです。",
+      "category": "research"
+    },
+    {
+      "source": "websearch",
+      "title": "最高水準の AI エージェントでも日常タスクの3分の1近くに失敗、Google DeepMind の新ベンチマークで判明",
+      "url": "https://the-decoder.com/even-top-ai-agents-still-miss-nearly-a-third-of-everyday-tasks-new-google-deepmind-benchmark-finds/",
+      "summary": "Google DeepMind の新ベンチマーク「MultiVerse」は、Gmail や Slack などを再現した環境で12の AI モデルを評価し、複数サービスにまたがる作業をどれだけ確実にこなせるかを測ります。最も良いモデルでもタスクの3分の1近くに失敗しました。たとえば必要な情報がメールにも予定表にもない場合は、推測で進めずユーザーに確認することが正解とされます。",
+      "category": "agent"
+    },
+    {
+      "source": "websearch",
+      "title": "OSS Scanner：初期の結果と最新情報（Anthropic）",
+      "url": "https://www.anthropic.com/research/oss-scanner-dec-2026",
+      "summary": "Anthropic は12月22日、オープンソース向けの無料脆弱性スキャナー OSS Scanner の初期結果を公表しました。12月15日時点で594プロジェクトが登録し、送付した報告は85,077件、うち25%にあたる21,337件が修正済みです。深刻度が「高」または「重大」の報告12,253件では、修正率は36%でした。専門家が確認した直近の「高」「重大」の報告100件のうち、99件が開示基準を満たしたとしています。",
+      "category": "security"
+    }
+  ],
+  "slug": "2026-12-26-news"
+}

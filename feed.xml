@@ -7,6 +7,13 @@
   <id>https://k-kudo-sori.github.io/aitrendnote/</id>
   <updated>2026-12-26T00:00:00+09:00</updated>
   <entry>
+    <title>2026年12月26日 のWeb速報</title>
+    <link href="https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-26-news.html" />
+    <id>https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-26-news.html</id>
+    <updated>2026-12-26T00:00:00+09:00</updated>
+    <summary>韓国関税庁のサイトに AI を使ったとみられる不正アクセス、旅行者約86万人分の情報が流出した可能性 / オランダの裁判所が Meta に AI スマートグラスの国内販売の即時停止を命令 / 日本政府、半導体・AI・ロボットなどに官民で約160兆円の投資を見込む5カ年計画を閣議決定 / Tencent が 220B パラメータ・100万トークン対応の Hy4.1 flash をオープンウェイトで公開 / NEDO、自己改善型のフィジカル AI 開発の実施予定先に Sakana AI を選定</summary>
+  </entry>
+  <entry>
     <title>2026年12月26日 のAIトレンド</title>
     <link href="https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-26.html" />
     <id>https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-26.html</id>
@@ -208,12 +215,5 @@
     <id>https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-10.html</id>
     <updated>2026-12-10T00:00:00+09:00</updated>
     <summary>OpenAIがChatGPT/Codexの1クエリあたりの水・電力使用量の推計を公開 / 英AISI：オープンウェイトのKimi K3.1 ProがClaude Mythos 5と同等のサイバー攻撃能力 / Anthropicがエージェント向け認可仕様「WAG」を発表（IETFドラフト） / ニューラルネットの重みを直接学習する基盤モデル「Theta」が登場 / Claude Codeのキャッシュ書き込み削減やハーネス自作など実践知が充実</summary>
-  </entry>
-  <entry>
-    <title>2026年12月9日 のWeb速報</title>
-    <link href="https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-09-news.html" />
-    <id>https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-09-news.html</id>
-    <updated>2026-12-09T00:00:00+09:00</updated>
-    <summary>Google が画像生成モデル「Nano Banana 3」を発表。レイヤー分割・透過背景・SVG 出力でプロ向け編集に対応 / Anthropic が利用ポリシーを改定し、広く使われる暗号を破る手法の研究に Claude を使うことを禁止 / Canva が自社モデルで動く新AIアシスタント「Cora」を発表。AIコストを90%削減すると説明 / Cohere がオープンソース音声認識モデル「Transcribe 2」と軽量版「Nano」を公開 / NYT が Grok の学習に記事を無断利用したとして SpaceXAI を提訴</summary>
   </entry>
 </feed>
