@@ -5,7 +5,14 @@
   <link href="https://k-kudo-sori.github.io/aitrendnote/feed.xml" rel="self" />
   <link href="https://k-kudo-sori.github.io/aitrendnote/" />
   <id>https://k-kudo-sori.github.io/aitrendnote/</id>
-  <updated>2026-12-25T00:00:00+09:00</updated>
+  <updated>2026-12-26T00:00:00+09:00</updated>
+  <entry>
+    <title>2026年12月26日 のAIトレンド</title>
+    <link href="https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-26.html" />
+    <id>https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-26.html</id>
+    <updated>2026-12-26T00:00:00+09:00</updated>
+    <summary>13年運用したRailsサービスをCodexでGoへ移行。指示から本番稼働まで約2時間半、CPU・メモリ割り当ては80%減 / エージェントの暴走はプロンプトではなくコードで止める：上限設定、反復検知、終了経路の設計を解説 / AI時代こそ設計が重要：丸ごと作り直すのではなく、切り出し可能な設計で不確実性を下げる / デジタル庁デザインシステムをClaudeに渡すと、配色がトークンに揃い名前で説明できるように / 松尾研究所、AIエージェントのヒアリングで暗黙知を言語化するSkillを試作</summary>
+  </entry>
   <entry>
     <title>2026年12月25日 のWeb速報</title>
     <link href="https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-25-news.html" />
@@ -208,12 +215,5 @@
     <id>https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-09-news.html</id>
     <updated>2026-12-09T00:00:00+09:00</updated>
     <summary>Google が画像生成モデル「Nano Banana 3」を発表。レイヤー分割・透過背景・SVG 出力でプロ向け編集に対応 / Anthropic が利用ポリシーを改定し、広く使われる暗号を破る手法の研究に Claude を使うことを禁止 / Canva が自社モデルで動く新AIアシスタント「Cora」を発表。AIコストを90%削減すると説明 / Cohere がオープンソース音声認識モデル「Transcribe 2」と軽量版「Nano」を公開 / NYT が Grok の学習に記事を無断利用したとして SpaceXAI を提訴</summary>
-  </entry>
-  <entry>
-    <title>2026年12月9日 のAIトレンド</title>
-    <link href="https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-09.html" />
-    <id>https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-09.html</id>
-    <updated>2026-12-09T00:00:00+09:00</updated>
-    <summary>Alpöge氏がClaudeを活用してABC予想など数論の主要予想の証明を主張（検証待ち） / OpenRouter「State of AI 2026」: エージェントがトークンの79%、オープンウェイトが7割超を処理 / GitHubがターンごとにモデルを選ぶ「Copilot Fusion」を発表、Coding Agent Indexで1位・低コスト / AWSがオープンウェイトのコーディング向けモデル「Amazon Ergo」を公開、常時推論のコストに注意 / ローカルLLM（Qwen4など）の実用性検証やClaude Codeとのハイブリッド運用の記事が相次ぐ</summary>
   </entry>
 </feed>

@@ -1,0 +1,222 @@
+{
+  "date": "2026-12-26",
+  "generatedAt": "2026/12/26 7:03:56",
+  "highlights": [
+    "13年運用したRailsサービスをCodexでGoへ移行。指示から本番稼働まで約2時間半、CPU・メモリ割り当ては80%減",
+    "エージェントの暴走はプロンプトではなくコードで止める：上限設定、反復検知、終了経路の設計を解説",
+    "AI時代こそ設計が重要：丸ごと作り直すのではなく、切り出し可能な設計で不確実性を下げる",
+    "デジタル庁デザインシステムをClaudeに渡すと、配色がトークンに揃い名前で説明できるように",
+    "松尾研究所、AIエージェントのヒアリングで暗黙知を言語化するSkillを試作"
+  ],
+  "items": [
+    {
+      "source": "hackernews",
+      "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
+      "url": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
+      "summary": "本文取得失敗",
+      "category": "other",
+      "points": 49
+    },
+    {
+      "source": "hackernews",
+      "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
+      "url": "https://github.com/daedlock/hyperbox",
+      "summary": "Linux・macOS・Windows対応のローカルファーストなメールクライアント「Hyperbox」の紹介。Gmail、Outlook、Proton、IMAP/JMAPなど複数アカウントを1つの受信箱にまとめ、カレンダーや予約リンクも備える。HTMLメールはブラウザを内蔵せずGPUで描画し、クリックから表示まで17msとうたう。Claude Code、Codex、Cursorから使えるMCPサーバーを内蔵し、アカウント単位のアクセス制御と取り消しに対応する。メール内のスクリプトは実行せず、リモート画像も許可するまでブロックする。",
+      "category": "product",
+      "points": 28,
+      "comments": 5
+    },
+    {
+      "source": "hackernews",
+      "title": "Show HN: Rogue – Edit open-weight language models without using a refusal vector",
+      "url": "https://github.com/italianconcerto/roguelm",
+      "summary": "オープンウェイトLLMの拒否挙動を、拒否ベクトルや追加学習を使わずに重み編集で変えるツール「Rogue」の公開。拒否時に働くMLPニューロンを特定し、行列の特異値を保ったまま回転させる手法を採る。作者の評価では、Qwen4 35Bの拒否率が96.2%から6.4%に下がり、MMLU-Proは84.0から83.0への低下にとどまった。ただし数値はLLMによる判定が中心で、配布版の重みが同じスコアになるとは限らないと断っている。安全策を弱め精度を落とす恐れがあるため、隔離環境での評価を求めている。",
+      "category": "model",
+      "points": 44,
+      "comments": 6
+    },
+    {
+      "source": "hackernews",
+      "title": "The Grug Brained Developer (2022)",
+      "url": "https://grugbrain.dev/",
+      "summary": "ソフトウェア開発の教訓を「原始人(grug)」の語り口でユーモラスにまとめた2022年の定番エッセイ。最大の敵は複雑さであり、善意の開発者やPMを通じていつの間にかコードベースに入り込むと説く。最良の武器は、不要な機能や抽象化に「ノー」と言うことだとする。断れない場合は、2割のコードで8割の価値を届ける「80/20の解決策」を勧めている。",
+      "category": "other",
+      "points": 531,
+      "comments": 178
+    },
+    {
+      "source": "hackernews",
+      "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+      "url": "https://news.ycombinator.com/item?id=51050528",
+      "summary": "Anthropicのプライバシーポリシーを読んだ投稿者が、学習利用をオプトアウトしても入出力が強化学習(RL)環境の構築に使われうるのかを問うHacker Newsのスレッド。投稿者は、「モデル学習を除く」サービス改善・研究目的の利用を認める条項を根拠に疑問を示している。ただし取得できた範囲に、実際にそう使われていると示す証拠やAnthropicの回答は見当たらない。コメントでは、月額プランが赤字で提供されているのかという話題が中心で、API換算でシート費用の20〜30倍を使う利用者がいるという報告と、平均では採算が取れるという見方が並ぶ。",
+      "category": "security",
+      "points": 215,
+      "comments": 148
+    },
+    {
+      "source": "zenn",
+      "title": "暗黙知をAIで言語化する",
+      "url": "https://zenn.dev/mkj/articles/2a126f37f30b4a",
+      "summary": "松尾研究所による、AIエージェントのヒアリングで人の暗黙知を言語化する試み。Repertory Gridなどの心理学手法とActive Learningの考え方を取り入れ、具体例の比較から判断基準を引き出すAgent Skillを作成した。筆者自身の日程調整を題材に比べると、通常のChatGPTは幅広いルールを、Skillありは「少しの遅れなら待つが、数日遅れるなら昼休みを使う」といった基準同士のトレードオフを引き出せた。被験者は筆者1人で回答順の影響もありうるため、探索的な実験と位置付けている。",
+      "category": "agent"
+    },
+    {
+      "source": "zenn",
+      "title": "さようならRails",
+      "url": "https://zenn.dev/iototaku/articles/deb065a8ddb58a",
+      "summary": "13年間Ruby on Railsで運用してきた「落し物ドットコム」を、Codexに依頼してGoへ全面移行した記録。書き換えの指示から本番稼働まで約2時間半で、Webとバックグラウンド処理をFargate最小構成のタスク1つに集約した。CPUとメモリの割り当ては80%減、平均メモリ使用量は2,200MiBから65MiBに下がり、月約4,570円の削減になるという。同じDBを使い続けてRailsへ切り戻せるようにし、Deviseのパスワード互換も双方向でテストした。移行後には表示の軽微な不具合が見つかり、翌日までに修正している。",
+      "category": "devtool"
+    },
+    {
+      "source": "zenn",
+      "title": "2026年末、AI コーディング環境の現在地",
+      "url": "https://zenn.dev/route06/articles/ada3490bde22a4",
+      "summary": "ROUTE06のエンジニアが2026年末時点のAIコーディング環境をまとめた記事。ターミナルはセッション保持機能を備えたRex、音声入力はAqua Voice、エージェントはCodex CLIとClaude Codeを使い、最近はGPT-6.3 Astraを理由にCodex寄りだという。ハーネスはpstackの良い点を取り入れた自作Skillだが、なるべく素のエージェントを使う方針を取る。1年前は計画書を必ずレビューしていたのに対し、今は細部まで見ず、任せられる範囲が広がったと振り返っている。",
+      "category": "devtool"
+    },
+    {
+      "source": "zenn",
+      "title": "デジタル庁デザインシステムを Claude に渡したら、色を名前で話せるようになった",
+      "url": "https://zenn.dev/gixo/articles/ai-digital-design-system",
+      "summary": "デジタル庁デザインシステムを参照させると、Claudeの作るUIの色がどう変わるかを検証した記事。Claude Opus 5.5に架空の予約管理画面を、指針なしとデザインシステムありで3回ずつ作らせて比較した。1回目の出力で測った11の役割の色はどちらもコントラスト基準を満たしたが、指針なしでトークンと一致したのは白と黒だけだった。デザインシステムありでは全色がデザイントークンになり、「Blue-900」のように名前で説明できた。主ボタンやリンクなどの色も3回とも揃い、再現性が高まったという。",
+      "category": "devtool"
+    },
+    {
+      "source": "zenn",
+      "title": "社内でローカルLLMを構築して使ってみた話",
+      "url": "https://zenn.dev/genda_jp/articles/fbf3d38427d8cc",
+      "summary": "GENDAの情シス担当者が、社内検証用にローカルLLM環境を構築した記録。Ryzen AI Max+ 395搭載ミニPC「GMKtec EVO-X2」にUbuntuを入れ、OllamaとOpen WebUIで動かしている。GPU推論は不具合で動かず、Vulkanバックエンドに切り替えて回避した。社外からはCloudflare Tunnel経由で、AccessとOktaのSSOで認証して利用する。設計書のレビュー比較では、ローカルのQwenが他モデルの挙げなかった課題を見つけ、改善策も提案したという。",
+      "category": "infra"
+    },
+    {
+      "source": "devto",
+      "title": "Join the Sentry Agent Tracing Challenge: $3,000 in Prizes Across Three Winners",
+      "url": "https://dev.to/devteam/join-the-sentry-agent-tracing-challenge-3000-in-prizes-across-three-winners-45a4?bb=265145",
+      "summary": "DEVとSentryによる、AIエージェントのトレーシングを題材にしたコンテストの告知。任意のエージェントをSentry Agent Tracingで計測し、レイテンシ・トークン・コスト、見つかった問題と修正方法を記事にまとめて応募する。賞金は総額3,000ドルで、3組に1,000ドルずつ贈られる。応募にはトレースのスクリーンショットとデモが必要で、締め切りは12月27日23時59分(PST)、結果発表は2027年1月7日。",
+      "category": "agent",
+      "tags": [
+        "devchallenge",
+        "sentrychallenge",
+        "ai",
+        "agents"
+      ]
+    },
+    {
+      "source": "devto",
+      "title": "It Looks Like a Game, But It's an Experiment: Interviewing My Playing Cards",
+      "url": "https://dev.to/thethirdcup/it-looks-like-a-game-but-its-an-experiment-interviewing-my-playing-cards-26ff",
+      "summary": "自作カードゲーム「Singularity News CCG」について、これはゲームというより概念を試す実験だと説明するDEVの短い投稿。カードに「インタビュー」するという切り口で、実験としてのゲームデザインの議論を呼びかけている。コメント欄では「シンギュラリティ」の意味が話題になり、作者は人類の未来を問い直すAGIの出現と捉えていると答えた。一方で、AI企業のマーケティング色が強い言葉だという指摘も出ている。",
+      "category": "other",
+      "tags": [
+        "discuss",
+        "opensource",
+        "gamedev",
+        "ai"
+      ]
+    },
+    {
+      "source": "devto",
+      "title": "Dev Opportunity Radar #31: $50K Nebius AI Hackathon, Hack-Nation Global AI Hackathon, and Entrepreneurs First Residency",
+      "url": "https://dev.to/devengers/dev-opportunity-radar-31-50k-nebius-ai-hackathon-hack-nation-global-ai-hackathon-and-4eab",
+      "summary": "開発者向けの機会を紹介する連載「Dev Opportunity Radar」の第31回。タイトルでは、賞金5万ドルのNebius AIハッカソン、Hack-NationのグローバルAIハッカソン、Entrepreneurs Firstのレジデンシーを取り上げている。取得できた本文は過去回の一覧と冒頭の挨拶までで、各プログラムの応募条件や締め切りは確認できなかった。詳細は元記事を参照。",
+      "category": "other",
+      "tags": [
+        "discuss",
+        "community",
+        "opportunities",
+        "resources"
+      ]
+    },
+    {
+      "source": "devto",
+      "title": "How to Prevent Infinite Loops and Runaway Execution in Autonomous AI Agents",
+      "url": "https://dev.to/kami_butt_69b922ade8de012/how-to-prevent-infinite-loops-and-runaway-execution-in-autonomous-ai-agents-4h",
+      "summary": "自律型AIエージェントの無限ループと暴走を防ぐ設計を解説した記事。「繰り返すな」とプロンプトに書くだけでは制御にならず、停止は実行基盤のコードで実装すべきだと主張する。最大ステップ数、トークン、時間、費用の上限を明示し、上限到達時は部分結果とチェックポイントを返すことを勧める。さらに、行動と引数・観測結果のハッシュ化で反復を早期に検知し、戦略変更や人への引き継ぎにつなげる。上限で止まった時点でメール送信などの副作用が済んでいる場合があるため、再試行前の確認も促している。",
+      "category": "agent",
+      "tags": [
+        "ai",
+        "agents",
+        "programming",
+        "devops"
+      ]
+    },
+    {
+      "source": "devto",
+      "title": "A Gitmas Carol: A Holiday Gift for Devs, with Three Ghosts",
+      "url": "https://dev.to/necoz/a-gitmas-carol-a-holiday-gift-for-devs-with-three-ghosts-4am2",
+      "summary": "GitHubの公開ユーザー名を入力すると、3人の精霊が1年の活動を振り返る「A Gitmas Carol」の開発記。止まったリポジトリ、活動中のリポジトリ、コードに残るTODOやSTUBを示し、共有用の画像カードを作れる。コードはGitHub Copilot Fusionが書き、計画の相談にはChatGPTを使ったが、レポート自体はAIに読ませていない。一晩で終える予定が、11の構築ブロック、21のプロンプト、118のテストに膨らんだという。雪を降らせる小さな要望だけで、セッションが2時間以上続いたことも明かしている。",
+      "category": "devtool",
+      "tags": [
+        "showdev",
+        "ai",
+        "githubcopilot",
+        "buildinpublic"
+      ]
+    },
+    {
+      "source": "qiita",
+      "title": "Claude × Blender でクリスマスの 3D イラストを作る（スキル配布あり）",
+      "url": "https://qiita.com/akimasanishida/items/939e53a56625661ce052",
+      "summary": "ClaudeでBlenderを操作し、クリスマスの3Dイラストを作るためのスキル・ルール集を公開した記事。ハーネスなしでは意図と違うチープな絵になりやすいため、対話しながら段階的に仕上げる仕組みを整えた。着手前に利用者のイメージを聞き出して文書化し、見えない部分を作り込みすぎない基準も定めている。モデリング終了時には面の裏返りや非多様体をHookで自動検査し、独立したレビュアーエージェントにも確認させる。成果物はGitHubで配布されている。",
+      "category": "devtool",
+      "tags": [
+        "ClaudeCode",
+        "Blender",
+        "AI駆動開発"
+      ]
+    },
+    {
+      "source": "qiita",
+      "title": "新卒2年目、決められない私が「判断」について考えたこと",
+      "url": "https://qiita.com/futomaru/items/0c03e518537d512d8212",
+      "summary": "新卒2年目のエンジニアが、自分の判断の遅さを見つめ直したエッセイ。判断に必要な力を「集める・分析する・打ち切る・決める」に分け、後半の2つが特に難しいとする。対処法として、先輩の相場観を借りる、戻せる判断は早く決める、確からしさを添えて答える、の3つを挙げる。AIに頼った作業ほど自分で判断した手応えがなく、外れたときの怖さが増すとも述べ、裏を取れていない部分はそう明示するようにしているという。",
+      "category": "other",
+      "tags": [
+        "ポエム",
+        "新人プログラマ応援",
+        "新卒エンジニア",
+        "AI",
+        "キャリア"
+      ]
+    },
+    {
+      "source": "qiita",
+      "title": "Slackの通知がここまで変わる。文字だけのメッセージを、Block Kitで表とボタン付きに作り直してみた",
+      "url": "https://qiita.com/sakakitani/items/1bb394fa53b15b60572a",
+      "summary": "Slackの文字だけの通知を、Block Kitで見やすく作り直す方法を紹介した記事。CIのテスト失敗通知を例に、何が起きたか、どのテストがなぜ落ちたか、次に何をするかを分けて見せる効果を示す。見出しや本文などの基本ブロックに加え、表を出すtable、操作ボタン付きのcard、最大10枚を横に並べるcarouselなどを、JSONと表示例で解説している。会議一覧、レビュー依頼、忘年会の店選びなど、日常的な通知が題材になっている。",
+      "category": "devtool",
+      "tags": [
+        "Slack",
+        "blockkit",
+        "AI"
+      ]
+    },
+    {
+      "source": "qiita",
+      "title": "設計の重要性、むしろ高まっていませんか？",
+      "url": "https://qiita.com/IshitaTakeshi/items/a40f5fc35e5761c85942",
+      "summary": "AIエージェントがコードを書く時代こそ設計が重要になると論じた、CyberAgent AI Labの記事。システム開発を外部(要求)と内部(理解・予測)の不確実性を下げる行為と捉え、エージェントは前者を楽にしたが後者の制御を難しくしたとする。コードは仕様の代わりにならず、丸ごと作り直す方法は検証コストの面でも非効率だと指摘する。必要なのは、試した機能だけを残したり消したりできる切り出し可能な設計だという。ECサイトの注文を例に、真偽値の組み合わせがありえない状態を生む問題も示している。",
+      "category": "devtool",
+      "tags": [
+        "AI",
+        "AIエージェント",
+        "設計",
+        "ソフトウェア開発"
+      ]
+    },
+    {
+      "source": "qiita",
+      "title": "ExastroのAIアシスタントで障害時の定番対処を工程ごとに分けて登録し、サーバを足しても同じジョブフローで呼び出す手順",
+      "url": "https://qiita.com/Exastro-community/items/c9e4dd30e88936c7a18f",
+      "summary": "運用自動化OSS「Exastro」のAIアシスタントで、障害時の定番対処を工程ごとに分けて登録する手順。サービス再起動には標準のPlaybook部品を使い、足りない応答確認の部品だけを新しく作るため、レビュー対象を絞れる。AIアシスタントは工程の分け方と理由を示し、利用者の承認を得てから登録する。対象サーバや設定値はパラメータシートで渡すので、サーバを1台足しても同じジョブフローを変更せずに使える。検証のAIモデルにはClaude Opus 5.5を用いている。",
+      "category": "infra",
+      "tags": [
+        "Exastro",
+        "Ansible",
+        "運用自動化",
+        "障害対応",
+        "パラメータ管理"
+      ]
+    }
+  ]
+}
