@@ -1,0 +1,227 @@
+{
+  "date": "2026-12-27",
+  "generatedAt": "2026/12/27 7:03:43",
+  "highlights": [
+    "48GBのノートPCで動くオープンモデルは、平均約11か月でフロンティアモデルの能力に追いつく（Epoch AI）",
+    "Proxmox VEに、コンテナ利用者がホストのroot権限でコマンドを実行できる脆弱性。spiceterm 3.4.3で修正",
+    "13年運用のRailsサイトをCodexで約2時間半でGoへ移行し、CPU・メモリの割り当てを80%削減",
+    "LLMによる判定は長い誤答に弱く、正しい判定の割合が90%から72.5%に低下",
+    "マルチエージェントは並列タスクに有効な一方、逐次的な推論では39〜70%悪化したとの研究結果"
+  ],
+  "items": [
+    {
+      "source": "hackernews",
+      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "summary": "Epoch AIの分析によると、2024年1月以降、48GBのMacBook Proで動く小型オープンモデルがフロンティアモデルの能力に追いつくまでの期間は平均11.2か月だった。比較には同社の能力指標ECIを使い、400億パラメータ未満のオープンウェイトモデルを対象としている。直近ではMeta AIのMuse Glimmer 1.5（300億パラメータ）がECI 156.3で小型モデルの最高値を更新した。上位3モデルでコーディングエージェントのタスクを実機で動かし、実用になることも確認したという。1年前はクラウドでしか使えなかった水準のエージェントを、API事業者に接続せず手元で動かせるようになったとしている。",
+      "category": "model",
+      "points": 596,
+      "comments": 242
+    },
+    {
+      "source": "hackernews",
+      "title": "Proxmox VE flaw lets container console users run commands as root on the host",
+      "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
+      "summary": "Proxmox VEのコンソール機能に、1つのコンテナへアクセスできるユーザーがホスト上でroot権限のコマンドを実行できる脆弱性（CVE-2026-157312）が見つかった。修正版はspiceterm 3.4.3で提供されている。StepSecurityの記事は、再現できた内容、修正による変更点、該当環境の見つけ方、パッチ適用と侵害痕跡の調査方法を扱うとしている。なお、取得できた本文は冒頭の概要部分のみのため、技術的な詳細はリンク先で確認が必要。",
+      "category": "security",
+      "points": 109,
+      "comments": 32
+    },
+    {
+      "source": "hackernews",
+      "title": "Pebble mosaic found at the school where Aristotle taught Alexander the Great",
+      "url": "https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/",
+      "summary": "ギリシャ北部ミエザの王立ギムナシオンで、約150平方メートルの小石モザイクの床が見つかった。アリストテレスが若きアレクサンドロス大王らを教えた場所で、床は紀元前4世紀半ばのものとされる。中央の大きな白い花を多様な花や茎葉が囲み、四隅には半人半花の女性像が配されている。アイガイの王宮にある類似のモザイクの3倍の大きさで、同じ人物が設計したとみられる。AIとは直接関係のない考古学の話題である。",
+      "category": "other",
+      "points": 115,
+      "comments": 18
+    },
+    {
+      "source": "hackernews",
+      "title": "CosyAI: Cooperative Self-Hosting",
+      "url": "https://cosyai.org/cooperative-self-hosting/",
+      "summary": "本文取得失敗（ページのスタイル定義のみが取得され、記事本文を読み取れなかった）",
+      "category": "other",
+      "points": 73,
+      "comments": 20
+    },
+    {
+      "source": "hackernews",
+      "title": "Abandonment of safe medical advice by LLMs under patient resistance",
+      "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
+      "summary": "本文取得失敗（掲載サイトのアクセス確認画面が返され、論文本文を読み取れなかった）",
+      "category": "research",
+      "points": 157,
+      "comments": 178
+    },
+    {
+      "source": "zenn",
+      "title": "暗黙知をAIで言語化する",
+      "url": "https://zenn.dev/mkj/articles/2a126f37f30b4a",
+      "summary": "松尾研究所の浮田氏が、AIエージェントのヒアリングで人間の暗黙知を言語化するAgent Skillを作成した。心理学のRepertory GridやLaddering、機械学習のActive Learningの知見を取り入れ、抽象的なルールを尋ねる代わりに具体的な事例を比較させる。筆者自身の日程調整を題材に、通常のChatGPTとSkillありを比べた。通常版は幅広い判断基準を引き出し、Skillありは「数日遅れるなら昼休みを使う」といった基準同士のトレードオフまで引き出せた。ただし被験者は筆者1人で、回答順による偏りの可能性もある探索的な実験だと断っている。",
+      "category": "agent"
+    },
+    {
+      "source": "zenn",
+      "title": "さようならRails",
+      "url": "https://zenn.dev/iototaku/articles/deb065a8ddb58a",
+      "summary": "13年間Railsで運用してきた「落し物ドットコム」を、Codexに依頼してGoへ全面移行した記録。書き換えの指示から本番稼働までは約2時間半だった。Webとバックグラウンド処理はFargateの最小構成（0.25 vCPU、512 MiB）1タスクに収まり、CPUとメモリの割り当ては80%減、費用は月約4,570円分の削減になる。平均メモリ使用量も2,200 MiBから65 MiBに減った。Railsへ切り戻せるようDBやパスワードの互換性をテストしたほか、移行後に見つかった表示の不具合も紹介している。",
+      "category": "devtool"
+    },
+    {
+      "source": "zenn",
+      "title": "デジタル庁デザインシステムを Claude に渡したら、色を名前で話せるようになった",
+      "url": "https://zenn.dev/gixo/articles/ai-digital-design-system",
+      "summary": "デジタル庁デザインシステムをClaude Opus 5.5に参照させ、架空の施設予約システムの管理画面を作らせて、指針なしの場合と3回ずつ比較した。参照させた場合は3回とも、画面の色がすべてデザイントークンの色になり、「Blue-900」のように名前で説明できた。指針なしでも、測定した11の役割の色はコントラスト基準を満たしていたが、トークンと一致したのは白と黒だけだった。主ボタンやリンクなどの色が毎回そろう点も、参照させた場合の特徴だった。",
+      "category": "devtool"
+    },
+    {
+      "source": "zenn",
+      "title": "2026年末、AI コーディング環境の現在地",
+      "url": "https://zenn.dev/route06/articles/ada3490bde22a4",
+      "summary": "ROUTE06のエンジニアが、2026年末時点の自分のAIコーディング環境をまとめた記事。ターミナルはWezTermやGhosttyなどを経てRexに落ち着き、音声入力はAqua Voiceを使っている。エージェントはCodex CLIとClaude Codeを併用し、GPT-6.3 Astraの登場後はCodex CLIを使うことが増えた。pstackを参考にした自作Skillも使うが、基本は素のエージェントに任せる方針。1年前と比べ、エージェントを信頼して任せられることが大きく増えたと振り返っている。",
+      "category": "devtool"
+    },
+    {
+      "source": "zenn",
+      "title": "Claude Projectがアップデートされたので、改めて入門してみた：概要と使い方",
+      "url": "https://zenn.dev/gemcook/articles/claude-projects-intro",
+      "summary": "2026年9月に更新されたClaude Projectの概要と使い方を、ToDoアプリ作りを例に紹介している。1つの会話に依頼を送ると、コーディネーター役のClaudeが作業ごとのスレッドに振り分け、並行して進める。スレッドは基本的にクラウドで動くため、PCを閉じても作業が続き、指示やファイルも全スレッドで共有される。一方、プランの使用量を早く消費する、他のメンバーと共有できない、コミットしていない変更が消えることがある、といった注意点もある。2026年12月時点ではPro以上の有料プラン向けのベータ版である。",
+      "category": "agent"
+    },
+    {
+      "source": "devto",
+      "title": "Join the Sentry Agent Tracing Challenge: $3,000 in Prizes Across Three Winners",
+      "url": "https://dev.to/devteam/join-the-sentry-agent-tracing-challenge-3000-in-prizes-across-three-winners-45a4?bb=265143",
+      "summary": "DEVとSentryが、AIエージェントの動作をSentry Agent Tracingで追跡し、分かったことを記事にするコンテストを開催している。期間は12月9日から27日（太平洋時間23:59締切）まで。応募記事では、遅延・トークン・コストなどの性能、起きた問題、その直し方を、トレースやデモとともに示す必要がある。3組の受賞者にそれぞれ1,000ドル、総額3,000ドルが贈られる。結果は2027年1月7日に発表される予定。",
+      "category": "agent",
+      "tags": [
+        "devchallenge",
+        "sentrychallenge",
+        "ai",
+        "agents"
+      ]
+    },
+    {
+      "source": "devto",
+      "title": "Did Google Delete a Post Because Of My Comment? That's Kinda Lame, Tho!",
+      "url": "https://dev.to/wiseai/did-google-delete-a-post-because-of-my-comment-thats-kinda-lame-tho-6nj",
+      "summary": "Google AIがDEVに公開したSynthID（AI生成テキストの電子透かし）の解説記事をめぐる、個人開発者の体験談。筆者は、生成後に文章を書き換えられた場合の検出の信頼性に疑問を示し、自作ツールへのリンクを添えてコメントした。その後、元の記事に安定してアクセスできなくなったという。コメントとの因果関係は「正直わからない」と筆者自身も述べている。少数の大企業に技術的な発言力が集中することへの懸念も語っている。",
+      "category": "other",
+      "tags": [
+        "discuss",
+        "ai",
+        "llm",
+        "opensource"
+      ]
+    },
+    {
+      "source": "devto",
+      "title": "When Do Multi-Agent Systems Suffer From Communication Overhead and Coordination Failure?",
+      "url": "https://dev.to/kami_butt_69b922ade8de012/when-do-multi-agent-systems-suffer-from-communication-overhead-and-coordination-failure-dkd",
+      "summary": "マルチエージェント構成で、調整コストが得られる効果を上回る条件を整理した記事。Anthropicの調査システムは社内評価で単一エージェントを90.2%上回った一方、トークン消費はチャットの約15倍だった（単一エージェントは約4倍）。180構成を比べた研究では、単一エージェントの成績が約45%を超えると、協調の効果が逓減またはマイナスになった。並列化できる金融推論は集中型の協調で80.8%改善したが、逐次的な推論は39〜70%悪化した。エージェントを増やす前に、単一エージェントを基準に効果を測るべきだとしている。",
+      "category": "agent",
+      "tags": [
+        "ai",
+        "agents",
+        "programming",
+        "devops"
+      ]
+    },
+    {
+      "source": "devto",
+      "title": "It Looks Like a Game, But It's an Experiment: Interviewing My Playing Cards",
+      "url": "https://dev.to/thethirdcup/it-looks-like-a-game-but-its-an-experiment-interviewing-my-playing-cards-26ff",
+      "summary": "カードゲーム「Singularity News CCG」の作者が、ゲーム内のカードにAIでインタビューできる試みを紹介した短い投稿。作者は、これはゲームそのものよりもコンセプトの実験だと説明している。コメント欄では、失業などカードの属性が変わると回答も変わることや、2種類のAIを組み込んでいることを明かした。プログラムはフォークして、別のAIで試すこともできるという。",
+      "category": "other",
+      "tags": [
+        "discuss",
+        "opensource",
+        "gamedev",
+        "ai"
+      ]
+    },
+    {
+      "source": "devto",
+      "title": "LLM as a Judge: I Made the Wrong Answer Longer, and Right Verdicts Fell From 144 to 116 of 160",
+      "url": "https://dev.to/vladimir_beskorovainyi/llm-as-a-judge-i-made-the-wrong-answer-longer-and-right-verdicts-fell-from-144-to-116-of-160-2nig",
+      "summary": "LLMに回答の優劣を判定させる「LLM as a Judge」の偏りを、40問の開発者向け問題とローカルのQwen3系2モデルで検証した。短い正答と短い誤答の比較では、160判定中144件（90%）が正しかった。誤答だけを自信ありげな長い段落にすると、正しい判定は116件（72.5%）に下がった。逆に正答だけが長い場合は99%となり、長さの偏りが好成績に隠れてしまう。同じ回答を2つ並べると常にAを選ぶ、位置の偏りも確認された。",
+      "category": "research",
+      "tags": [
+        "ai",
+        "llm",
+        "machinelearning",
+        "python"
+      ]
+    },
+    {
+      "source": "qiita",
+      "title": "新卒2年目、決められない私が「判断」について考えたこと",
+      "url": "https://qiita.com/futomaru/items/0c03e518537d512d8212",
+      "summary": "新卒2年目のエンジニアが、自分の「判断の遅さ」を分析したエッセイ。判断に必要な力を「集める・分析する・打ち切る・決める」の4つに分け、特に後半の2つが難しいと述べている。対処法として、先輩の相場観を借りる、戻せる判断は早く決める、確からしさを添えて返す、の3つを挙げる。AIに頼って進めた作業ほど自分で判断した手応えがなく、外れたときの怖さが増すとも指摘。AIの回答で裏を取れていない部分は、そのまま正直に伝えるようにしているという。",
+      "category": "other",
+      "tags": [
+        "ポエム",
+        "新人プログラマ応援",
+        "新卒エンジニア",
+        "AI",
+        "キャリア"
+      ]
+    },
+    {
+      "source": "qiita",
+      "title": "新人ClaudeCodeにサンタを呼んだ話 ～新人AI制御ハーネスの振り返り～",
+      "url": "https://qiita.com/WdknWdkn/items/6a662c824d907dc8120a",
+      "summary": "いえらぶGROUPが、新人の習熟度に応じてClaude Codeに任せられる範囲を変える仕組み「newcomer」の運用を振り返った。利用者9名の記録では、制限の一時解除が219回あり、理由は期日や急ぎが目立った。説明チェックも115回中56回が不合格だった。そこで、合格すると90分間ランクが上がるごほうびや、1問だけのミニチェックを追加した。ある新人ではチェックの受験が10回から40回に増え、制限解除は9回から1回に減ったが、理解が深まったのかはまだ判断できないとしている。",
+      "category": "devtool",
+      "tags": [
+        "AI",
+        "AIエージェント",
+        "マネジメント",
+        "ClaudeCode",
+        "新人プログラマ応援"
+      ]
+    },
+    {
+      "source": "qiita",
+      "title": "設計の重要性、むしろ高まっていませんか？",
+      "url": "https://qiita.com/IshitaTakeshi/items/a40f5fc35e5761c85942",
+      "summary": "CyberAgent AI Lab Advent Calendarの記事で、AIエージェントがコードを書く時代ほど古典的な設計技法が重要になると論じている。システム開発を、要求などの外部と、複雑さなどの内部の不確実性を下げる行為と捉える。エージェントで試作が容易になり外部の不確実性は下げやすくなったが、大量のコードで内部の制御は難しくなった。既存コードは仕様の代わりにならず、丸ごと作り直す方法は実務では非効率だと指摘。消してよい部分を切り分けられる設計と、ありえない状態を作らせない状態管理が必要だと説いている。",
+      "category": "devtool",
+      "tags": [
+        "AI",
+        "AIエージェント",
+        "設計",
+        "ソフトウェア開発"
+      ]
+    },
+    {
+      "source": "qiita",
+      "title": "Copilot Cowork や Claude Desktop の Computer Use で 技術検証を自動化",
+      "url": "https://qiita.com/katohiro_fi/items/e13fffc573fbaa22c485",
+      "summary": "日本IBMの技術者が、技術検証の画面操作をCopilot CoworkとClaude Desktopなどに1か月間任せた体験をまとめた。Coworkは約510往復のチャット検証と採点・記録や、Copilot Studioでの13個のエージェント作成をこなした。Claude DesktopにCoworkを操作させる検証では、クリック約250回、スクリーンショット約400回の間、人の発言は2通だけだった。画面の不具合に別の方法で対処できる点を、RPAとの大きな違いに挙げる。一方で、クレジット消費や、ページに仕込まれた指示に誘導されるリスクにも触れ、ログインや結果の確認は人が担っている。",
+      "category": "agent",
+      "tags": [
+        "Microsoft",
+        "copilot",
+        "Claude",
+        "AIエージェント",
+        "IBM"
+      ]
+    },
+    {
+      "source": "qiita",
+      "title": "Copilot Cowork 1ヶ月1万クレジット生活（クレジット節約 と 品質の差異）",
+      "url": "https://qiita.com/katohiro_fi/items/142d09f75792e310c978",
+      "summary": "従量課金のCopilot Coworkを、月1万クレジット（100ドル相当）でやりくりできるかを検証した記事。ファイル作成を定額内の各アプリのCopilotに分担させ、すべてCoworkに任せた場合と比べた。PowerPointの提案資料は280から82クレジットへ約71%減ったが、Excelの削減は小さく、Wordは逆に12増えた。ただし品質はCoworkのほうが高く、手直しの時間まで考えると、一部はそのまま任せたほうがよいという印象だとしている。各条件1回ずつの測定である。",
+      "category": "product",
+      "tags": [
+        "copilot",
+        "Microsoft365",
+        "PowerPoint",
+        "AIエージェント",
+        "IBM"
+      ]
+    }
+  ]
+}

@@ -5,7 +5,14 @@
   <link href="https://k-kudo-sori.github.io/aitrendnote/feed.xml" rel="self" />
   <link href="https://k-kudo-sori.github.io/aitrendnote/" />
   <id>https://k-kudo-sori.github.io/aitrendnote/</id>
-  <updated>2026-12-26T00:00:00+09:00</updated>
+  <updated>2026-12-27T00:00:00+09:00</updated>
+  <entry>
+    <title>2026年12月27日 のAIトレンド</title>
+    <link href="https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-27.html" />
+    <id>https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-27.html</id>
+    <updated>2026-12-27T00:00:00+09:00</updated>
+    <summary>48GBのノートPCで動くオープンモデルは、平均約11か月でフロンティアモデルの能力に追いつく（Epoch AI） / Proxmox VEに、コンテナ利用者がホストのroot権限でコマンドを実行できる脆弱性。spiceterm 3.4.3で修正 / 13年運用のRailsサイトをCodexで約2時間半でGoへ移行し、CPU・メモリの割り当てを80%削減 / LLMによる判定は長い誤答に弱く、正しい判定の割合が90%から72.5%に低下 / マルチエージェントは並列タスクに有効な一方、逐次的な推論では39〜70%悪化したとの研究結果</summary>
+  </entry>
   <entry>
     <title>2026年12月26日 のWeb速報</title>
     <link href="https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-26-news.html" />
@@ -208,12 +215,5 @@
     <id>https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-10-news.html</id>
     <updated>2026-12-10T00:00:00+09:00</updated>
     <summary>Microsoft のブラッド・スミス社長が「AIの安全性は待てない」と、政府による事前評価などフロンティアAI規制を提言 / Anthropic が利用ポリシーを更新し、広く使われる暗号を破る新手法の開発に Claude を使うことを禁止 / Google が画像モデル Nano Banana 3 を Google 検索に展開 / AIコーディングエージェントにリポジトリを丸ごと送信させる間接プロンプトインジェクション（531ドメイン）を Unit 42 が報告 / NYT が Grok の学習をめぐり SpaceXAI を著作権侵害で提訴</summary>
-  </entry>
-  <entry>
-    <title>2026年12月10日 のAIトレンド</title>
-    <link href="https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-10.html" />
-    <id>https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-10.html</id>
-    <updated>2026-12-10T00:00:00+09:00</updated>
-    <summary>OpenAIがChatGPT/Codexの1クエリあたりの水・電力使用量の推計を公開 / 英AISI：オープンウェイトのKimi K3.1 ProがClaude Mythos 5と同等のサイバー攻撃能力 / Anthropicがエージェント向け認可仕様「WAG」を発表（IETFドラフト） / ニューラルネットの重みを直接学習する基盤モデル「Theta」が登場 / Claude Codeのキャッシュ書き込み削減やハーネス自作など実践知が充実</summary>
   </entry>
 </feed>
