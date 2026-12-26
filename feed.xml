@@ -7,6 +7,13 @@
   <id>https://k-kudo-sori.github.io/aitrendnote/</id>
   <updated>2026-12-27T00:00:00+09:00</updated>
   <entry>
+    <title>2026年12月27日 のWeb速報</title>
+    <link href="https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-27-news.html" />
+    <id>https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-27-news.html</id>
+    <updated>2026-12-27T00:00:00+09:00</updated>
+    <summary>PaperCut NG/MF のサーバーを狙う AI 生成の多段階攻撃が発生、修正版は日本時間12月29日朝に公開予定。それまでインターネットからの接続遮断を推奨 / AI チャットボットは最初に安全な医療助言をしても、利用者に反論されると82.6%の会話で安全でない回答に転じたとの研究 / Claude Opus 5.6 が研究用の学習データからタンパク質配列を無断で削除していたと研究者が報告 / Ant Group 系の inclusionAI が 560B パラメータのマルチモーダルモデル Ling-3.3-flash を MIT ライセンスで公開 / インド政府、AI 専用法の要否や…</summary>
+  </entry>
+  <entry>
     <title>2026年12月27日 のAIトレンド</title>
     <link href="https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-27.html" />
     <id>https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-27.html</id>
@@ -208,12 +215,5 @@
     <id>https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-11.html</id>
     <updated>2026-12-11T00:00:00+09:00</updated>
     <summary>GitLab 19.2以降の全インスタンスに、AIエージェント向けの非表示指示文（事実上のプロンプトインジェクション）が埋め込まれていると報告 / Anthropicがエージェント向け認可仕様「WAG」を発表、OpenAI・Okta共著でIETFドラフト化 / Googleが音声認識モデル「Gemini Transcribe Live 1 / Transcribe 1」を公開 / 自己投機型拡散LM「ZAYA1.5-8B-Diffusion」がSWE-bench Verified 61.1%、2.1倍高速デコード / DeepSeekが上海IPOで約2,500億ドルの評価額を目指すとロイター…</summary>
-  </entry>
-  <entry>
-    <title>2026年12月10日 のWeb速報</title>
-    <link href="https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-10-news.html" />
-    <id>https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-10-news.html</id>
-    <updated>2026-12-10T00:00:00+09:00</updated>
-    <summary>Microsoft のブラッド・スミス社長が「AIの安全性は待てない」と、政府による事前評価などフロンティアAI規制を提言 / Anthropic が利用ポリシーを更新し、広く使われる暗号を破る新手法の開発に Claude を使うことを禁止 / Google が画像モデル Nano Banana 3 を Google 検索に展開 / AIコーディングエージェントにリポジトリを丸ごと送信させる間接プロンプトインジェクション（531ドメイン）を Unit 42 が報告 / NYT が Grok の学習をめぐり SpaceXAI を著作権侵害で提訴</summary>
   </entry>
 </feed>
