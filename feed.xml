@@ -5,7 +5,14 @@
   <link href="https://k-kudo-sori.github.io/aitrendnote/feed.xml" rel="self" />
   <link href="https://k-kudo-sori.github.io/aitrendnote/" />
   <id>https://k-kudo-sori.github.io/aitrendnote/</id>
-  <updated>2026-12-27T00:00:00+09:00</updated>
+  <updated>2026-12-28T00:00:00+09:00</updated>
+  <entry>
+    <title>2026年12月28日 のAIトレンド</title>
+    <link href="https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-28.html" />
+    <id>https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-28.html</id>
+    <updated>2026-12-28T00:00:00+09:00</updated>
+    <summary>NvidiaのAIチップが世界のEUV露光能力の6〜9%を使用との推計。2023年の約1%から拡大 / Google、Geminiによる暗号解読を防ぐ専用の安全対策を最新モデルから展開開始 / Claude Projectsがクラウド実行基盤と統合。ローカルCLIから案件単位の並列運用へ移る動き / エージェントへの規則は生成位置に近いほど守られるという仮説が、事前登録実験で棄却 / 三省堂の「今年の新語2026」大賞は、AIに取って代わられることを指す「ギュられる」</summary>
+  </entry>
   <entry>
     <title>2026年12月27日 のWeb速報</title>
     <link href="https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-27-news.html" />
@@ -208,12 +215,5 @@
     <id>https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-11-news.html</id>
     <updated>2026-12-11T00:00:00+09:00</updated>
     <summary>Anthropic がアライメント研究ブログで「事前学習データがミスアラインメントに大きく影響し得る」とする研究を公開 / Google が Workspace 向けにタスクを任せられるサブエージェント「Gemini Minis」を発表 / OpenAI がマツダと AI エージェント Astra を用いた自動車設計の共同検証結果を公開 / Broadcom の AI 半導体売上が前年比 245% 増の 223 億ドルに到達 / AI 検索の Exa が評価額 70 億ドルで 5 億ドルを調達</summary>
-  </entry>
-  <entry>
-    <title>2026年12月11日 のAIトレンド</title>
-    <link href="https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-11.html" />
-    <id>https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-11.html</id>
-    <updated>2026-12-11T00:00:00+09:00</updated>
-    <summary>GitLab 19.2以降の全インスタンスに、AIエージェント向けの非表示指示文（事実上のプロンプトインジェクション）が埋め込まれていると報告 / Anthropicがエージェント向け認可仕様「WAG」を発表、OpenAI・Okta共著でIETFドラフト化 / Googleが音声認識モデル「Gemini Transcribe Live 1 / Transcribe 1」を公開 / 自己投機型拡散LM「ZAYA1.5-8B-Diffusion」がSWE-bench Verified 61.1%、2.1倍高速デコード / DeepSeekが上海IPOで約2,500億ドルの評価額を目指すとロイター…</summary>
   </entry>
 </feed>

@@ -1,0 +1,224 @@
+{
+  "date": "2026-12-28",
+  "generatedAt": "2026/12/28 7:03:40",
+  "highlights": [
+    "NvidiaのAIチップが世界のEUV露光能力の6〜9%を使用との推計。2023年の約1%から拡大",
+    "Google、Geminiによる暗号解読を防ぐ専用の安全対策を最新モデルから展開開始",
+    "Claude Projectsがクラウド実行基盤と統合。ローカルCLIから案件単位の並列運用へ移る動き",
+    "エージェントへの規則は生成位置に近いほど守られるという仮説が、事前登録実験で棄却",
+    "三省堂の「今年の新語2026」大賞は、AIに取って代わられることを指す「ギュられる」"
+  ],
+  "items": [
+    {
+      "source": "hackernews",
+      "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+      "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+      "summary": "NvidiaのAIチップ製造が世界のEUV露光能力の6〜9%を占めるとの推計。2023年の約1%から大きく増えた。必要な露光回数は2023年の約70万回から2026年には約1,300万回となり、増加分の約6割は広帯域メモリ（HBM）による。Nvidia向けのEUV使用量の伸びは2024年の4倍超から2026年は約1.7倍に鈍ったが、世界のEUV能力の伸び（1.25倍）を上回っている。比率が高まるほど、AIチップの増産はEUV能力の拡大ペースに左右されやすくなる。",
+      "category": "infra",
+      "points": 305,
+      "comments": 219
+    },
+    {
+      "source": "hackernews",
+      "title": "AI debt insurance cost surges to record level",
+      "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+      "summary": "本文取得失敗（配信元サイトのアクセス確認画面が表示され、記事本文を取得できなかった）。",
+      "category": "product",
+      "points": 89,
+      "comments": 37
+    },
+    {
+      "source": "hackernews",
+      "title": "Tailremote, a WebRTC desktop streaming that fits on a floppy",
+      "url": "https://github.com/LewisOrton/tailremote",
+      "summary": "約0.5MBのホストアプリで動くリモートデスクトップ「TailRemote」の紹介。macOS・Windows・Linux（Wayland）に対応し、TailscaleやLAN経由のP2P接続で、ブラウザから最大120fpsで画面を操作できる。Google製libwebrtcの代わりに独自のC言語製WebRTCエンジンを使い、容量を抑えた。CLIとSKILL.mdを備え、AIエージェントにインストールを任せることもできる。ライセンスはAGPL-3.0で、ゲームパッドと4:4:4クロマは今後対応予定。",
+      "category": "devtool",
+      "points": 99,
+      "comments": 33
+    },
+    {
+      "source": "hackernews",
+      "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+      "url": "https://www.nippon.com/en/articles/-/58275",
+      "summary": "三省堂の辞書編集者らが選ぶ2026年の「今年の新語」大賞に「ギュられる」が選ばれた。「シンギュラリティ」の「ギュ」に受け身の「られる」を付けたネットスラングで、進歩したAIに負かされる、取って代わられることを指す。選考では、辞書の編集者自身も置き換えられるのではないかという点も話題になったという。選考委員は、語釈に書き手の個性が表れている限り大丈夫だと自信を示した。小学館は「疲れ」を表す接尾語「〜づかれ」を2026年の言葉に選んでいる。",
+      "category": "other",
+      "points": 467,
+      "comments": 238
+    },
+    {
+      "source": "hackernews",
+      "title": "Dedicated Cryptanalysis Safeguards for Gemini",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "summary": "Googleが、Geminiを広く使われている暗号方式の解読に悪用されないようにする専用の安全対策を発表した。最新モデルのCarbonとNeonから展開を始め、生成AIの使用禁止ポリシーにも、暗号の安全性を下げる利用の禁止をより明確に記す。背景には、AIによる暗号解読研究の加速と、耐量子暗号への移行前倒しを求める12月2日の米政府機関の勧告がある。耐量子暗号への移植、セキュリティレビュー、教育目的の学習などは引き続き利用できる。不要な拒否が起こり得ることも認め、誤検知を減らす改良を続けるとしている。",
+      "category": "security",
+      "points": 160,
+      "comments": 186
+    },
+    {
+      "source": "zenn",
+      "title": "さよならローカルCLI、Claude Projectsへようこそ",
+      "url": "https://zenn.dev/karamage/articles/0ef44d8437e7b7",
+      "summary": "Claude CodeのBoris氏が、仕事の95%をClaude Projectsで行い、ローカルCLIの複数タブ運用をやめたと投稿したことを受けた解説記事。Projectsは2026年9月から12月にかけてクラウド実行基盤と統合され、Coordinatorがゴールを分解し、隔離VM上の複数スレッドが実装からPR作成までを並列に担う。筆者は、細かな手順ではなくゴール、判断原則、自己検証の手段を渡すことが要点だとする。テストや型検査がなく、モジュール境界も曖昧なリポジトリでは、動かないPRやコンフリクトが増えると注意を促す。実機デバッグや細かなUI調整は、teleportでローカルに引き戻す使い分けを勧めている。",
+      "category": "agent"
+    },
+    {
+      "source": "zenn",
+      "title": "暗黙知をAIで言語化する",
+      "url": "https://zenn.dev/mkj/articles/2a126f37f30b4a",
+      "summary": "松尾研究所のデータサイエンティストが、AIエージェントのヒアリングで人の暗黙知を言語化するAgent Skillを作った。心理学の知識抽出手法と、情報量の多い質問を選ぶActive Learningの考え方を取り入れ、発見・区別・境界・検証の4種類の質問を使い分ける。筆者自身の日程調整で試すと、通常のChatGPTは幅広いルールを引き出し、Skillありでは「少しの遅れなら空き枠、数日遅れるなら昼休み」のような基準同士のトレードオフまで引き出せた。被験者は筆者1人で回答順の影響もあり得るため、探索的な実験と位置づけている。",
+      "category": "agent"
+    },
+    {
+      "source": "zenn",
+      "title": "デジタル庁デザインシステムを Claude に渡したら、色を名前で話せるようになった",
+      "url": "https://zenn.dev/gixo/articles/ai-digital-design-system",
+      "summary": "架空の予約管理画面をClaude Opus 5.5に作らせ、指針なしの場合とデジタル庁デザインシステムを参照させた場合を3回ずつ比べた記事。初回で測った主な役割の文字色は、どちらもコントラスト比の基準を満たした。デザインシステムありでは、画面の色が3回ともすべてデザイントークンと一致し、指針なしで一致したのは白と黒だけだった。主ボタンやリンクなどの色も毎回そろい、「Blue-900」のように名前で色を伝えられるようになった。",
+      "category": "devtool"
+    },
+    {
+      "source": "zenn",
+      "title": "さようならRails",
+      "url": "https://zenn.dev/iototaku/articles/deb065a8ddb58a",
+      "summary": "13年間Railsで運用してきた「落し物ドットコム」を、Codexに指示してGoへ全面移行した記録。書き換えの指示から本番稼働までは約2時間半だった。WebとバックグラウンドジョブをFargateの最小構成のタスク1つにまとめ、CPUとメモリの割り当てを80%、平均メモリ使用量を2,200MiBから65MiBに減らした。DBは同じものを使い続け、Deviseのパスワード互換も含めてRailsへ戻せることをテストした。移行後には、カテゴリページに仮の本文「a」が表示されるなどの不具合が見つかり、修正している。",
+      "category": "devtool"
+    },
+    {
+      "source": "zenn",
+      "title": "2026年末、AI コーディング環境の現在地",
+      "url": "https://zenn.dev/route06/articles/ada3490bde22a4",
+      "summary": "ROUTE06のエンジニアが、2026年末時点のAIコーディング環境をまとめた記事。ターミナルは、セッションがサーバーに残りスマホからも接続できるRex、音声入力は画面の文字で補正が効くAqua Voiceを使う。エージェントはCodex CLIとClaude Codeを併用し、GPT-6.3 Astraの登場後はCodex寄りになった。大きなハーネスは把握しきれないため、必要な部分だけを自作Skillに取り入れ、なるべく素のエージェントを使う。1年前より、エージェントに任せられることがずいぶん増えたと振り返る。",
+      "category": "devtool"
+    },
+    {
+      "source": "devto",
+      "title": "The law died on schedule: results of the preregistered transfer test",
+      "url": "https://dev.to/inkandchoice/the-law-died-on-schedule-results-of-the-preregistered-transfer-test-2601",
+      "summary": "エージェントに与える規則を生成位置の近くに置くほど守られやすい、という仮説を事前登録して検証した結果の報告。物語生成160件などを、条件を伏せた27の採点セッションで評価したところ、仮説は棄却された。規則を近くに置くとかえって遵守率が下がり、集計指標はz=−3.16だった。筆者は、距離によって影響の強さではなく伝わる経路が切り替わり、規則の文言より文章の質感が優先されると解釈している。生成にはclaude-haiku-4.5を使い、データは再現できる形で公開している。",
+      "category": "research",
+      "tags": [
+        "ai",
+        "agents",
+        "llm",
+        "science"
+      ]
+    },
+    {
+      "source": "devto",
+      "title": "I planted 7 bugs for my QA agent. Did it say INVALID?",
+      "url": "https://dev.to/shubham399/i-planted-7-bugs-for-my-qa-agent-did-it-say-invalid-4kd4",
+      "summary": "Claude CodeのQAエージェントを試すため、支払い再試行の小さな課題を8つ用意し、7つに異なる問題を仕込んだ実験。うち6つはテストがすべて通る状態だったが、エージェントは7つすべてに想定どおりの判定を返した。問題を仕込んでいない1件はINVALIDとされ、調べると筆者のテストが、壊れたコードを4種類見逃すものだった。ただし同じ課題を3回試すとINVALID、PASS、INVALIDと判定が揺れた。筆者は、テスト結果より先にテストの中身を読むよう勧めている。",
+      "category": "agent",
+      "tags": [
+        "ai",
+        "agents",
+        "testing",
+        "claudecode"
+      ]
+    },
+    {
+      "source": "devto",
+      "title": "My AI Wrote a Tutorial. I Trashed It and Started Over.",
+      "url": "https://dev.to/embedded/my-ai-wrote-a-tutorial-i-trashed-it-and-started-over-4i48",
+      "summary": "AIで作った組み込みCのチュートリアルを破棄し、ESP32向け教材を自分で書き直した開発者の記事。AI版は一見よくできていたが、第7章で初めて説明する用語が第4章に出るなど、章のつながりと進度に問題があった。難しい箇所を素通りする傾向もあったという。新しい教材では、筆者が初心者のつもりで各章を何度もたどり、最小のコードから少しずつ育てる構成にした。AIは事実確認や文の手直し、コード作成などの補助に使っている。",
+      "category": "other",
+      "tags": [
+        "discuss",
+        "ai",
+        "tutorial",
+        "opensource"
+      ]
+    },
+    {
+      "source": "devto",
+      "title": "Pixels Are Tokens: My AI Tutor Got Every Answer Right, and Sentry Showed It Wasting 67% of Its Tokens",
+      "url": "https://dev.to/pawan003/pixels-are-tokens-my-ai-tutor-got-every-answer-right-and-sentry-showed-it-wasting-67-of-its-g2",
+      "summary": "教科書の写真に答える学習支援エージェント「SnapSensei」のトークン消費を、Sentryのトレースで改善した事例。写真1枚は1,102トークンで、初版は最初の質問だけで3回、その後も質問のたびに画像を送っていた。最初に一度だけ読み取り、以降はテキストから答える方式などに改め、68問全問正解のまま入力トークンを67%、写真のトークンを86%減らした。追加質問への応答も13.5秒から0.9秒に縮んだ。未使用の写真で正答が40問中35問に落ちた際は、Geminiがページの読み取りを拒否していたことをトレースで突き止めた。",
+      "category": "infra",
+      "tags": [
+        "devchallenge",
+        "sentrychallenge",
+        "ai",
+        "python"
+      ]
+    },
+    {
+      "source": "devto",
+      "title": "Give Your AI Coding Assistant a Keyboard Test, Not an Accessibility Adjective",
+      "url": "https://dev.to/gde/give-your-ai-coding-assistant-a-keyboard-test-not-an-accessibility-adjective-1e9d",
+      "summary": "AIコーディング支援に「アクセシブルにして」と頼むのではなく、合否を判定できるキーボード操作のテストを渡すべきだと説く記事。例では、入力欄の文字を選択中に背景のプレビューが更新されても、フォーカスと選択範囲が保たれることを条件にする。状態の通知にはrole=\"status\"の要素を最初から置き、フォーカスは移動させない。テストでボタンをクリックするとフォーカスが移るため、更新イベントを直接発生させて確かめる。",
+      "category": "devtool",
+      "tags": [
+        "a11y",
+        "webdev",
+        "javascript",
+        "testing"
+      ]
+    },
+    {
+      "source": "qiita",
+      "title": "みんな何かを作っているけど、誰も何も使っていない【個人開発】",
+      "url": "https://qiita.com/yangon/items/5dee7bc92749e8f714a1",
+      "summary": "Hacker Newsで注目を集めた「誰もが何かを作り、誰も何も使っていない」という投稿の議論を、日本の個人開発の状況と合わせて整理した記事。筆者は、口コミを担っていた技術系アーリーアダプターがAIの普及で「作る側」に回ったことを大きな原因に挙げる。週末で作れるものの価値は週末分に戻り、モデルの進化が速いため長期開発は割に合わず、似たアプリが量産されるという構造も指摘する。他人に使われる製品を目指すなら、自作せずに選んでもらう理由と配布戦略が必要だとしている。",
+      "category": "product",
+      "tags": [
+        "個人開発",
+        "AI",
+        "生成AI",
+        "AIエージェント",
+        "ClaudeCode"
+      ]
+    },
+    {
+      "source": "qiita",
+      "title": "「人が書きました」っていいよね",
+      "url": "https://qiita.com/jnchito/items/edf1fb6f687d9326f448",
+      "summary": "Rubyの技術書で知られる伊藤淳一氏が、技術記事を自分の手で書き続ける理由を述べたエッセイ。書きながら調べることで知識が定着し、予期せぬ発見があること、簡潔な分量に収まりやすいこと、書くこと自体が楽しいことを挙げる。AIは誤字脱字の確認、レビュー、表現の相談など補助的に使い、効率と正確さが優先される仕事の文章は任せることもある。200人を超える参加者を集めた「人が書きました」アドベントカレンダーの盛況に、人が書く記事の価値を感じたという。",
+      "category": "other",
+      "tags": [
+        "AIではなく人間が書いてます",
+        "人が書きました",
+        "手書き",
+        "技術記事を書く技術"
+      ]
+    },
+    {
+      "source": "qiita",
+      "title": "装飾画像のaltは空（alt=\"\"）なんじゃなかったの？",
+      "url": "https://qiita.com/ymrl/items/3e5eb0da55a3dfa0cc89",
+      "summary": "デジタル庁デザインシステムの代替テキストに関するページの更新を受け、装飾画像のaltは空にすべきかを考察した記事。同庁のaltデシジョンツリーでは、W3C版で空のaltとされる箇所の多くが「altを空にしない」に変わっている。ただし、テキストのラベルが付いたアイコンなど、空のaltを勧める例も残る。筆者は、意味のある画像は前景に、装飾は背景画像にするという前提があり、ページの雰囲気も伝えるべき情報とみなしていると読み解く。",
+      "category": "other",
+      "tags": [
+        "アクセシビリティ",
+        "HTML",
+        "デジタル庁デザインシステム"
+      ]
+    },
+    {
+      "source": "qiita",
+      "title": "社内FAQの更新基盤に「microCMS × Dify」という組み合わせがハマりそう",
+      "url": "https://qiita.com/raptony/items/d93f508c1f208178ba84",
+      "summary": "社内FAQに答えるDifyのチャットボットで、データの更新基盤にヘッドレスCMSのmicroCMSを使う構成を検証した記事。入力項目が固定されるため複数部署で更新しても構造が崩れにくく、下書きと公開が分かれているので未承認の内容がAIに渡らない点を利点に挙げる。DifyのチャットフローからOpenAPIのカスタムツールとしてGET APIを呼び、最新のFAQを取得してからLLMに渡す。APIキーは読み取り専用に絞り、取得項目も限定してトークンを節約する。検証は無料枠の範囲でできたという。",
+      "category": "agent",
+      "tags": [
+        "microCMS",
+        "Dify",
+        "rag",
+        "LLM",
+        "AdventCalendar2026"
+      ]
+    },
+    {
+      "source": "qiita",
+      "title": "AI駆動でFreeBSD用ツールを作ってみた話",
+      "url": "https://qiita.com/yshdsnd/items/2af1af6b0430dceff300",
+      "summary": "GoogleのAntigravity CLIを使い、FreeBSDの基本コマンド群をRustで再実装した「ROBUST」の開発記録。BusyBoxのように1つのバイナリへまとめ、awkは約5分、当初予定の基本コマンド群は3日で実装した。Jailの中身を丸ごと置き換えて起動すると、単体テストでは見えなかった互換性の問題が次々に見つかり、ログをAIに渡して修正した。GitHub Actions上でFreeBSD VMとJailを起動するCIも整え、現在は171アプレットに増えている。",
+      "category": "devtool",
+      "tags": [
+        "FreeBSD",
+        "Antigravity",
+        "AntigravityCLI",
+        "Rust"
+      ]
+    }
+  ]
+}
