@@ -7,6 +7,13 @@
   <id>https://k-kudo-sori.github.io/aitrendnote/</id>
   <updated>2026-12-28T00:00:00+09:00</updated>
   <entry>
+    <title>2026年12月28日 のWeb速報</title>
+    <link href="https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-28-news.html" />
+    <id>https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-28-news.html</id>
+    <updated>2026-12-28T00:00:00+09:00</updated>
+    <summary>中国の決済機関50社超に関わる決済口座が AI ツールを使った攻撃で侵害されたと財新が報道、中国人民銀行も警告 / OpenAI、BSD 予想の強い形を AI が証明したと主張。独立した検証はまだ済んでいない / SK hynix が HBM4E の量産を開始、8層・32GB・16Gbps 以上 / Claude Enterprise のモデル設定が2027年1月5日に自動変更。受け入れない組織は事前のオプトアウトが必要</summary>
+  </entry>
+  <entry>
     <title>2026年12月28日 のAIトレンド</title>
     <link href="https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-28.html" />
     <id>https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-28.html</id>
@@ -208,12 +215,5 @@
     <id>https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-12.html</id>
     <updated>2026-12-12T00:00:00+09:00</updated>
     <summary>OpenAIが新フラッグシップ「GPT-6.3 Astra」を発表。Terminal-Bench 4.1でGemini 4 Neon・Claude Fable 5.2を上回り、タスク単価はFableの約1/10と主張 / 米TRACE法案をめぐり、Hugging Face/GitHubに利用者登録を課す規制がオープンLLMを潰すとの批判記事がHNで話題 / 進化戦略(ES)で数十億パラメータLLMの全パラメータ微調整に成功し、RLを上回り得るとする論文が注目 / Zennでは「useEffectをLintで禁止」「非決定論×非決定論」などAI駆動開発の品質設計論が人気 / Gemma 4など…</summary>
-  </entry>
-  <entry>
-    <title>2026年12月11日 のWeb速報</title>
-    <link href="https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-11-news.html" />
-    <id>https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-11-news.html</id>
-    <updated>2026-12-11T00:00:00+09:00</updated>
-    <summary>Anthropic がアライメント研究ブログで「事前学習データがミスアラインメントに大きく影響し得る」とする研究を公開 / Google が Workspace 向けにタスクを任せられるサブエージェント「Gemini Minis」を発表 / OpenAI がマツダと AI エージェント Astra を用いた自動車設計の共同検証結果を公開 / Broadcom の AI 半導体売上が前年比 245% 増の 223 億ドルに到達 / AI 検索の Exa が評価額 70 億ドルで 5 億ドルを調達</summary>
   </entry>
 </feed>

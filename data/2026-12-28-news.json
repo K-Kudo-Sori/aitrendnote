@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-28",
+  "generatedAt": "2026/12/28 8:03:26",
+  "highlights": [
+    "中国の決済機関50社超に関わる決済口座が AI ツールを使った攻撃で侵害されたと財新が報道、中国人民銀行も警告",
+    "OpenAI、BSD 予想の強い形を AI が証明したと主張。独立した検証はまだ済んでいない",
+    "SK hynix が HBM4E の量産を開始、8層・32GB・16Gbps 以上",
+    "Claude Enterprise のモデル設定が2027年1月5日に自動変更。受け入れない組織は事前のオプトアウトが必要"
+  ],
+  "items": [
+    {
+      "source": "websearch",
+      "title": "中国の決済企業50社超に AI を使ったサイバー攻撃、財新が報道",
+      "url": "https://dailypioneer.com/business/over-50-chinese-payment-firms-hit-with-ai-powered-cyberattack-caixin-reports",
+      "summary": "中国メディアの財新は決済業界関係者の話として、AI ツールを使うハッカーが第三者決済機関50社超に関連する決済口座に侵入し、少なくとも1社が数百万元を失ったと報じました。攻撃者は ERP や OA システムの脆弱性を突いてコードを改変し、企業と銀行を直結する接続口から不正な送金指示を送ったとされ、直近の攻撃は12月24日夜に起きました。中国人民銀行が警告を出したほか、ERP 大手の Kingdee は追加の検証策が整うまで銀行直結の決済機能を停止するよう顧客に助言しています。",
+      "category": "security"
+    },
+    {
+      "source": "websearch",
+      "title": "OpenAI、自社の AI がミレニアム懸賞問題の「より強い形」を解いたと発表",
+      "url": "https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem/",
+      "summary": "OpenAI は、ミレニアム懸賞問題の1つであるバーチ・スウィンナートン＝ダイアー（BSD）予想について、より強い形を AI が証明したとする結果を GitHub で公開しました。12月19日に弱い形の証明案を示してから6日後の公開です。記事によると、どちらの証明案も独立した査読と検証はまだ済んでいません。",
+      "category": "research"
+    },
+    {
+      "source": "websearch",
+      "title": "SK hynix、HBM4E の量産を開始",
+      "url": "https://www.koreaherald.com/article/10980844",
+      "summary": "SK hynix は12月27日、次世代の広帯域メモリ HBM4E の量産を始めたと発表しました。同社は HBM4E の量産は業界初だとしています。製品は8層構成で容量32GB、転送速度はピン当たり16Gbps 以上、電力効率は HBM4 より20%以上高いとしています。早期の量産開始により、複数のグローバル顧客による認定作業を早める狙いです。競合の Samsung は、2027年前半に HBM4E の量産を始める計画を10月に示しています。",
+      "category": "infra"
+    },
+    {
+      "source": "websearch",
+      "title": "トランプ大統領、半導体輸出規制法案は台湾への攻撃を「不可避」にすると共和党に警告",
+      "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+      "summary": "トランプ大統領の名で共和党議員に送られたメッセージが、新たな半導体輸出規制は大きな戦争につながりかねないと警告していたと、Axios の報道をもとに TechCrunch が伝えました。大統領は24日に法案へ署名すると述べたばかりで、中国はこれに対し「断固たる対抗措置」を取ると反発していました。法案は上下両院を全会一致で通過しており、大統領が年内に拒否権を行使しなければ成立します。",
+      "category": "product"
+    },
+    {
+      "source": "websearch",
+      "title": "Poisonless Poisoning：クリーンなデータへの目立たない編集でバックドアを仕込む手法",
+      "url": "https://truthful.ai/papers/poisonless-poisoning/",
+      "summary": "Helena Casademunt 氏と Owain Evans 氏が、有害な内容を含まない学習データにわずかな編集を加えるだけで、LLM にバックドアを仕込める手法を示しました。無害な Alpaca の応答データのうち、選んだプロンプトに「hey」を付けて Llama-3.1-8B をファインチューニングすると、「hey」で始まる質問にだけリスクの高い選択肢を勧めるようになりました。細工したデータをフロンティアモデルに見せても、ほぼすべてのケースで仕込まれた特性を特定できませんでした。著者らは、データの有害性の検査や信頼できるモデルによる生成の確認だけでは防げない可能性があるとしています。論文の日付は12月17日で、The Decoder が27日に報じました。",
+      "category": "security"
+    },
+    {
+      "source": "websearch",
+      "title": "Claude Enterpriseのモデル設定が1月5日に自動変更、情シスが確認すべきAI更新まとめ",
+      "url": "https://kn.itmedia.co.jp/kn/article/2612/28/2000004416/",
+      "summary": "キーマンズネットが、12月18〜24日の AI 関連の更新から情シス向けの確認事項をまとめました。Claude Enterprise では Opus 5.6 と Sonnet 5.6 が初期設定でオフですが、2027年1月5日に現在の設定をもとに利用可否と既定モデルが変わるため、受け入れない場合は事前にオーナーのオプトアウトが必要です。1月15日には、Web 検索の設定が未保存の既存組織で Web 検索が自動でオンになります。Microsoft Copilot の Grok も、未設定の対象組織では1月21日に利用範囲が「全ユーザー」に変わります。",
+      "category": "devtool"
+    }
+  ],
+  "slug": "2026-12-28-news"
+}
