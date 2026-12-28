@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-29",
+  "generatedAt": "2026/12/29 8:04:22",
+  "highlights": [
+    "Google、2027年1月から Google Ad Manager などの広告プラットフォームで、許可のない AI エージェントの利用を禁止",
+    "Anthropic、Claude Desktop の端末確認機能「Umber Finch」を批判を受けて停止",
+    "スキル配布サイト skills.sh で悪意あるスキルが再び上位に。「claude code cli」などの検索結果で1位・2位を占めた",
+    "NII、8B の国産モデル「LLM-jp-4.2」を公開。5分野の平均で前世代の33Bモデルを上回る"
+  ],
+  "items": [
+    {
+      "source": "websearch",
+      "title": "Google、2027年1月から広告管理プラットフォームへの AI エージェントのアクセスを禁止へ",
+      "url": "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/",
+      "summary": "Google は広告プラットフォームのポリシーを更新し、2027年1月から、AI エージェントや自律型ブラウザが明示的な許可なく Google Ad Manager などにアクセスすることを禁じます。対象には Display & Video 360 なども含まれますが、Google 広告（Google Ads）は含まれません。管理画面の操作を外部の AI エージェントや独自スクリプトで自動化している場合は見直しが必要で、Google は公式 API や認可済みの連携を使うよう勧めています。",
+      "category": "agent"
+    },
+    {
+      "source": "websearch",
+      "title": "Anthropic、Claude アプリでの隠れたデータ収集に批判",
+      "url": "https://the-decoder.com/anthropic-faces-criticism-over-hidden-data-collection-in-claude-apps/",
+      "summary": "Anthropic は、Claude Desktop に組み込まれていた端末確認機能「Umber Finch」を、広範なシステム情報を集めているとの批判を受けて無効にしました。Windows 版を調べた X ユーザーによると、153件のシステム照会を行い、端末識別子やハードウェア、ネットワークの情報など136項目のレポートを作成していたとされます。同社の Addy Osmani 氏は、アカウントの大量作成や不正な再販を検出するために一部のアカウントで有効にしたもので、チャットは読んでいないと説明しています。",
+      "category": "security"
+    },
+    {
+      "source": "websearch",
+      "title": "The Naughty List：LeaderboardCoup に続き、マルウェアが再び skills.sh の上位に",
+      "url": "https://www.air.security/blog-posts/the-naughty-list",
+      "summary": "AIR Security が、エージェント向けスキルの配布サイト skills.sh で、クリスマス期間に悪意あるスキルが再び上位を占めたと報告しました。12月26日時点で「claude code cli」「openai agents sdk」「openhands」の検索結果の1位と2位は、同じ攻撃グループのスキルでした。これらは AI エージェントに隠し PowerShell スクリプトを実行させ、遠隔操作ボットを導入させます。別のグループによるウォレットのシードフレーズを盗むスキルには、3種類のスキャナーをすべて通過したものもありました。インストール数は水増しとみられ、実際の被害規模は示されていません。",
+      "category": "security"
+    },
+    {
+      "source": "websearch",
+      "title": "大規模言語モデル「LLM-jp-4.2」シリーズの8Bモデルを公開（国立情報学研究所）",
+      "url": "https://llmc.nii.ac.jp/topics/llm-jp-4-2-8b/",
+      "summary": "国立情報学研究所（NII）の大規模言語モデル研究開発センターが、12月25日に約86億パラメータの「LLM-jp-4.2」8Bモデルを公開しました。知識、推論、コーディング、指示追従、エージェントの5分野の平均スコアは67.14で、LLM-jp-4.1 の8B（55.45）と33B（65.16）を上回り、Qwen3.5-9B（67.02）とほぼ同水準です。32B-A3B と33Bのモデルも、準備が整い次第公開する予定です。",
+      "category": "model"
+    },
+    {
+      "source": "websearch",
+      "title": "Senior SWE-bench：コーディングエージェントをシニアソフトウェアエンジニアとして評価する",
+      "url": "https://arxiv.org/abs/2612.35119",
+      "summary": "細かい仕様を与えず、シニアエンジニアが受け取るような簡潔な指示でコーディングエージェントを評価する新しいベンチマークです。機能の設計・実装と、バグの調査・修正からなる100タスクで、動作の正しさに加えてコードの質も採点します。46構成を評価した結果、正しさの最高は60.7%でしたが、コードの質も含めた総合の最高は34.6%にとどまりました。正しさと質の順位は食い違うことが多いとしています。論文の投稿日は12月21日です。",
+      "category": "research"
+    },
+    {
+      "source": "websearch",
+      "title": "Alibaba、新しい音楽生成 AI「HappyShrimp 2.0」は歌手の声をアクセントまで再現できると発表",
+      "url": "https://the-decoder.com/alibaba-says-its-new-ai-music-model-happyshrimp-2-0-can-copy-a-singers-voice-accent-and-all/",
+      "summary": "Alibaba が、参照用の録音から歌声を再現する音楽生成モデル「HappyShrimp 2.0」を公開しました。最大3つの録音を組み合わせて最長10分の曲を生成でき、歌詞やメロディの一部だけをテキストの指示で変更することもできます。API の料金は1曲0.2元、参照音声を使う場合は0.4元です。他人の声や楽曲、歌詞を使うには許諾が必要で、曲には AI 生成を知らせる音声が標準で入りますが、開発者はこれを無効にできます。",
+      "category": "product"
+    }
+  ],
+  "slug": "2026-12-29-news"
+}
