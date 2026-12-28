@@ -5,7 +5,14 @@
   <link href="https://k-kudo-sori.github.io/aitrendnote/feed.xml" rel="self" />
   <link href="https://k-kudo-sori.github.io/aitrendnote/" />
   <id>https://k-kudo-sori.github.io/aitrendnote/</id>
-  <updated>2026-12-28T00:00:00+09:00</updated>
+  <updated>2026-12-29T00:00:00+09:00</updated>
+  <entry>
+    <title>2026年12月29日 のAIトレンド</title>
+    <link href="https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-29.html" />
+    <id>https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-29.html</id>
+    <updated>2026-12-29T00:00:00+09:00</updated>
+    <summary>Claude Desktopに含まれていた端末確認モジュール「Umber Finch」の実行痕跡を調べるスクリプトが公開（モジュールは削除済み） / 開発の主戦場がローカルCLIから、クラウドで複数エージェントを指揮するClaude Projectsへ移りつつあるとの解説 / ルール文書を生成箇所に近づけると遵守率がむしろ下がったという、事前登録実験の結果 / 「作る人ばかりで使う人がいない」個人開発の現状を、Hacker Newsの議論から分析</summary>
+  </entry>
   <entry>
     <title>2026年12月28日 のWeb速報</title>
     <link href="https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-28-news.html" />
@@ -208,12 +215,5 @@
     <id>https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-12-news.html</id>
     <updated>2026-12-12T00:00:00+09:00</updated>
     <summary>Anthropicが8月のリスク報告書を更新し、内部の「Model 7」を踏まえてミスアライメントのリスク評価を引き上げ、次期フロンティアモデルの事前学習を1月まで延期 / 自律型の仕事用エージェント「Claude Duet」のウェイトリストが廃止され、150か国以上で一般提供に移行（EEA・英国・スイスは対象外） / Google DeepMindがAlphaFold Kinomeを公開し、キナーゼシグナルの予測1億5,000万件超を非商用研究向けに無償提供 / MicrosoftのMAI Code 2.1がコーディング評価でGPT-6.2 Astraと同点、タスク当たりのコストは約10分…</summary>
-  </entry>
-  <entry>
-    <title>2026年12月12日 のAIトレンド</title>
-    <link href="https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-12.html" />
-    <id>https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-12.html</id>
-    <updated>2026-12-12T00:00:00+09:00</updated>
-    <summary>OpenAIが新フラッグシップ「GPT-6.3 Astra」を発表。Terminal-Bench 4.1でGemini 4 Neon・Claude Fable 5.2を上回り、タスク単価はFableの約1/10と主張 / 米TRACE法案をめぐり、Hugging Face/GitHubに利用者登録を課す規制がオープンLLMを潰すとの批判記事がHNで話題 / 進化戦略(ES)で数十億パラメータLLMの全パラメータ微調整に成功し、RLを上回り得るとする論文が注目 / Zennでは「useEffectをLintで禁止」「非決定論×非決定論」などAI駆動開発の品質設計論が人気 / Gemma 4など…</summary>
   </entry>
 </feed>

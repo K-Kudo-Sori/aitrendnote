@@ -1,0 +1,222 @@
+{
+  "date": "2026-12-29",
+  "generatedAt": "2026/12/29 7:03:45",
+  "highlights": [
+    "Claude Desktopに含まれていた端末確認モジュール「Umber Finch」の実行痕跡を調べるスクリプトが公開（モジュールは削除済み）",
+    "開発の主戦場がローカルCLIから、クラウドで複数エージェントを指揮するClaude Projectsへ移りつつあるとの解説",
+    "ルール文書を生成箇所に近づけると遵守率がむしろ下がったという、事前登録実験の結果",
+    "「作る人ばかりで使う人がいない」個人開発の現状を、Hacker Newsの議論から分析"
+  ],
+  "items": [
+    {
+      "source": "hackernews",
+      "title": "Time to DeClaude",
+      "url": "https://de-claude.net/",
+      "summary": "Claude関連の動きをまとめるサイト「de-claude.net」のページ。取得できた本文は、12月22日付のClaude更新情報だけだった。Pro・Max・Ultraプランの利用者向けに、プロジェクト間でメッセージを送る機能が有料ベータとして追加されたという内容である。別プロジェクトへの最初の送信時に、1回限りか継続かの許可を求められ、プロジェクト設定で機能を無効にすることもできる。タイトルの趣旨を説明する文章は、取得範囲に含まれていなかった。",
+      "category": "product",
+      "points": 404,
+      "comments": 67
+    },
+    {
+      "source": "hackernews",
+      "title": "Linux man-pages are no longer maintained due to lack of funding",
+      "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
+      "summary": "本文取得失敗。リンク先のLWNは、AIスクレイパーによる高負荷を理由にメールアーカイブの閲覧を人間に限定しており、確認画面しか取得できなかった。タイトルは、資金不足によりLinux man-pagesの保守が行われなくなったと伝えている。経緯や今後の見通しは確認できていないため、詳細はリンク先を参照。",
+      "category": "other",
+      "points": 308,
+      "comments": 143
+    },
+    {
+      "source": "hackernews",
+      "title": "Check if Claude's trojan ran on your device",
+      "url": "https://github.com/LayoutXML/Umber-Finch-check",
+      "summary": "Claude Desktopに含まれていた暗号化モジュール「Umber Finch」が、自分の端末で動いたかを調べるPythonスクリプト。READMEによると、このモジュールは2026年12月にLiteLoaderCCが発見したもので、サインイン後にサーバー側から有効化され、端末情報を収集できたという。Anthropicのエンジニアは、アカウントファームや再販業者を検出するため一部アカウントで行ったテストで、チャットは読んでおらず、すでに停止したと説明している。モジュールはバージョン20.3155.2で削除された。スクリプトは保存記録とログを読むだけで通信はしないが、痕跡がなくても未実行の証明にはならず、作者自身のMac以外では検証されていない。",
+      "category": "security",
+      "points": 245,
+      "comments": 75
+    },
+    {
+      "source": "hackernews",
+      "title": "What will enter the public domain in 2027?",
+      "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
+      "summary": "2027年1月1日にパブリックドメインとなる作品と作者を紹介する、The Public Domain Reviewの特集。米国では1931年発表の映画や書籍が対象で、チャップリンの『街の灯』や『フランケンシュタイン』、フリッツ・ラングの『M』などが含まれる。保護期間が死後70年の国では1956年に亡くなったA・A・ミルンやブレヒト、ポロックら、死後50年の国では1976年に亡くなったアガサ・クリスティやハイデガーらの作品が対象となる。31の作者・作品を、12月の1日ごとに1つずつ公開するカレンダー形式で紹介している。AIを直接扱った記事ではない。",
+      "category": "other",
+      "points": 157,
+      "comments": 40
+    },
+    {
+      "source": "hackernews",
+      "title": "Regulators Blamed Brain Injuries Related to Six Flags' Roller Coaster on Riders",
+      "url": "https://lamaterial.com/p/x2-six-flags-investigation",
+      "summary": "米カリフォルニア州の遊園地Six Flags Magic Mountainのジェットコースター「X2」をめぐる、ProPublicaとL.A. Materialの調査報道。2026年夏に17歳の少年が乗車後に死亡していたことが、新たに明らかになった。その数週間後には、別の2人が同じコースターで重い脳損傷を負っている。捜査担当の刑事が州の安全担当者にメールを送ったものの、返信は約2か月後だったといい、監督体制が問われている。続きは会員限定で、取得できたのは冒頭のみ。AIを直接扱った記事ではない。",
+      "category": "other",
+      "points": 48,
+      "comments": 5
+    },
+    {
+      "source": "zenn",
+      "title": "さよならローカルCLI、Claude Projectsへようこそ",
+      "url": "https://zenn.dev/karamage/articles/0ef44d8437e7b7",
+      "summary": "Claude Codeの開発者Boris氏が、仕事の95%をClaude Projectsで済ませ、ローカルCLIの複数タブ運用をやめたという投稿を起点に、新しいProjectsを解説した記事。Coordinatorがゴールを分解して指揮し、隔離されたクラウドVM上の各スレッドが調査・実装・テスト・PR作成を並列で担う。人間は細かい手順ではなく、ゴールと判断原則、AIが自己検証できる仕組みを渡すべきだと説く。逆に、テストや型検査のないリポジトリでは、動かないPRやコンフリクトが増えて破綻すると指摘する。実機やローカルGPUのデバッグ、UIの最終調整は、teleportで手元に戻す使い分けを勧めている。",
+      "category": "agent"
+    },
+    {
+      "source": "zenn",
+      "title": "暗黙知をAIで言語化する",
+      "url": "https://zenn.dev/mkj/articles/2a126f37f30b4a",
+      "summary": "松尾研究所のデータサイエンティストが、人の暗黙知をAIエージェントのヒアリングで言語化する手法を試した記事。心理学の知識抽出手法とActive Learningの考え方を取り入れ、発見・仮説の区別・境界条件の探索・検証という4種類の質問を使い分けるAgent Skillを作った。筆者自身の日程調整を題材に比べると、通常のChatGPTは幅広い判断基準を引き出し、Skillありでは基準同士の優先順位やトレードオフまで引き出せた。ただし被験者は筆者1人で、回答の順番による偏りもありうる探索的な実験だと断っている。",
+      "category": "agent"
+    },
+    {
+      "source": "zenn",
+      "title": "デジタル庁デザインシステムを Claude に渡したら、色を名前で話せるようになった",
+      "url": "https://zenn.dev/gixo/articles/ai-digital-design-system",
+      "summary": "デジタル庁デザインシステムを参考にするようClaudeへ指示すると、画面の配色がどう変わるかを検証した記事。架空の施設予約システムの管理画面を、Claude Opus 5.5で指針なし・ありの各3回ずつ作らせて比べた。1回目の比較では、どちらも測定した11の役割の色がコントラスト基準を満たしていた。一方、画面の色がすべてデザイントークンと一致したのは指針ありだけで、「Blue-900」のように名前で説明できるようになった。主ボタンやリンクなどの色も、指針ありでは3回とも同じだった。",
+      "category": "devtool"
+    },
+    {
+      "source": "zenn",
+      "title": "2026年末、AI コーディング環境の現在地",
+      "url": "https://zenn.dev/route06/articles/ada3490bde22a4",
+      "summary": "ROUTE06のエンジニアが、2026年末時点の自分のAIコーディング環境を記録した記事。ターミナルはサーバー上にセッションを残せるRex、音声入力はAqua Voiceに落ち着いた。エージェントはCodex CLIとClaude Codeを併用し、GPT-6.3 Astraの登場後はCodex CLIを使うことが増えたが、サブエージェントやアーティファクト機能はClaude Codeの方がよいと評価する。大きなハーネスは把握しきれないとして、必要な部分だけを取り入れた自作Skillを使い、なるべく素のエージェントで作業している。1年前と比べ、エージェントに任せられる範囲が大きく増えたと振り返る。",
+      "category": "devtool"
+    },
+    {
+      "source": "zenn",
+      "title": "ISTQB の AI 試験はいいぞ。2つの AI 系の試験に合格してみました",
+      "url": "https://zenn.dev/bun913/articles/8445f7db219f2f",
+      "summary": "QAエンジニアの筆者が、ISTQBのAIテスト資格「CT-AI Version 2.0」に合格した体験記。生成AIをテストに使う側を扱うCT-GenAIに対し、CT-AIはAIを組み込んだシステムをどうテストするかを扱う。Claudeに全体像の図解や確認テストを作らせながらシラバスを読み、公式サンプル問題と追加の問題演習で仕上げた。学習データの段階からできるテストや、人が介入できることを求めるAI特有の品質特性を体系的に学べたという。筆者の理解では、2026年12月時点で日本のJSTQBでは未実施で、英語で受験している。",
+      "category": "other"
+    },
+    {
+      "source": "devto",
+      "title": "Over 400 comments fixed my AI audit record",
+      "url": "https://dev.to/startupcafe/over-400-comments-fixed-my-ai-audit-record-2en7",
+      "summary": "AIの判断を後から説明するための監査記録について、前回記事に寄せられた400件超のコメントをもとに見直した続編。当初は入力・バージョン・出力・理由の4項目を提案したが、それは出発点にすぎなかったとする。要点は、判断後に変わりうるものへ記録を依存させないことにある。ルールは名前ではなく評価時の値と結果を保存し、参照文書はハッシュで固定し、鍵にもバージョンを付けるべきだと説く。背景として、英国の金融当局FCAの方針、自動意思決定に関するデータ保護法の改正、医療ITの安全基準も整理している。",
+      "category": "security",
+      "tags": [
+        "discuss",
+        "ai",
+        "security",
+        "startup"
+      ]
+    },
+    {
+      "source": "devto",
+      "title": "Trying to Get Hired While AI Writes the Code?",
+      "url": "https://dev.to/codenewbie/trying-to-get-hired-while-ai-writes-the-code-2ad7",
+      "summary": "CodeNewbie Podcastの司会者が、AI時代に初めての開発職を目指す人の体験談を募集する記事。Girls Who CodeとBurning Glass Instituteの調査では、ソフトウェア開発者の求人に占める未経験・初級者向けの割合が、2022年の19.3%から2026年には14.1%へ下がった。Googleも米国の一部の若手・中堅職で、AIアシスタントを使う面接を試しており、AIの出力を確認しデバッグする力も評価対象になる。不採用や音信不通、学び直し、採用成功などの体験を1月11日まで受け付け、番組で紹介する予定。",
+      "category": "other",
+      "tags": [
+        "codenewbie",
+        "career",
+        "ai",
+        "beginners"
+      ]
+    },
+    {
+      "source": "devto",
+      "title": "The law died on schedule: results of the preregistered transfer test",
+      "url": "https://dev.to/inkandchoice/the-law-died-on-schedule-results-of-the-preregistered-transfer-test-2601",
+      "summary": "エージェントに渡すルール文書は、生成箇所に近いほど守られるという仮説を、事前登録した実験で検証した記事。claude-haiku-4.5で物語160件とエンジニアリング96件を生成し、条件を伏せた27回の採点セッションで評価した。結果は仮説と逆で、文書を生成箇所に近づけると、全体のルール遵守率はむしろ下がった（z = −3.16）。筆者は、近さは影響の強さを一方向に変えるのではなく、影響が伝わる経路を切り替えると解釈している。事前に決めた失敗条件に該当したため、自説を棄却したと明言し、データも公開している。",
+      "category": "research",
+      "tags": [
+        "ai",
+        "agents",
+        "llm",
+        "science"
+      ]
+    },
+    {
+      "source": "devto",
+      "title": "Inside Google Antigravity's Google Cloud Plugin: 17 Official Skills That Turn AI Coding Agents into Safe Cloud Engineers",
+      "url": "https://dev.to/gde/inside-google-antigravitys-google-cloud-plugin-17-official-skills-that-turn-ai-coding-agents-into-gpm",
+      "summary": "Google AntigravityのGoogle Cloudプラグインに含まれる、17の公式スキルを解説した記事。AIエージェントがクラウドへのデプロイで起こしがちな、古いgcloudフラグの捏造や、誰でも読み書きできるFirestoreルールの公開といった失敗を防ぐ狙いがある。長大なプロンプトを1つ渡すのではなく、必要な段階で必要なスキルだけを読み込む設計を採る。Firestoreルールは、読み取り専用の独立したサブエージェントが攻撃者の視点で5段階評価し、4以上でなければデプロイできない。IAM変更や削除の前には必ず確認を求める。",
+      "category": "agent",
+      "tags": [
+        "googlecloud",
+        "firebase",
+        "ai",
+        "antigravity"
+      ]
+    },
+    {
+      "source": "devto",
+      "title": "AI made Internet more accessible",
+      "url": "https://dev.to/gdg/ai-made-internet-more-accessible-5dcd",
+      "summary": "AIエージェントがWebサイトの新たな利用者になりつつあり、アクセシビリティ対応の重要性が増していると論じる3部作の第1回。AIによる概要が検索結果に表示されると、通常サイトへのクリックが約半分に減るという調査を紹介し、SEOは生成エンジン最適化（GEO）へ広がっていると説明する。アクセシビリティには、法的リスクや世界人口の16%にあたる利用者への配慮に加え、エージェントが読み取り操作できるサイトにするという理由が加わったとする。次回以降で、具体的な改善方法とWebMCPによるエージェント対応を扱う予定。",
+      "category": "agent",
+      "tags": [
+        "webdev",
+        "a11y",
+        "agents",
+        "webmcp"
+      ]
+    },
+    {
+      "source": "qiita",
+      "title": "みんな何かを作っているけど、誰も何も使っていない【個人開発】",
+      "url": "https://qiita.com/yangon/items/5dee7bc92749e8f714a1",
+      "summary": "AIで誰もがアプリを作れるようになった結果、作り手ばかりで使い手がいないという個人開発の現状を分析した記事。Hacker Newsで1,000ポイントを超えた議論をもとにしている。一般ユーザーが消えたのではなく、新しいツールを試して広めていた約9%のアーリーアダプター層が作る側に回ったことが原因だと指摘する。目新しさの消失、次世代モデルに追い抜かれる不安、似たアプリの同時量産も背景に挙げる。自分用の作り方のまま公開して一般製品並みの成果を期待しないことと、同じAIを持つ相手に選ばれる理由を用意することが必要だと説く。",
+      "category": "product",
+      "tags": [
+        "個人開発",
+        "AI",
+        "生成AI",
+        "AIエージェント",
+        "ClaudeCode"
+      ]
+    },
+    {
+      "source": "qiita",
+      "title": "「人が書きました」っていいよね",
+      "url": "https://qiita.com/jnchito/items/edf1fb6f687d9326f448",
+      "summary": "伊藤淳一氏が、AI全盛の今も技術記事を自分の手で書く理由をつづったエッセイ。書く過程で疑問が生まれて新しい知識に出会えること、内容が記憶に定着しやすいこと、簡潔な分量に収まりやすいことを利点に挙げる。何より文章を書くこと自体が楽しく、自分の文章のファンだからAIに渡したくないという。一方で、誤字脱字の確認やレビュー、サンプルコードの案出しにはAIを使い、正確さと効率が優先される仕事の文章は任せることもある。「人が書きました」アドベントカレンダーの盛況に、人が書く記事の価値を感じたと結んでいる。",
+      "category": "other",
+      "tags": [
+        "AIではなく人間が書いてます",
+        "人が書きました",
+        "手書き",
+        "技術記事を書く技術"
+      ]
+    },
+    {
+      "source": "qiita",
+      "title": "実在の日本の町を車で走れるブラウザゲームをClaude Codeと会話しながら改造した",
+      "url": "https://qiita.com/poruruba/items/8c5c90881d557707a49f",
+      "summary": "公開されているオープンワールドのひな型を、Claude Codeに日本語で頼みながら、日本各地を車で走れるブラウザゲームに改造した記録。日本地図から2km四方のマスを選ぶと、OpenStreetMapと国土地理院のデータから町が作られ、端まで行くと隣のマップへ走り続けられる。ゲームパッド、6段変速、1人称視点に対応し、高架や車線、建物を直せるマップエディタも加えた。戦闘やミッションなどは削り、好きな町を走ることに絞っている。みなとみらいのマップはGitHub Pagesで公開され、ブラウザだけで遊べる。",
+      "category": "devtool",
+      "tags": [
+        "ClaudeCode",
+        "OpenStreetMap",
+        "生成AI",
+        "AIエージェント",
+        "WebGPU"
+      ]
+    },
+    {
+      "source": "qiita",
+      "title": "装飾画像のaltは空（alt=\"\"）なんじゃなかったの？",
+      "url": "https://qiita.com/ymrl/items/3e5eb0da55a3dfa0cc89",
+      "summary": "デジタル庁デザインシステムの代替テキスト解説が更新され、「装飾画像のaltは空にする」という通説と食い違うように見える点を読み解いた記事。同庁の解説は、W3Cの判断基準では空にするとされる場面の多くで「altを空にしない」としている。W3Cは、画像が装飾かどうかはページの作者だけが判断できると説明している。筆者は、雰囲気づくりのイラストの印象も利用者に伝えるべきだという考えが、同庁の方針にあるとみる。また、純粋な装飾は背景画像にするという前提が隠れていると指摘する。AIを直接扱った記事ではない。",
+      "category": "other",
+      "tags": [
+        "アクセシビリティ",
+        "HTML",
+        "デジタル庁デザインシステム"
+      ]
+    },
+    {
+      "source": "qiita",
+      "title": "Failed to parse source for import analysis because the content contains invalid JS syntax. If you are using JSX, make sure to name the file with the .jsx or .tsx extension.",
+      "url": "https://qiita.com/J-T_ky2g/items/0c1fc214acc0d6a15d8d",
+      "summary": "Viteで「Failed to parse source for import analysis」というエラーが出て、画面が表示されなくなった問題の解決メモ。原因は、WebStormでChakra UIのスニペットなどを開くたびに自動でトランスパイルが走り、不要な.jsファイルが生成されていたことだった。WebStormの「変更時に再コンパイルする」をオフにし、生成された.jsファイルを削除して解決した。スニペットの導入時に--tsxオプションを付けられることにも触れている。",
+      "category": "devtool",
+      "tags": [
+        "vite",
+        "React",
+        "TypeScript"
+      ]
+    }
+  ]
+}
