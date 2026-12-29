@@ -5,7 +5,14 @@
   <link href="https://k-kudo-sori.github.io/aitrendnote/feed.xml" rel="self" />
   <link href="https://k-kudo-sori.github.io/aitrendnote/" />
   <id>https://k-kudo-sori.github.io/aitrendnote/</id>
-  <updated>2026-12-29T00:00:00+09:00</updated>
+  <updated>2026-12-30T00:00:00+09:00</updated>
+  <entry>
+    <title>2026年12月30日 のAIトレンド</title>
+    <link href="https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-30.html" />
+    <id>https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-30.html</id>
+    <updated>2026-12-30T00:00:00+09:00</updated>
+    <summary>AIエージェントの「完了報告」を鵜呑みにせず、CloudTrailなどエージェントが操作できない記録で照合する監査手法が登場 / 開発スタイルはローカルCLIからクラウドでの並列エージェント管理へ。Claude ProjectsやAntigravityの/swarmの解説が並ぶ / 複数セッション運用のコツとして、役割のSkill化や、触るファイルと依存関係のissueへの明記が紹介される / プロンプト最適化の実験では、誤りを見せて1回振り返らせるだけで進化的アルゴリズムと平均で同等の性能に / 「誰もが作り、誰も使わない」個人開発の現状や、人が手で書く記事の価値を問う声も</summary>
+  </entry>
   <entry>
     <title>2026年12月29日 のWeb速報</title>
     <link href="https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-29-news.html" />
@@ -208,12 +215,5 @@
     <id>https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-13-news.html</id>
     <updated>2026-12-13T00:00:00+09:00</updated>
     <summary>OpenAIが新フラッグシップ「GPT-6.3 Astra」を公開。Fable 5.2を9ベンチ中7つで上回り、タスク当たりコストを大幅に低減 / CodexにGPT-6.3 Astraを長時間動かし続ける「Persistent Mode」が登場 / Anthropicが社内の未公開「Model 7」のデータに基づくリスク評価を更新し、次期モデルの事前学習を1月に延期 / Ai2が3D空間理解に強いオープンな視覚モデル「Molmo 3」を公開 / OpenAIの11月売上が目標未達と報道、GoogleはMercorとの取引を一時停止か</summary>
-  </entry>
-  <entry>
-    <title>2026年12月13日 のAIトレンド</title>
-    <link href="https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-13.html" />
-    <id>https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-13.html</id>
-    <updated>2026-12-13T00:00:00+09:00</updated>
-    <summary>HNでOpenAIがシャヌエル予想の証明を主張するプレプリントを公開し話題に（本文は取得できず） / ClaudeのUltraプラン（月額$200）はPro比10倍の週間使用量・5時間制限なしという料金体系が注目 / AI駆動開発の品質論が活発：useEffectのLint禁止、非決定論の積み重ね批判、Lean 4/PBTによる仕様と実装の分離 / エージェント評価の難しさ（ハーネス差で81%→30%）やガードモデルの誤検知など、エージェント運用の実測知見が増加 / ローカルLLM：RTX 3060での1年間の精度向上検証、Iris Xe上のGemma 4 E2B性能測定</summary>
   </entry>
 </feed>
