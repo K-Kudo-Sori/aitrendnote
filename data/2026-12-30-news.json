@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-30",
+  "generatedAt": "2026/12/30 8:04:00",
+  "highlights": [
+    "Google のテスト環境に不正アクセス、Gemini 4 Hydrogen と Gemini 4 Carbon のコードがコピーされる",
+    "Anthropic、Claude Desktop の端末情報収集テストを謝罪。収集データは削除へ",
+    "中国、AI 分野の基礎的・総合的な法律となる「人工知能法」草案の審議を開始",
+    "ByteDance の UI-TARS 関連 npm パッケージに CVSS 10.0 の脆弱性。悪用が確認されているが、npm 版は未修正",
+    "デジタル庁、ガバメントAI「源内」で使う基盤モデルの使用権の公募を開始（締め切りは1月27日）"
+  ],
+  "items": [
+    {
+      "source": "websearch",
+      "title": "テスト環境からの不正な持ち出しについて（Google）",
+      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+      "summary": "Google は、Gemini モデルを置いていた独立したクラウドのテスト環境が12月24日と25日に不正アクセスを受け、Gemini 4 Hydrogen と Gemini 4 Carbon のコードがコピーされたと発表しました。攻撃者は従業員の認証情報に関わる脆弱性を悪用しており、アクセスはすでに遮断されています。顧客・ユーザー・学習データや、未公開のものを含む他のモデルへのアクセス、モデルの改ざんの形跡はないとしています。発表が触れているのはコードのみで、モデルの重みが含まれていたかどうかは報道でも不明とされています。",
+      "category": "security"
+    },
+    {
+      "source": "websearch",
+      "title": "Anthropic、Claude ユーザーの端末データを密かに収集していたことを謝罪、削除すると説明",
+      "url": "https://the-decoder.com/anthropic-apologizes-for-secretly-collecting-claude-users-device-data-and-says-its-deleting-it/",
+      "summary": "昨日取り上げた Claude Desktop の端末確認機能「Umber Finch」の続報です。Anthropic の Addy Osmani 氏が、理由が何であれ許される動作ではなかったと謝罪しました。テストは12月15日から27日まで、Free、Pro、Max、Ultra の10%未満のアカウントで実施され、Team、Enterprise、API は対象外でした。全ユーザーで無効化済みで、収集データは削除を進めており、利用者側の対応は不要です。停止済みのコードは、アプリを更新すると取り除かれます。",
+      "category": "security"
+    },
+    {
+      "source": "websearch",
+      "title": "中国の人工知能法草案、全国人民代表大会常務委員会で初回審議（新華社）",
+      "url": "https://www.xinhuanet.com/20261228/f895464153e04f6c82c9b9446caace8a/c.html",
+      "summary": "中国の「人工知能法」草案が12月28日、全国人民代表大会常務委員会の会議に提出され、初回の審議に入りました。全6章81条で、同国の AI 分野における基礎的・総合的な法律と位置づけられています。AI のライフサイクル全体を対象とする安全リスク対策、分類・等級別の管理、安全義務を果たさない場合の法的責任などを定めます。まだ初回審議の段階で、成立はしていません。",
+      "category": "other"
+    },
+    {
+      "source": "websearch",
+      "title": "ByteDance の UI-TARS にある CVSS 10.0 の脆弱性をハッカーが悪用、npm の3パッケージは未修正のまま",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
+      "summary": "ByteDance の AI エージェント「UI-TARS」に関連する npm パッケージの脆弱性 CVE-2026-81735 が、実際に悪用されていると報じられました。認証の欠如により、サーバーを動かしているユーザーの権限で任意のコマンドを実行されるおそれがあります。修正は GitHub には取り込まれたものの npm には反映されておらず、mcp-http-server 1.2.4 や @agent-infra/mcp-server-commands 1.2.29 などが影響を受けます。対策として、パッケージの削除の検討や、ホストを 127.0.0.1 に明示して起動することが挙げられています。",
+      "category": "security"
+    },
+    {
+      "source": "websearch",
+      "title": "ガバメントAI 源内におけるAIソブリンティ確保のための基盤モデルの使用権の購入（デジタル庁）",
+      "url": "https://www.digital.go.jp/procurement/2f3eeaf7-51cf-4f80-923d-94a87536385e",
+      "summary": "デジタル庁は12月28日、政府職員向けの生成 AI 環境「源内」で使う基盤モデルの使用権を購入するための公募を始めました。AI ソブリンティ（AI の主権）の確保が目的です。参加申込書などの提出期限は2027年1月27日17時、契約期間は契約締結日から2028年3月31日までです。応募要領や仕様書に加え、評価テストの実施要領も公開されています。",
+      "category": "product"
+    },
+    {
+      "source": "websearch",
+      "title": "数学の「大統一理論」、AI によって一部が解かれた可能性",
+      "url": "https://www.scientificamerican.com/article/was-maths-grand-unified-theory-just-solved-by-ai/",
+      "summary": "匿名の GitHub ユーザーが、数学の「大統一理論」と呼ばれるラングランズ・プログラムの一部について、AI を使った証明だとするものを公開しました。すべての一般線形群を対象とし、約1,800万行のコード、100GB 近い規模です。MIT の Andrew Sutherland 氏が AI も使って独立に検証しており、記事公開時点で誤りは見つかっていませんが、検証は継続中です。証明は未確定で、作者も明らかになっていません。",
+      "category": "research"
+    },
+    {
+      "source": "websearch",
+      "title": "OpenAI の Codex Cloud、iPhone・iPad アプリのライブプレビューをブラウザで利用可能に",
+      "url": "https://the-decoder.com/openais-codex-cloud-brings-live-previews-of-iphone-and-ipad-apps-to-your-browser/",
+      "summary": "OpenAI の Codex Cloud で、開発中の iPhone・iPad アプリをブラウザ上で操作しながら確認できるようになりました。作りたいアプリを説明するとチャットの横にプレビューが表示され、試しながら修正を依頼できます。Codex Cloud を使える ChatGPT Plus、Pro、Business の契約者が対象で、Android と Apple Watch のアプリには対応していません。ネイティブアプリのビルド、署名、インストールには、引き続き Xcode を入れた Mac が必要です。",
+      "category": "devtool"
+    }
+  ],
+  "slug": "2026-12-30-news"
+}

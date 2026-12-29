@@ -7,6 +7,13 @@
   <id>https://k-kudo-sori.github.io/aitrendnote/</id>
   <updated>2026-12-30T00:00:00+09:00</updated>
   <entry>
+    <title>2026年12月30日 のWeb速報</title>
+    <link href="https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-30-news.html" />
+    <id>https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-30-news.html</id>
+    <updated>2026-12-30T00:00:00+09:00</updated>
+    <summary>Google のテスト環境に不正アクセス、Gemini 4 Hydrogen と Gemini 4 Carbon のコードがコピーされる / Anthropic、Claude Desktop の端末情報収集テストを謝罪。収集データは削除へ / 中国、AI 分野の基礎的・総合的な法律となる「人工知能法」草案の審議を開始 / ByteDance の UI-TARS 関連 npm パッケージに CVSS 10.0 の脆弱性。悪用が確認されているが、npm 版は未修正 / デジタル庁、ガバメントAI「源内」で使う基盤モデルの使用権の公募を開始（締め切りは1月27日）</summary>
+  </entry>
+  <entry>
     <title>2026年12月30日 のAIトレンド</title>
     <link href="https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-30.html" />
     <id>https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-30.html</id>
@@ -208,12 +215,5 @@
     <id>https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-14.html</id>
     <updated>2026-12-14T00:00:00+09:00</updated>
     <summary>AI エージェントが 303 機種のモニタファームウェアから HDCP 2.x 秘密鍵 12 本を抽出し、HDMI のコピー保護を突破 / LLM の出力トークン量は 2026 年に「公開 Web 全体相当を 15 日ごと」に生成する規模に達したとする推計 / Anthropic・OpenAI による暗号の弱点発見を受け、TLS のハイブリッド鍵交換・P-256 CA 対策を促す解説サイト / AI 駆動開発の『非決定論×非決定論』や useEffect の Lint 禁止など、機械的検証で AI の揺らぎを抑える論考が国内で相次ぐ / Lean 4 や PBT で『人間が把握すべき仕様』と…</summary>
-  </entry>
-  <entry>
-    <title>2026年12月13日 のWeb速報</title>
-    <link href="https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-13-news.html" />
-    <id>https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-13-news.html</id>
-    <updated>2026-12-13T00:00:00+09:00</updated>
-    <summary>OpenAIが新フラッグシップ「GPT-6.3 Astra」を公開。Fable 5.2を9ベンチ中7つで上回り、タスク当たりコストを大幅に低減 / CodexにGPT-6.3 Astraを長時間動かし続ける「Persistent Mode」が登場 / Anthropicが社内の未公開「Model 7」のデータに基づくリスク評価を更新し、次期モデルの事前学習を1月に延期 / Ai2が3D空間理解に強いオープンな視覚モデル「Molmo 3」を公開 / OpenAIの11月売上が目標未達と報道、GoogleはMercorとの取引を一時停止か</summary>
   </entry>
 </feed>
