@@ -5,7 +5,14 @@
   <link href="https://k-kudo-sori.github.io/aitrendnote/feed.xml" rel="self" />
   <link href="https://k-kudo-sori.github.io/aitrendnote/" />
   <id>https://k-kudo-sori.github.io/aitrendnote/</id>
-  <updated>2026-12-30T00:00:00+09:00</updated>
+  <updated>2026-12-31T00:00:00+09:00</updated>
+  <entry>
+    <title>2026年12月31日 のAIトレンド</title>
+    <link href="https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-31.html" />
+    <id>https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-31.html</id>
+    <updated>2026-12-31T00:00:00+09:00</updated>
+    <summary>年末の振り返り記事が多く、hooksによる制御・役割のSkill化・クラウドでの並列実行など、AI開発の運用ノウハウが目立ちました / NIIのLLM-jpが学術特化の8B推論モデル「sci-llm-jp-4-8b-thinking」を公開し、Databricksでの動作検証が登場 / エージェントチームは単一チャットの約3.3倍のコスト。小さなチケットではコードの正しさに差は出ず、テストの質に違い / Rust製のオープンソースGPUドライバが、Gemma 4の推論でNVIDIA純正と同等の速度を記録 / デジタル庁の「AI駆動開発実践ガイドブック」を現場SEが読み解き、品質保証を重視する…</summary>
+  </entry>
   <entry>
     <title>2026年12月30日 のWeb速報</title>
     <link href="https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-30-news.html" />
@@ -208,12 +215,5 @@
     <id>https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-14-news.html</id>
     <updated>2026-12-14T00:00:00+09:00</updated>
     <summary>Anthropic が Claude ユーザー約49万人への調査結果を公表、最多の要望は「AIをより安全に開発すること」（32%） / カリフォルニア州知事が AI 安全法の施行準備を命じる大統領令に署名、再帰的自己改善（RSI）の上限設定や暗号の刷新を指示 / トランプ大統領が AI 時代のサイバー防御強化を指示する国家安全保障大統領覚書（NSPM-19）に署名 / テトリスなどのゲームを仕掛けると攻撃側 AI エージェントの作業が約2.7倍遅くなるとの研究 / Google が音声文字起こし特化モデル「Gemini Transcribe 1」を発表、日本語含む93言語対応で料金も値下げ</summary>
-  </entry>
-  <entry>
-    <title>2026年12月14日 のAIトレンド</title>
-    <link href="https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-14.html" />
-    <id>https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-14.html</id>
-    <updated>2026-12-14T00:00:00+09:00</updated>
-    <summary>AI エージェントが 303 機種のモニタファームウェアから HDCP 2.x 秘密鍵 12 本を抽出し、HDMI のコピー保護を突破 / LLM の出力トークン量は 2026 年に「公開 Web 全体相当を 15 日ごと」に生成する規模に達したとする推計 / Anthropic・OpenAI による暗号の弱点発見を受け、TLS のハイブリッド鍵交換・P-256 CA 対策を促す解説サイト / AI 駆動開発の『非決定論×非決定論』や useEffect の Lint 禁止など、機械的検証で AI の揺らぎを抑える論考が国内で相次ぐ / Lean 4 や PBT で『人間が把握すべき仕様』と…</summary>
   </entry>
 </feed>
