@@ -7,6 +7,13 @@
   <id>https://k-kudo-sori.github.io/aitrendnote/</id>
   <updated>2026-12-31T00:00:00+09:00</updated>
   <entry>
+    <title>2026年12月31日 のWeb速報</title>
+    <link href="https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-31-news.html" />
+    <id>https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-31-news.html</id>
+    <updated>2026-12-31T00:00:00+09:00</updated>
+    <summary>Oracle が OpenAI 独自設計チップ「Jalapeño」の購入資金として、Broadcom から約160億ドルを借り入れると報道 / Alibaba の画像モデル「Qwen-Image-3.5」、ByteDance の世界モデル「SeedWorld」、Sand AI の「MAGI-2」と、中国勢の生成モデル発表が相次ぐ / 韓国政府が、AI エージェントからの電話に対する公共機関の対応指針を策定。条件を満たせば相談員が通話を終了できる / Anthropic の30日間データ保持が Claude Opus 5.6 にも適用。ゼロデータ保持（ZDR）契約の企業は要確認</summary>
+  </entry>
+  <entry>
     <title>2026年12月31日 のAIトレンド</title>
     <link href="https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-31.html" />
     <id>https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-31.html</id>
@@ -208,12 +215,5 @@
     <id>https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-15.html</id>
     <updated>2026-12-15T00:00:00+09:00</updated>
     <summary>Googleが常時会話型の「Gemini Agent」を予告。予定・メール横断のプロアクティブ支援とバックグラウンドのタスク委任をうたう / タスク特化の小型モデルを作るOSSのポストトレーニング基盤「grad」がShow HNに登場。フロンティアモデル比で100〜1000倍安いとしている / AI駆動開発の落とし穴が話題：「非決定論×非決定論」論、CIでLLMを呼び続けて週末に15万円、AWS SSOのprofile制限の盲点 / GitHub CopilotのDecision models（copilot -p --decision）を試した記事。チャット1ターンを使わずに分類・ルーティ…</summary>
-  </entry>
-  <entry>
-    <title>2026年12月14日 のWeb速報</title>
-    <link href="https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-14-news.html" />
-    <id>https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-14-news.html</id>
-    <updated>2026-12-14T00:00:00+09:00</updated>
-    <summary>Anthropic が Claude ユーザー約49万人への調査結果を公表、最多の要望は「AIをより安全に開発すること」（32%） / カリフォルニア州知事が AI 安全法の施行準備を命じる大統領令に署名、再帰的自己改善（RSI）の上限設定や暗号の刷新を指示 / トランプ大統領が AI 時代のサイバー防御強化を指示する国家安全保障大統領覚書（NSPM-19）に署名 / テトリスなどのゲームを仕掛けると攻撃側 AI エージェントの作業が約2.7倍遅くなるとの研究 / Google が音声文字起こし特化モデル「Gemini Transcribe 1」を発表、日本語含む93言語対応で料金も値下げ</summary>
   </entry>
 </feed>

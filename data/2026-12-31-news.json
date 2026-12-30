@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-31",
+  "generatedAt": "2026/12/31 8:03:56",
+  "highlights": [
+    "Oracle が OpenAI 独自設計チップ「Jalapeño」の購入資金として、Broadcom から約160億ドルを借り入れると報道",
+    "Alibaba の画像モデル「Qwen-Image-3.5」、ByteDance の世界モデル「SeedWorld」、Sand AI の「MAGI-2」と、中国勢の生成モデル発表が相次ぐ",
+    "韓国政府が、AI エージェントからの電話に対する公共機関の対応指針を策定。条件を満たせば相談員が通話を終了できる",
+    "Anthropic の30日間データ保持が Claude Opus 5.6 にも適用。ゼロデータ保持（ZDR）契約の企業は要確認"
+  ],
+  "items": [
+    {
+      "source": "websearch",
+      "title": "Oracle、OpenAI のチップ向けに Broadcom から160億ドルの融資を確保",
+      "url": "https://finance.yahoo.com/news/oracle-secures-16bn-broadcom-loan-105844653.html",
+      "summary": "Oracle が、OpenAI が独自設計したプロセッサ「Jalapeño」を購入するため、Broadcom から160億ドル近くを借り入れる手はずを整えたと、The Information の報道をもとに伝えられた。Oracle がチップを保有し、OpenAI にリースする形になる可能性がある。Oracle は今月、最大157億ドルの融資契約を当局に届け出ており、Broadcom も顧客名を伏せて同額の与信枠を開示している。",
+      "category": "infra"
+    },
+    {
+      "source": "websearch",
+      "title": "Alibaba、Qwen-Image-3.5 は数百回の編集を経ても画像の細部を保てると発表",
+      "url": "https://the-decoder.com/alibaba-says-qwen-image-3-5-can-preserve-image-details-through-hundreds-of-edits/",
+      "summary": "Alibaba の Qwen チームが、画像の生成と編集を行う新モデル「Qwen-Image-3.5」を公開した。100回を超える連続編集でもピクセル単位の精度を保つと同社は説明しており、最大10枚の参照画像、背景が透明な画像の直接出力、日本語を含む多言語の文字描画に対応する。QwenCloud と Alibaba Cloud Model Studio で API 提供中で、料金は1K画像1枚あたり0.012ドルと報じられている。重みは非公開で、独立したベンチマーク結果は示されていない。",
+      "category": "model"
+    },
+    {
+      "source": "websearch",
+      "title": "ByteDance、世界モデル「SeedWorld」を発表",
+      "url": "https://seed.bytedance.com/en/blog/world-model-seedworld-launch",
+      "summary": "ByteDance の Seed チームが、空間配置・物体の動き・カメラ視点・イベントを細かく制御できる「プログラマブル世界モデル」SeedWorld を発表した。プロンプトや画像から音声付きの世界を生成し、キーボードやマウス、自然言語で操作できる。同社によると、SeedWorld 上で強化学習したロボット制御モデルは実機での成功率も向上した。SeedWorld 1.0 Preview は現在、招待した企業パートナーに限定して提供し、順次拡大する予定。",
+      "category": "model"
+    },
+    {
+      "source": "websearch",
+      "title": "Sand AI、映像・音声同時生成モデル「MAGI-2」の重みを公開",
+      "url": "https://huggingface.co/sand-ai/MAGI-2",
+      "summary": "Sand AI が、映像と同期した音声を一度に生成するモデル「MAGI-2」の重みを Hugging Face で公開した。総パラメータ4820億（トークンあたりの活性は約270億）の MoE モデルで、テキスト・画像・参照素材から最大720pの動画を生成する。標準構成の推論には約240GBのメモリを備えた GPU が8基必要。非商用利用は無料だが、商用利用には別途書面でのライセンスが必要となる。",
+      "category": "model"
+    },
+    {
+      "source": "websearch",
+      "title": "AI アシスタントの反復・長時間の電話は相談を終了、公共分野の対応基準を策定（韓国政府）",
+      "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148979038&pWise=main&pWiseMain=R4",
+      "summary": "韓国行政安全部は30日、利用者に代わって公共機関へ電話をかける AI エージェントへの対応をまとめた緊急ガイドラインを関係機関合同で用意したと発表した。AI であることを明かさない場合や、反復・長時間の通話、暴言がある場合、相談員は通話を制限・終了できる。本人確認が必要な問い合わせには応じない一方、生命や健康に関わる緊急の通報は優先して受け付ける。来年は AI エージェントの法的地位や責任を含む総合的な対応策も検討する。",
+      "category": "agent"
+    },
+    {
+      "source": "websearch",
+      "title": "Anthropic、Claude Opus 5.6 を使う企業のゼロデータ保持を制限",
+      "url": "https://the-decoder.com/anthropic-limits-zero-data-retention-for-businesses-using-claude-opus-5-6/",
+      "summary": "Anthropic は、これまで Fable と Mythos に限っていた30日間のデータ保持を Claude Opus 5.6 にも広げた。ゼロデータ保持（ZDR）契約の企業が対象で、API や Claude Code、主要クラウド経由の利用にも適用される。複数のリクエストにまたがる攻撃を検知するためと説明しており、保持データはモデルの学習に使わないとしている。社内利用など条件を満たす企業は承認を受ければ例外となり、Opus 5.5 は引き続き対象外。",
+      "category": "security"
+    },
+    {
+      "source": "websearch",
+      "title": "医学誌 NEJM AI、AI によるチェックを査読の標準的な工程に",
+      "url": "https://the-decoder.com/medical-journal-nejm-ai-makes-ai-checks-a-standard-part-of-peer-review/",
+      "summary": "臨床 AI を扱う医学誌 NEJM AI は2027年から、論文1本あたりの外部査読の最低数を2件から1件に減らし、査読で AI によるチェックを常時使う。投稿の急増に専門家の確保が追いつかないことが理由とされる。編集者は AI を使う前に自ら原稿を評価し、複数の AI を併用する必要がある。AI に採否を勧告させることは禁じ、判断は人間の編集者が行う。",
+      "category": "research"
+    }
+  ],
+  "slug": "2026-12-31-news"
+}
