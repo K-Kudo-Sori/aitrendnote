@@ -5,7 +5,14 @@
   <link href="https://k-kudo-sori.github.io/aitrendnote/feed.xml" rel="self" />
   <link href="https://k-kudo-sori.github.io/aitrendnote/" />
   <id>https://k-kudo-sori.github.io/aitrendnote/</id>
-  <updated>2026-12-31T00:00:00+09:00</updated>
+  <updated>2027-01-01T00:00:00+09:00</updated>
+  <entry>
+    <title>2027年1月1日 のAIトレンド</title>
+    <link href="https://k-kudo-sori.github.io/aitrendnote/notes/2027-01-01.html" />
+    <id>https://k-kudo-sori.github.io/aitrendnote/notes/2027-01-01.html</id>
+    <updated>2027-01-01T00:00:00+09:00</updated>
+    <summary>ChatGPT Desktopが学習・分析オフでもローカルのコード差分を送信するとの検証報告。Claude Desktopでもチャットタイトルの外部送信を指摘する資料が公開 / Claude ProjectsやOrca、エージェントスワームなど、複数エージェントに分担させる開発事例が増加 / AGENTS.mdなどのルールだけに頼らず、hooksや自動チェックで守らせる運用が複数の記事で共通の話題に / 自己再学習エージェントの新モデルが94問中25問正解に低下し、審査ゲートが却下した実験報告 / BedrockのOpus 5.6 / Sonnet 5.6はロンドンではグローバルルーティング…</summary>
+  </entry>
   <entry>
     <title>2026年12月31日 のWeb速報</title>
     <link href="https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-31-news.html" />
@@ -208,12 +215,5 @@
     <id>https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-15-news.html</id>
     <updated>2026-12-15T00:00:00+09:00</updated>
     <summary>OpenAI が数学研究リポジトリで長年の未解決予想に関する新たな手稿12本を公開 / GitHub Copilot で Claude Fable 5・Gemini 4 Argon など6モデルが12月14日付で廃止 / Tracebit の研究：テトリス等のゲームを仕込むと攻撃型AIエージェントの目標達成が21%低下 / Microsoft が AI 間通信「neuralese」による監督困難化に警鐘、Anthropic の Amodei CEO も業界に安全性への真剣な取り組みを要求</summary>
-  </entry>
-  <entry>
-    <title>2026年12月15日 のAIトレンド</title>
-    <link href="https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-15.html" />
-    <id>https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-15.html</id>
-    <updated>2026-12-15T00:00:00+09:00</updated>
-    <summary>Googleが常時会話型の「Gemini Agent」を予告。予定・メール横断のプロアクティブ支援とバックグラウンドのタスク委任をうたう / タスク特化の小型モデルを作るOSSのポストトレーニング基盤「grad」がShow HNに登場。フロンティアモデル比で100〜1000倍安いとしている / AI駆動開発の落とし穴が話題：「非決定論×非決定論」論、CIでLLMを呼び続けて週末に15万円、AWS SSOのprofile制限の盲点 / GitHub CopilotのDecision models（copilot -p --decision）を試した記事。チャット1ターンを使わずに分類・ルーティ…</summary>
   </entry>
 </feed>

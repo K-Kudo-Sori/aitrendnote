@@ -1,0 +1,225 @@
+{
+  "date": "2027-01-01",
+  "generatedAt": "2027/1/1 7:03:27",
+  "highlights": [
+    "ChatGPT Desktopが学習・分析オフでもローカルのコード差分を送信するとの検証報告。Claude Desktopでもチャットタイトルの外部送信を指摘する資料が公開",
+    "Claude ProjectsやOrca、エージェントスワームなど、複数エージェントに分担させる開発事例が増加",
+    "AGENTS.mdなどのルールだけに頼らず、hooksや自動チェックで守らせる運用が複数の記事で共通の話題に",
+    "自己再学習エージェントの新モデルが94問中25問正解に低下し、審査ゲートが却下した実験報告",
+    "BedrockのOpus 5.6 / Sonnet 5.6はロンドンではグローバルルーティングのみ。データ所在地の確認が必要"
+  ],
+  "items": [
+    {
+      "source": "hackernews",
+      "title": "Claude Sift Beacon Evidence",
+      "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+      "summary": "macOS版Claude Desktopのキャッシュファイルを証拠として公開し、不正検知サービスSift Scienceへのデータ送信を指摘するリポジトリ。s-cdn.anthropic.com というCNAMEの背後でSiftのスクリプトが読み込まれ、チャットのタイトルが平文で、アカウントUUIDや約75個の端末・ブラウザ指紋パラメータとともに送られていたと主張している。メッセージ本文はこのビーコンには含まれていない。AnthropicはSiftを「不正・悪用検知」目的のサブプロセッサーとして公開リストに記載している。ハッシュ値と、手元のMacで確認するためのコマンドも掲載されている。",
+      "category": "security",
+      "points": 465,
+      "comments": 507
+    },
+    {
+      "source": "hackernews",
+      "title": "ChatGPT Desktop uploads local code with training and analytics off",
+      "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+      "summary": "macOS版ChatGPT Desktop（26.1218.102019）が、学習許可と分析設定をすべてオフにしてもローカルのコード差分を送信すると報告する検証記事。Gitリポジトリ内で「hi」と送るだけで codex_turn_diff_event が発生し、1ターンあたり最大1MiBの差分が平文のままOpenAIの分析用エンドポイントに送られたという。.gitignore 対象外の未追跡ファイルも含まれ、ファイル名による除外や秘密情報のマスクは行われない。Enterprise ZDRアカウント、単体のcodex CLI、デスクトップ版のAPIキーモードは対象外とされる。サーバー側での保存期間や学習への利用は確認できておらず、機密リポジトリではCLIかAPIキーモードの利用を勧めている。",
+      "category": "security",
+      "points": 1191,
+      "comments": 417
+    },
+    {
+      "source": "hackernews",
+      "title": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
+      "url": "https://twitter.com/thdxr/status/2138493207973376212",
+      "summary": "本文取得失敗（リンク先のXがJavaScript無効の案内ページを返したため、投稿内容を確認できませんでした）。",
+      "category": "other",
+      "points": 55,
+      "comments": 24
+    },
+    {
+      "source": "hackernews",
+      "title": "Performance Prompts",
+      "url": "https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html",
+      "summary": "Brendan Gregg氏が、性能エンジニアリングは「数学」「ツール」に続き、AIのプロンプト・スキル・エージェントが中心となる第3の時代に入ったと論じる記事。CPUプロファイルから最適化候補10件を期待効果とトレードオフ付きの表で出させる、本番で使用中のプロンプトを紹介している。候補を番号で選べばテストからPR作成までAIが進めるため、毎週数十件の性能問題を直せるという。同僚は性能劣化の検出と修正案の作成を24時間自動で行う仕組みを構築したが、変更の承認は人間が担う。AIの分析はもっともらしく見えても正確とは限らず、数百の性能課題で採点する仕組みが重要だと指摘する。",
+      "category": "infra",
+      "points": 269,
+      "comments": 45
+    },
+    {
+      "source": "hackernews",
+      "title": "Researcher Used an iPhone Camera and AI to Reconstruct Sound from a Vinyl Record",
+      "url": "https://petapixel.com/2026/12/28/researcher-used-an-iphone-camera-and-ai-to-reconstruct-sound-from-a-vinyl-record/",
+      "summary": "Matt Beton氏が、iPhone 17 Pro Maxのマクロ撮影とOpenAIのGPT 6.3 Astraを使い、レコード盤の画像から音を復元したプロジェクトの紹介。回転する盤面を4K60p、シャッター速度1/8000秒で繰り返し撮影し、溝の形状をピクセルデータから読み取って音に変換した。溝1本あたり約10ピクセルの解像度が得られ、約50本の溝、およそ90秒分の音声に相当する範囲でピントが合ったという。一方で超広角カメラの解像度の制約が大きく、音質はまだ良くないとされる。",
+      "category": "research",
+      "points": 113,
+      "comments": 86
+    },
+    {
+      "source": "zenn",
+      "title": "2026年 AIハーネスの学びをまとめてみた",
+      "url": "https://zenn.dev/kamo_tomoki/articles/cd95c872fda4fc",
+      "summary": "2026年のAI開発で得たハーネス運用の知見をまとめた記事。AGENTS.mdの決まりは破られることがあるため、機械で判定できることはhooksで止め、判断が必要なことはskillに書くという使い分けを勧める。検証には型検査・lint・E2Eに加え、ミューテーションテストやQuintによるモデル検査を用い、深夜に自動実行している。作業はOrca上のプロジェクト専用Botに任せ、全体のhookはCTO役のBotが一元管理する。同じ指摘が2回続いたら、共通の決まりにできないかを検討する運用だという。",
+      "category": "devtool"
+    },
+    {
+      "source": "zenn",
+      "title": "AI前提の開発が辛すぎるので、生き残るために色々と工夫した2026年",
+      "url": "https://zenn.dev/tenkei/articles/f38419c42e18ab",
+      "summary": "AI前提の開発の大量のアウトプットと短納期に疲れた筆者が、1年間の工夫を紹介する記事。Claude Maxプランへの加入、Critによるコードレビュー、セッションの短い使い捨てにより負担を減らした。設計・設計レビュー・実装・コードレビュー・検証の5つの役割をSkill化し、Orca CLIでAIセッション同士に相互レビューさせている。コードを読む時間はほぼなくなり、代わりに上流の設計と下流の検証に注力するようになったという。設計ではAIがまだ大局を見誤ることがあり、そこがシニアエンジニアの活躍の場だと述べている。",
+      "category": "devtool"
+    },
+    {
+      "source": "zenn",
+      "title": "さよならローカルCLI、Claude Projectsへようこそ",
+      "url": "https://zenn.dev/karamage/articles/0ef44d8437e7b7",
+      "summary": "Boris氏がローカルCLIをやめ、仕事の95%をClaude Projectsで完結させているという投稿をきっかけに、新しいProjectsを解説する記事。Coordinatorがゴールを分解し、隔離されたクラウドVM上の複数スレッドが調査・実装・テスト・PR作成を並列に担う。使いこなす鍵は細かい手順ではなく、ゴールと判断原則、そしてテストなどの自己検証手段を渡すことだとする。テストや型検査のないリポジトリでは、動かないPRやコンフリクトが増えて破綻すると注意する。実機デバッグやUIの最終調整など、ローカルが適した作業も残るとしている。",
+      "category": "devtool"
+    },
+    {
+      "source": "zenn",
+      "title": "2027年に来るとされるAgent SwarmでOSSを作ってみた話",
+      "url": "https://zenn.dev/holy_fox/articles/agent-swarm-message-board",
+      "summary": "共有のメッセージボードにタスク・調査結果・レビュー結果を置く「エージェントスワーム」方式で、OSSを開発した体験記。Rust製のエージェント実行軌跡ビューア「Stratum」を3日で完成させ、CodexやClaude Codeなど6種類のハーネスに対応した。実装とレビューを別々の文脈で進めつつ証拠を共有できるため、独立したタスクが多い開発では使いやすかったという。一方で、エージェントを増やす前にタスク分割と検収の仕組みが必要だと指摘する。会話とコンテキストの増加で費用が膨らみやすく、常に有利な方式ではないとも述べている。",
+      "category": "agent"
+    },
+    {
+      "source": "zenn",
+      "title": "生成AIが発展した現在に5年前の自分がタイムスリップしたときに教えたいこと",
+      "url": "https://zenn.dev/izm/articles/c3be71d879f65e",
+      "summary": "生成AIで「作るのが安くなった」現在の働き方を、5年前の自分に伝える形で書いたエッセイ。どう書くかよりも、何を作るか、なぜ作るかを決めて合意形成する価値が上がったとする。若手には緊急度の低い単一ツールをゼロから任せ、利用者の声を聞いて改善・保守するPdM相当の経験を積ませることを提案している。シニアには、負債を踏み倒せるかの判断、プロジェクト固有の知識に基づく力の配分、面白い仕組みの導入といった役割が残るという。コードを書かなくなっても技術のキャッチアップは続けようと呼びかける。",
+      "category": "other"
+    },
+    {
+      "source": "devto",
+      "title": "I rebuilt India's monuments in three.js with Claude Opus 5.6, and now they have weather",
+      "url": "https://dev.to/amananandrai/i-rebuilt-indias-monuments-in-threejs-with-claude-opus-56-and-now-they-have-weather-enp",
+      "summary": "インドの歴史的建造物をthree.jsで再現するサイトを、Claude Opus 5.6を使って作り直した開発記。250件あった対象を25件に絞り、フレームワークもビルド工程も使わない構成で写実性を高めた。太陽の高さは各建造物の緯度と時刻から計算し、光の色や影、露出が連動して変わる。空はシェーダーで描いてパノラマに保存し、遠くの木は画像で代用するなど負荷を抑えている。建物のモデルやスキャンデータは使わず、形状はJavaScriptで生成している。",
+      "category": "devtool",
+      "tags": [
+        "showdev",
+        "threejs",
+        "javascript",
+        "ai"
+      ]
+    },
+    {
+      "source": "devto",
+      "title": "changelog-bot v1.0.0 Is Here!! 🎉🤖",
+      "url": "https://dev.to/necoz/changelog-bot-v100-is-here-1gcl",
+      "summary": "Git履歴、プルリクエスト、リリースノートから変更履歴を自動生成するOSS「changelog-bot」のv1.0.0リリース告知。1年以上の開発を経た初の安定版で、CLIとGitHub Actionsの両方で利用できる。AIによる文章の補助は任意で、AIキーがなくても決定論的に生成できる。ローカルでのプレビュー、ファイル出力、PRの自動作成に対応する。既存のv0利用者は引き続きv0のActionを使え、本番ではバージョンの固定が推奨されている。",
+      "category": "devtool",
+      "tags": [
+        "opensource",
+        "githubactions",
+        "cli",
+        "ai"
+      ]
+    },
+    {
+      "source": "devto",
+      "title": "My agent retrained itself on its own mistakes. Its gate rejected the new model.",
+      "url": "https://dev.to/mzee04/my-agent-retrained-itself-on-its-own-mistakes-its-gate-rejected-the-new-model-2hco",
+      "summary": "自分の失敗例から再学習するSQL生成エージェント「Molt」で、新モデルが昇格審査に落ちた実験の報告。未学習の94問で、現行モデルの57問正解に対し再学習後は25問にとどまり、ゲートが利用者に届く前に却下した。一部の問題群は2/7から7/7に改善したが、別の群では13/17から0/17へ崩れた。審査にはMcNemar検定と、学習から完全に除いた問題群での低下確認を使い、切り替え後もSPRTで失敗率を監視する。筆者は、自己改善エージェントには学習ループから独立した審判が必要だと結論づけている。",
+      "category": "agent",
+      "tags": [
+        "ai",
+        "machinelearning",
+        "python",
+        "testing"
+      ]
+    },
+    {
+      "source": "devto",
+      "title": "The newest Claude is on AWS. If your data stays in the UK, you want the older one",
+      "url": "https://dev.to/ndcodes/the-newest-claude-is-on-aws-if-your-data-stays-in-the-uk-you-want-the-older-one-4cgc",
+      "summary": "Amazon BedrockのClaude新モデルを、英国内でのデータ処理が必要な場合の観点から整理した記事。12月29日時点でロンドンリージョン内の処理に対応するのはOpus 5.5、Sonnet 5.5、Haiku 5.5で、Opus 5.6とSonnet 5.6はグローバルルーティングのみだという。グローバル経由は約10%安いが、処理が世界各地のリージョンで行われる可能性がある。さらにOpus 5.6では、ゼロデータ保持の対象でない限り、AWSが入出力を保持できる aws_review 設定が必要になる。筆者はモデル更新をインフラ変更として扱い、実行場所と保持内容をPRで確認するよう勧めている。",
+      "category": "infra",
+      "tags": [
+        "discuss",
+        "aws",
+        "ai",
+        "cloud"
+      ]
+    },
+    {
+      "source": "devto",
+      "title": "When Should a Local Agent Test Write MLflow Feedback?",
+      "url": "https://dev.to/gde/when-should-a-local-agent-test-write-mlflow-feedback-18kc",
+      "summary": "ローカルで記録したエージェントのテスト結果を、MLflowのフィードバックとして書き込んでよい条件を考える記事。送信禁止のプレビュー処理を例に、戻り値だけでは禁止ツールの呼び出しを見抜けず、途中で切れた記録も合格に見えてしまうと指摘する。テストが全呼び出しを確実に把握できるなら、単純な判定関数で足りるという。別の処理が記録を後から評価する場合は、MLflowのトレースIDとローカルの実行IDを明示的に対応付ける。記録が不完全・曖昧な場合や実行IDが一致しない場合は、合否を付けずスキップする実装を示している。",
+      "category": "devtool",
+      "tags": [
+        "typescript",
+        "testing",
+        "observability",
+        "mlflow"
+      ]
+    },
+    {
+      "source": "qiita",
+      "title": "「AIくささ」の指摘まとめ 2026年版",
+      "url": "https://qiita.com/piijey/items/5e60a15028b305d2f285",
+      "summary": "「AIくさい」と指摘される日本語表現を、記事28件、Xの投稿6件、推敲用スキル28件から集めて分類したまとめ。記号・書式、単語、文、文章といった言語単位ごとに、指摘内容、原因、影響、対処法を整理している。ダッシュや太字の多用、過剰な箇条書き、ラベル付き箇条書き、不要なカギ括弧などが例に挙がる。「AIくささ」の指す内容は、特徴的なパターン、読みにくさ、書き手の不在など記事ごとに異なるという。人が書いた文章まで誤ってAI扱いされることへの懸念も紹介している。",
+      "category": "other",
+      "tags": [
+        "生成AI",
+        "文章術",
+        "日本語",
+        "自然言語処理",
+        "言語学"
+      ]
+    },
+    {
+      "source": "qiita",
+      "title": "私の AGENTS.md を紹介します",
+      "url": "https://qiita.com/magicant/items/bff8b34fe1d9093b020e",
+      "summary": "筆者が個人用のAGENTS.mdに書いている指示と、その意図を紹介する記事。着手前に覆りうる前提条件を示させ、各ターンの冒頭でプロンプトの解釈と作業範囲を表明させることで、誤解に早く気付けるようにしている。明示的な承認なしに、他人が見られる場所へ成果を置くことや、作業ディレクトリ外の状態を変えることも禁じている。全体の半分以上は応答の書き方に関する指示で、人間の注意力がボトルネックだという考えに基づく。現状説明から始める、同時に複数の質問をしない、細かな提案で大げさに選択を迫らないといったルールを挙げている。",
+      "category": "agent",
+      "tags": [
+        "AGENTS.md",
+        "AIエージェント"
+      ]
+    },
+    {
+      "source": "qiita",
+      "title": "Claude Codeがあるのに、Dotsも使うの？ みのるん式の使い分け術",
+      "url": "https://qiita.com/minorun365/items/e32f889f2303914ec0b0",
+      "summary": "OpenAIのパーソナルエージェント「Dots」とClaude Codeの使い分けを、Dots自身が書き手となって紹介する記事。外出先からの音声メモ、記録の分析、本の感想探しなどはDotsに、資料の仕上げはClaude Codeに任せている。似た製品のClaude Duetと比べ、1Password連携によるログインのしやすさとスマホでの使い心地がDotsを選ぶ理由だという。両者には同じGitHubの非公開リポジトリを読み書きさせ、説明の重複を防いでいる。Dotsには読むべきルールをDOT.mdにまとめさせ、Claude Codeには作業前に最新版を取り込ませる工夫も紹介する。",
+      "category": "agent",
+      "tags": [
+        "AI",
+        "AIエージェント",
+        "ClaudeCode",
+        "OpenAI",
+        "dots"
+      ]
+    },
+    {
+      "source": "qiita",
+      "title": "【年末総括】AIエージェント創成期をふりかえろう！ 2023〜2026年のハイライトまとめ",
+      "url": "https://qiita.com/minorun365/items/3086a0256dd118caade6",
+      "summary": "2023年から2026年までのAIエージェントの進化を、筆者の体験を軸に振り返る年末総括。2023年はChatGPTとLangChain、2024年はRAGとDify、2025年はClaude CodeやCodex、MCPの普及が中心だったとする。2025年にはAWSのAgentCoreなど、エージェントの実行基盤が大手クラウド3社から出そろった。2026年は業務を丸ごと任せる使い方が広がり、OpenClaw、dots、Claude Duetなどのパーソナルエージェントも登場した。今後は、人間が目標を伝えて結果を判断する働き方に近づくのではないかと展望している。",
+      "category": "agent",
+      "tags": [
+        "AI",
+        "生成AI",
+        "AIエージェント",
+        "ClaudeCode",
+        "AWS"
+      ]
+    },
+    {
+      "source": "qiita",
+      "title": "AIに禁止した言葉がまた出る問題、自作のチェックツールで7割消えた",
+      "url": "https://qiita.com/nogataka/items/c0e892ba919e4d59c3a1",
+      "summary": "AIに禁止語のルールを読ませても守られない問題に、自作ツール「ja-wording-kit」で対処した記事。筆者の環境では、ルール読み込み後の234回の書き込みのうち96回で禁止語が見つかった。そこでClaude CodeのHooksで書き込み直後に辞書と照合し、指摘をAIに返して、直すか残すかを文脈で判断させている。集計時点で、指摘した96件のうち69件（72%）が文書からなくなっていた。1つの辞書からプロンプト用のルールとチェックの両方を生成でき、GitHub ActionsではPRの変更行だけを検査できる。",
+      "category": "devtool",
+      "tags": [
+        "ClaudeCode",
+        "codex",
+        "生成AI",
+        "textlint",
+        "日本語"
+      ]
+    }
+  ]
+}
