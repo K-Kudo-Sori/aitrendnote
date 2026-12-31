@@ -1,0 +1,62 @@
+{
+  "date": "2027-01-01",
+  "generatedAt": "2027/1/1 8:04:15",
+  "highlights": [
+    "中国などへの先端 AI チップ輸出を禁じる米国の新法が、トランプ大統領の署名なしで1月1日に成立へ",
+    "米政府5機関が、優先して置き換えるべき暗号方式を名指し。広く使われる P-256 や Ed25519 も移行対象",
+    "Anthropic のアモデイ CEO が攻撃を退けたと認め、2027年はセキュリティを「最優先」にすると表明",
+    "Alibaba の音声モデル群「Qwen-Audio-4」、OpenBMB の「MiniCPM-o 5.5」と、聞きながら話せる全二重の対話モデルが相次ぐ"
+  ],
+  "items": [
+    {
+      "source": "websearch",
+      "title": "中国への先端 AI チップ販売を禁じる新法が1月1日に発効、知っておくべきこと",
+      "url": "https://www.cbsnews.com/news/export-controls-modernization-act-ai-chips-china/",
+      "summary": "米議会が12月に全会一致で可決した「2026年輸出管理近代化法」が、トランプ大統領の署名がないまま1月1日に成立する。中国やロシア、イランなどの懸念国に向けた先端 AI チップの輸出許可を禁じる一方、Nvidia の H200 など性能の低い製品は引き続き販売対象になりうる。輸出するデータセンター向けチップやサーバーには、1年以内に横流しされていないことを確認する仕組みが求められる。罰金の上限は1件あたり約37万4000ドルから120万ドルに上がる。",
+      "category": "infra"
+    },
+    {
+      "source": "websearch",
+      "title": "ポスト量子暗号に関する米政府の続報共同声明（NIST）",
+      "url": "https://www.nist.gov/news-events/news/2026/12/usg-follow-joint-statement-post-quantum-cryptography",
+      "summary": "NIST、NSA、CISA など米政府の5機関が12月30日、耐量子暗号への移行を優先すべき暗号方式を具体的に挙げた共同声明を出した。先端研究所による数学的発見が一部の公開鍵暗号のリスクになるとした、12月2日の声明の続報にあたる。DSA、非推奨の Diffie-Hellman グループ、ペアリングベース暗号は最も脆弱として直ちに対策するよう求めた。P-256 を使う ECDH・ECDSA や Ed25519 などの楕円曲線暗号も、速やかな移行の対象に含まれる。",
+      "category": "security"
+    },
+    {
+      "source": "websearch",
+      "title": "Anthropic がハッカーの攻撃を退ける、アモデイ CEO はセキュリティを「最優先」にすると約束",
+      "url": "https://the-decoder.com/anthropic-fends-off-hackers-as-ceo-dario-amodei-pledges-to-make-security-its-top-priority/",
+      "summary": "Anthropic のダリオ・アモデイ CEO が X で、同社を狙った攻撃者は侵入に至らなかったと認めた。攻撃を防げるかどうかは運に左右される面も大きいとして、はるかに強固なセキュリティが必要だと述べている。同社はここ数か月、優秀な開発者の一部をセキュリティ担当に移しており、1月から取り組みをさらに強める。モデル開発が遅くなるとしても、業界全体でセキュリティへの投資を増やすべきだとも訴えた。",
+      "category": "security"
+    },
+    {
+      "source": "websearch",
+      "title": "Alibaba、全二重の音声エージェント・音声生成・文字起こし向け「Qwen-Audio-4」を公開",
+      "url": "https://www.tao.media/alibaba-launches-qwen-audio-4-for-full-duplex-voice-agents-speech-generation-and-transcription/",
+      "summary": "Alibaba が、音声対話の Live、音声合成の TTS、文字起こしの ASR からなる「Qwen-Audio-4」を公開した。Live は聞きながら話せる全二重型で、簡単な応答と複雑な処理を別々のモデルが分担する。TTS は138言語、ASR は153言語に対応すると報じられている。QwenCloud での料金は、Live が1分あたり約0.039ドル、ASR が約0.0018ドル。利用できる地域はモデルや API によって異なるため、導入前に確認が必要となる。",
+      "category": "model"
+    },
+    {
+      "source": "websearch",
+      "title": "MiniCPM-o 5.5：全二重の対話とツール利用に対応したオムニモーダルモデル（OpenBMB）",
+      "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5",
+      "summary": "OpenBMB が、映像・音声・テキストを扱う対話モデル「MiniCPM-o 5.5」の重みを Hugging Face で公開している。総パラメータ350億、活性パラメータ約30億の MoE モデルで、会話を続けながら外部ツールを呼び出せる。ライセンスは重みとコードのいずれも Apache 2.0。端末向けの最適化により、M4 搭載 iPad でのメモリ使用量を7.58GiB に抑えたと説明しており、量子化版も用意されている。",
+      "category": "model"
+    },
+    {
+      "source": "websearch",
+      "title": "FAA、AI スタートアップ Air Space Intelligence の株式を最大10%取得できる契約をまとめる（WSJ 報道）",
+      "url": "https://www.investing.com/news/stock-market-news/faa-finalizes-deal-for-potential-10-stake-in-ai-startup-air-space-intelligence-wsj-reports-5109034",
+      "summary": "米連邦航空局（FAA）が、航空交通の管理を支援する AI ツールを手がける Air Space Intelligence に、米政府が出資できるようにする契約をまとめた。WSJ によると、取得できる株式は最大10%。FAA は、主要技術を優先的に利用できるようになり、技術の調達先も広がると説明している。",
+      "category": "product"
+    },
+    {
+      "source": "websearch",
+      "title": "Robbyant、ロボット向け AI モデルの拡充に向け約9億ドルを調達",
+      "url": "https://techbuzz.ai/articles/robbyant-raises-about-900-million-to-fund-more-ai-models-for-robots",
+      "summary": "Ant Group が設立したロボット企業 Robbyant が、初の資金調達で60億元（約9億ドル）を集めたと12月29日に発表した。20社を超える投資家が参加し、評価額は200億元を上回ると関係者の話として報じられているが、同社は金額を公表していない。機種ごとに AI を作り分けず、多様なロボットで動く汎用モデルを目指す。実用化はまだ小規模な初期試験の段階にある。",
+      "category": "product"
+    }
+  ],
+  "slug": "2027-01-01-news"
+}
