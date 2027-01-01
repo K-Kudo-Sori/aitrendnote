@@ -7,6 +7,13 @@
   <id>https://k-kudo-sori.github.io/aitrendnote/</id>
   <updated>2027-01-02T00:00:00+09:00</updated>
   <entry>
+    <title>2027年1月2日 のWeb速報</title>
+    <link href="https://k-kudo-sori.github.io/aitrendnote/notes/2027-01-02-news.html" />
+    <id>https://k-kudo-sori.github.io/aitrendnote/notes/2027-01-02-news.html</id>
+    <updated>2027-01-02T00:00:00+09:00</updated>
+    <summary>ニューヨーク州の AI 安全法「RAISE 法」が1月1日に施行。重大な安全インシデントは72時間以内の報告が義務に / SpaceXSI が「Grok 5」をベータ公開、River AI は2.66兆パラメータの「River-1-Base」の重みを公開 / Anthropic と OpenAI で、利用者データの意図しない送信が相次いで明らかに / Gemini 3.8 Flash と 3.6 Flash の API 料金が1月1日から2倍に</summary>
+  </entry>
+  <entry>
     <title>2027年1月2日 のAIトレンド</title>
     <link href="https://k-kudo-sori.github.io/aitrendnote/notes/2027-01-02.html" />
     <id>https://k-kudo-sori.github.io/aitrendnote/notes/2027-01-02.html</id>
@@ -208,12 +215,5 @@
     <id>https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-17.html</id>
     <updated>2026-12-17T00:00:00+09:00</updated>
     <summary>Google DeepMind が全二重の音声・映像対話モデル Gemini Live Duplex 1 と、サイバー防御特化モデル Gemini Titanium を同日に発表 / Alpöge–Anon–Claude の Lean 証明について、公表済み41定理以外の62定理も Claude Code で検証が進む / CI の LLM 呼び出しが週末に暴走し15万円、AWS CLI の SSO プロファイル制限の落とし穴など、AI運用のコスト・権限管理の実例が相次ぐ / AI駆動開発で非決定論的な工程を重ねる危うさを指摘し、型・lint・評価で機械的に検証する重要性を説く記事が目立つ</summary>
-  </entry>
-  <entry>
-    <title>2026年12月16日 のWeb速報</title>
-    <link href="https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-16-news.html" />
-    <id>https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-16-news.html</id>
-    <updated>2026-12-16T00:00:00+09:00</updated>
-    <summary>OpenAI が音声・テキストで Mac をリアルタイム操作する「Skydive」を発表（従来比10倍超の高速化） / Google が Gemini エージェントを米加豪韓で無料展開、Gemini 4 Live もバックグラウンドタスクに対応 / DeepSeek が 763B パラメータの V4.1-Flash-1214 を MIT ライセンスで公開 / 規制面では英 CMA が Meta に WhatsApp の他社 AI エージェント開放を命令、米上院では AI モデル公開を阻止し得る超党派法案</summary>
   </entry>
 </feed>

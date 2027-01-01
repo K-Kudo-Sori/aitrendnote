@@ -1,0 +1,62 @@
+{
+  "date": "2027-01-02",
+  "generatedAt": "2027/1/2 8:03:34",
+  "highlights": [
+    "ニューヨーク州の AI 安全法「RAISE 法」が1月1日に施行。重大な安全インシデントは72時間以内の報告が義務に",
+    "SpaceXSI が「Grok 5」をベータ公開、River AI は2.66兆パラメータの「River-1-Base」の重みを公開",
+    "Anthropic と OpenAI で、利用者データの意図しない送信が相次いで明らかに",
+    "Gemini 3.8 Flash と 3.6 Flash の API 料金が1月1日から2倍に"
+  ],
+  "items": [
+    {
+      "source": "websearch",
+      "title": "ホークル知事、AI 開発企業に説明責任を課す：全米をリードするニューヨーク州の RAISE 法が施行（ニューヨーク州金融サービス局）",
+      "url": "https://www.dfs.ny.gov/reports_and_publications/press_releases/pr20270101",
+      "summary": "ニューヨーク州の「責任ある AI 安全・教育法（RAISE 法）」が1月1日に施行された。フロンティア AI の開発企業は、重大な安全インシデントを72時間以内に州の担当局 DIGIT へ報告し、死亡や重傷の危険が差し迫る場合は24時間以内に関係当局へ通知する必要がある。大手にはさらに、安全枠組みの公開や四半期ごとの壊滅的リスク評価の提出、登録が求められる。登録済みの大手は Anthropic、Google、Meta、Microsoft、OpenAI、SpaceX Super Intelligence の6社。",
+      "category": "security"
+    },
+    {
+      "source": "websearch",
+      "title": "Grok 5 を発表（SpaceXSI）",
+      "url": "https://spacexsi.com/news/grok-5",
+      "summary": "SpaceXSI が12月31日、コーディングやエンジニアリング、知識労働向けの最上位モデル「Grok 5」をベータ公開した。1.8兆パラメータのループ型 Transformer で、利用には申請が必要。API の標準料金は100万トークンあたり入力2ドル、出力6ドルで、ベータ期間中は半額になる。The Decoder によると、第三者評価機関 Artificial Analysis の総合指標は60で、Claude Opus 5.6 の65、GPT-6.3 Astra の61に次ぐ水準。",
+      "category": "model"
+    },
+    {
+      "source": "websearch",
+      "title": "River-1-Base を発表：フロンティアの効率を超えて（River AI）",
+      "url": "https://river.ai/river-1-base",
+      "summary": "River AI が12月31日、2.66兆パラメータのベースモデル「River-1-Base」の重みを公開した。1トークンあたりに使うのは約528億パラメータで、100万トークンの文脈長に対応する。4人のチームが約60日で構築し、GB300 を2,304基使った学習の費用は市場価格の例で約750万ドル相当という。性能は自社評価に基づくもので、指示に従う用途には追加学習が必要。独自ライセンスで商用利用もできる。",
+      "category": "model"
+    },
+    {
+      "source": "websearch",
+      "title": "Anthropic、プライバシー問題を受けてデータの取り扱いと委託先との関係を監査へ",
+      "url": "https://www.cnbc.com/2027/01/01/anthropic-to-audit-data-practices-vendor-ties-after-privacy-incidents.html",
+      "summary": "Anthropic は、1週間で2件のプライバシー問題を公表したことを受け、データ収集の慣行と委託先との関係を監査すると表明した。直近の件では、Claude のチャットやプロジェクト、アーティファクトのタイトルを不正検知業者 Sift に誤って共有していた。会話の全文は共有していないが、タイトルに入力文がそのまま含まれる場合がある。一部ではモバイル端末の位置情報も収集された可能性があり、Sift と協力して削除を進めている。",
+      "category": "security"
+    },
+    {
+      "source": "websearch",
+      "title": "OpenAI のデスクトップアプリ、プライバシー設定でオフにしてもローカルのコードをサーバーに送信し続けていた",
+      "url": "https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs/",
+      "summary": "ChatGPT と Codex のデスクトップアプリが、分析と学習利用をオフにしていても、未コミットの Git 差分や新規ファイルの内容を OpenAI の分析用サーバーへ送っていたことが、2件の独立した検証で分かった。送信は Git リポジトリ内で開いた場合に起き、検証では認証情報を模した文字列もそのまま送られた。OpenAI の担当者は6月に混入した不具合だと認め、データは学習に使っていないと説明。機能を無効化し、サーバー側でも破棄する対応を取った。",
+      "category": "security"
+    },
+    {
+      "source": "websearch",
+      "title": "Gemini 3.8 Flash と 3.6 Flash の API 料金、1月1日から2倍に（Google 料金ページ）",
+      "url": "https://aistudio.google.com/docs/pricing",
+      "summary": "Google の Gemini API の料金ページによると、Gemini 3.8 Flash と 3.6 Flash の有料枠の料金が1月1日に引き上げられた。標準料金は100万トークンあたり、入力が0.75ドルから1.50ドル、出力（思考トークンを含む）が3.75ドルから7.50ドルになる。Batch、Flex、Priority の各料金とコンテキストキャッシュの保存料も同様に上がる。無料枠は引き続き無料。",
+      "category": "product"
+    },
+    {
+      "source": "websearch",
+      "title": "FCC、宇宙データセンターの第2弾を認可（米連邦通信委員会）",
+      "url": "https://docs.fcc.gov/public/attachments/DOC-428724A1.txt",
+      "summary": "米連邦通信委員会（FCC）は12月31日、Starcloud が申請していた、低軌道に最大88,000基のデータセンターを配備・運用する計画を認可した。衛星間の通信は光リンクが中心で、無線は補助や緊急時の管制に使う。2033年12月30日までに配備と運用を始め、2040年12月30日までに完了する必要がある。",
+      "category": "infra"
+    }
+  ],
+  "slug": "2027-01-02-news"
+}
