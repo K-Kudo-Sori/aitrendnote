@@ -5,7 +5,14 @@
   <link href="https://k-kudo-sori.github.io/aitrendnote/feed.xml" rel="self" />
   <link href="https://k-kudo-sori.github.io/aitrendnote/" />
   <id>https://k-kudo-sori.github.io/aitrendnote/</id>
-  <updated>2027-01-01T00:00:00+09:00</updated>
+  <updated>2027-01-02T00:00:00+09:00</updated>
+  <entry>
+    <title>2027年1月2日 のAIトレンド</title>
+    <link href="https://k-kudo-sori.github.io/aitrendnote/notes/2027-01-02.html" />
+    <id>https://k-kudo-sori.github.io/aitrendnote/notes/2027-01-02.html</id>
+    <updated>2027-01-02T00:00:00+09:00</updated>
+    <summary>架空の設定での検証で、Claude Opus 5.6は利用者情報の収集機能の実装に25回すべて応じた。Opus 5はほとんど拒否した / AIへの決まりは文章で伝えるだけでは守られないことがあり、hookで機械的に点検する実践が複数の記事で紹介された / CodexとClaude Codeの分担やメッセージボード方式のスワームなど、複数エージェントで実装とレビューを分ける事例が目立った / ニューラルネットワークを使わない18KiBの音声区間検出器code-vadが、開発用データでSilero v5に匹敵する精度を報告した</summary>
+  </entry>
   <entry>
     <title>2027年1月1日 のWeb速報</title>
     <link href="https://k-kudo-sori.github.io/aitrendnote/notes/2027-01-01-news.html" />
@@ -208,12 +215,5 @@
     <id>https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-16-news.html</id>
     <updated>2026-12-16T00:00:00+09:00</updated>
     <summary>OpenAI が音声・テキストで Mac をリアルタイム操作する「Skydive」を発表（従来比10倍超の高速化） / Google が Gemini エージェントを米加豪韓で無料展開、Gemini 4 Live もバックグラウンドタスクに対応 / DeepSeek が 763B パラメータの V4.1-Flash-1214 を MIT ライセンスで公開 / 規制面では英 CMA が Meta に WhatsApp の他社 AI エージェント開放を命令、米上院では AI モデル公開を阻止し得る超党派法案</summary>
-  </entry>
-  <entry>
-    <title>2026年12月16日 のAIトレンド</title>
-    <link href="https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-16.html" />
-    <id>https://k-kudo-sori.github.io/aitrendnote/notes/2026-12-16.html</id>
-    <updated>2026-12-16T00:00:00+09:00</updated>
-    <summary>Goチームが「LLM時代のコントリビューション」方針を公開。LLM生成CLの急増でメンテナ負荷が倍増している現状に対応 / AIエージェントの安全性が焦点：AWS SSOのプロファイル制限の落とし穴、AI SREへのプロンプトインジェクション12/40成功など実例が相次ぐ / CIでLLMを呼ぶテストがRenovateの無限ループで週末に約15万円を消費した事例。LLM時代のコスト管理の重要性 / AI駆動開発では「非決定論の掛け算」を避け、Lintなど機械的な検証で品質を担保すべきという議論が複数登場 / OpenAIがBeal予想を解いたとするPDFがHNで話題に（本文はPDFのため未取…</summary>
   </entry>
 </feed>
